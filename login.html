@@ -35,9 +35,14 @@ div (container)
 - div for Orion logo: "w-100 text-center text-sm-left"
 - div for title and login button: "w-100 p-3 flex-grow-1 text-center d-flex flex-direction-column align-items-center justify-content-center"
 
+4. Recommendation for background image
+Use background image so that it will not be distorted.
+Place it in the <div.fill> element with the CSS classes "bkg-img bkg-position-top", 
+and use inline style to insert the background image file i.e. [style="background-image:url('/css/images/orion-backdrop.jpg');"]
+
 -->
     <div 
-      class="body-content bkg-img fill d-flex flex-direction-column align-items-center justify-content-center p-5"
+      class="body-content bkg-img bkg-position-top fill d-flex flex-direction-column align-items-center justify-content-center p-5"
       style="background-image:url('img/orion-backdrop.jpg');"
     >
       <div class="rigel-default w-100 text-center text-sm-left">
