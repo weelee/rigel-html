@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rigel Canada</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="72x72" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+    <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="favicon/favicon.ico">
+    <meta name="msapplication-TileColor" content="#2b5797">
+    <meta name="msapplication-config" content="favicon/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/additionalstyles.css">
+  </head>
+  <body>
+
+<!-- 
+To make Title and Login button stay in middle of page:
+
+1. CSS : css/additionalstyles.css
+
+2. HTML Structure:
+div (container)
+- div (for Orion logo)
+  - <Orion logo image>
+- div (for title and login button)
+  - <Rigel Canada>
+  - <Login button>
+
+3. Required CSS classes
+- container div: "fill d-flex flex-direction-column align-items-center justify-content-center p-5"
+- div for Orion logo: "w-100 text-center text-sm-left"
+- div for title and login button: "w-100 p-3 flex-grow-1 text-center d-flex flex-direction-column align-items-center justify-content-center"
+
+-->
+    <div 
+      class="body-content bkg-img fill d-flex flex-direction-column align-items-center justify-content-center p-5"
+      style="background-image:url('img/orion-backdrop.jpg');"
+    >
+      <div class="rigel-default w-100 text-center text-sm-left">
+        <img 
+          id="logo_img" 
+          class="img logo-orion" 
+          src="img/Orion_White.png" 
+        >
+      </div>
+
+      <div class="w-100 p-3 flex-grow-1 text-center d-flex flex-direction-column align-items-center justify-content-center">
+        <h1 class="text-white">Rigel Canada</h1>
+        <h4>
+          <a 
+            class="btn btn-outline-white my-4 px-5 font-size-inherit"
+          >Login</a>
+        </h4>
+      </div>
+    </div>
+
+  </body>
+</html>
