@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Rigel Canada</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" sizes="72x72" href="favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <meta name="msapplication-TileColor" content="#2b5797">
+  <meta name="msapplication-config" content="favicon/browserconfig.xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="css/additionalstyles.css">
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+    crossorigin="anonymous"></script>
+  <script src="js/additionalfunctions.js"></script>
+</head>
+
+<body>
+
+  <!-- page layout -->
+  <div class="fill d-flex align-items-lg-stretch flex-direction-column flex-direction-lg-row">
+
+    <div class="flex-shrink-0 bg-theme text-white p-3 d-lg-flex align-items-stretch shadow">
+      <nav id="main-nav" class="main-menu d-lg-flex flex-direction-column align-items-stretch link-white">
+
+        <div class="flex-shrink-0 text-right text-lg-left">
+          <button 
+            type="button"
+            class="nav-toggle mb-lg-4 focus-none -js-toggle-class" 
+            data-toggle-target="#main-nav" 
+            data-toggle-class="open"
+          >
+            <span class="nav-bar"></span>
+            <span class="nav-bar"></span>
+            <span class="nav-bar"></span>
+          </button>
+        </div>
+
+        <ul class="site-nav flex-grow-1 list-unstyled mb-5 mb-lg-0">
+          <li class="dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+              <i class="glyphicon glyphicon-knight gi-2x"></i>
+              <span class="nav-text">
+                Client Strategy
+              </span>
+            </a>
+            <ul class="dropdown-menu" role="menu">
+              <li role="presentation" style="left: 38px;">
+                <a href="/Atb">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Open / Approved ATBs
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+              <i class="glyphicon glyphicon-usd gi-2x"></i>
+              <span class="nav-text">
+                Finance
+              </span>
+            </a>
+            <ul class="dropdown-menu" role="menu">
+              <li role="presentation" style="left: 38px;">
+                <a href="#">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Trade Credits Utilization
+                  </span>
+                </a>
+              </li>
+              <li role="presentation" style="left: 38px;">
+                <a href="#">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Remarketing
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+              <i class="glyphicon glyphicon-piggy-bank gi-2x"></i>
+              <span class="nav-text">
+                Media Investment
+              </span>
+            </a>
+            <ul class="dropdown-menu" role="menu">
+              <li role="presentation" style="left: 38px;">
+                <a href="/MediaPartnerAgreement">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Media Partner Agreements
+                  </span>
+                </a>
+              </li>
+
+              <li role="presentation" style="left: 38px;">
+                <a href="/MediaReconciliation">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Media Reconciliation
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="has-subnav">
+            <a href="/Admin">
+              <i class="glyphicon glyphicon-cog gi-2x"></i>
+              <span class="nav-text">
+                Admin
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a href="/Report">
+              <i class="glyphicon glyphicon-list-alt gi-2x"></i>
+              <span class="nav-text">
+                Reports
+              </span>
+            </a>
+
+          </li>
+
+        </ul>
+
+        <ul class="logout list-unstyled flex-shrink-0">
+          <form action="/Account/LogOff" id="logoutForm" method="post">
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+                <img src="img/unnamed_person.jpg" class="profile">
+                <span class="nav-text ml-2 -js-breakline-at-bracket">
+                  Last Name, First Name (CTY-DEP)
+                </span>
+              </a>
+              <ul class="dropdown-menu" role="menu">
+                <li style="margin-left: 0">
+                  <a href="javascript:document.getElementById('logoutForm').submit()">
+                    <i class="glyphicon glyphicon-log-out gi-2x"></i>
+                    <span class="nav-text">Log Off</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <input name="__RequestVerificationToken" type="hidden" value="CfDJ8KI4sb3HkTlLhqoXCRFF6AbiTMTd7z07sVCenqPIDQzKq4cgPx3A4Z3pyQUmr6-5YVVu4zPi1u8iD5bUlYBNbRwoFn9rQd_Hu9Q7OfKkdFtpPT1ZeEahIZnIpH-E396BEWwW2yC69ftdpd77XMNKpnUBs49E6KBVYbaXeQziIqv1rCuOb6km5dcH6SdsamRFpw">
+          </form>
+        </ul>
+
+      </nav>
+    </div>
+
+    <div class="flex-grow-1 p-3 overflow-lg-auto">
+      <div class="container-fluid">
+
+        <h1 class="text-theme text-uppercase my-3">Client Strategy</h1>
+
+        <div class="pt-4 mb-4">
+          <div class="d-inline-block">
+            <b>Select Advertiser</b>
+          </div>
+          <div class="d-inline-block ml-2">
+            <span class="k-widget k-combobox k-header k-combobox-clearable" style="border: solid 1px #aaa; padding-top: 0.5rem; padding-bottom: 0.5rem;"><span tabindex="-1" unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input" type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser" tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false" aria-activedescendant="f6ec21bd-c2ee-4a1f-ba16-1f9c15fd6ebb"><span unselectable="on" class="k-icon k-clear-value k-i-close" title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select" role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text" value="" data-role="combobox" aria-disabled="false"></span><script>kendo.syncReady(function(){jQuery("#Advertisers").kendoComboBox({"change":client_strategy.onChangeSelectAdvertiser,"dataTextField":"AdvertiserName","dataValueField":"AdvertiserId","placeholder":"Select an Advertiser","suggest":true,"dataSource":[{"AdvertiserId":"a802fa2e-9c7e-4f90-ae36-e459577d0564","AdvertiserName":"Baskin Robbins"},{"AdvertiserId":"808115e2-3758-4170-8587-853c44d318fc","AdvertiserName":"Boston Pizza"},{"AdvertiserId":"cde2e3fc-f103-46de-b5ab-a6cb839a4998","AdvertiserName":"Carnival Cruises"},{"AdvertiserId":"de5d4d5d-e075-4164-871a-8150e602416a","AdvertiserName":"Coke"},{"AdvertiserId":"744425fe-0e82-439a-b1d4-b7e05bbb01ab","AdvertiserName":"Dr. Oetker"},{"AdvertiserId":"9368366a-95f1-44e8-8948-71412149b9e7","AdvertiserName":"Fitbit"},{"AdvertiserId":"d33812d4-cb01-4043-a280-db296185b28b","AdvertiserName":"Giant Tiger"},{"AdvertiserId":"3ceb8dac-2191-4a52-87fa-8d0d19c047c6","AdvertiserName":"H&M"},{"AdvertiserId":"791e6d4b-0a46-42b4-ba5b-40cb6b9de995","AdvertiserName":"Hershey's"},{"AdvertiserId":"1a2d56df-70ee-4f20-8d0e-ee2fb35b1fdd","AdvertiserName":"Informa"},{"AdvertiserId":"7504f355-a13a-408a-8ee4-58c17cc3fae3","AdvertiserName":"Intuit"},{"AdvertiserId":"98b9dbca-c684-4088-ad16-6d91b603548d","AdvertiserName":"Jelly Belly"},{"AdvertiserId":"6aaa9b6c-b1de-4217-bc93-9839e31f29a0","AdvertiserName":"Kijiji"},{"AdvertiserId":"c8e64b8f-3cb2-46dc-9f83-789a18da2bb8","AdvertiserName":"Labatt"},{"AdvertiserId":"f8b57e18-3da2-44c2-9c89-11537f46bee4","AdvertiserName":"McCormick"},{"AdvertiserId":"385d03d6-3885-4f9e-b116-42348252e05a","AdvertiserName":"Nestle"},{"AdvertiserId":"51bb2eae-7880-44c5-8700-b1b063967a15","AdvertiserName":"RBC"},{"AdvertiserId":"77a8ca18-bb0c-430b-977a-df39bb7ea6c8","AdvertiserName":"Rinnai"},{"AdvertiserId":"2be2c415-75f3-4771-9dd7-709ccd8b26e0","AdvertiserName":"SEAWORLD ENTERTAINMENT"},{"AdvertiserId":"894f32dd-2a40-4d8b-bd93-17356b3a489f","AdvertiserName":"Six Flags (La Ronde)"},{"AdvertiserId":"dd54dab0-83ea-48a5-ad6d-5b7e5f1001fa","AdvertiserName":"Sleep Country"},{"AdvertiserId":"c00c222f-aed9-4ef5-8f17-a1c397d2b247","AdvertiserName":"Sleep Country"},{"AdvertiserId":"dc2e31bb-4128-490c-b0db-0f211203996b","AdvertiserName":"Sony"},{"AdvertiserId":"2c8aa474-cbb5-4e57-8155-a9b500dd15d3","AdvertiserName":"Test Rigel Canada Notification"},{"AdvertiserId":"52e31690-013c-4cda-b2d4-b42bd1552cb6","AdvertiserName":"THE HERSHEY COMPANY"},{"AdvertiserId":"f6416e6a-9333-4607-9212-0c5aa25ded13","AdvertiserName":"Tim Hortons"},{"AdvertiserId":"059e4f88-f769-4102-8f47-a8c87b5d8f99","AdvertiserName":"Victoria's Secret"},{"AdvertiserId":"c216ff32-4e74-4301-b80e-7928dbc4186a","AdvertiserName":"Vizio"}]});});</script>
+          </div>
+        </div>
+
+        <p>Quisque elit nibh, sollicitudin et quam ac, tempor tempus enim. Nulla bibendum, eros quis gravida tristique,
+          odio orci condimentum metus, at dignissim tortor arcu nec sem. Praesent commodo arcu vel est fringilla
+          condimentum. Donec ultricies est non ligula finibus, sed posuere metus vehicula. Integer vel ante risus. Etiam
+          ultrices aliquet nibh a pretium. Nullam sollicitudin nibh tortor, quis volutpat nisi consequat quis.</p>
+        <p>Aenean pellentesque tortor risus, in consequat purus porttitor quis. Quisque eu cursus massa. Etiam et
+          ultricies urna. Quisque id vulputate neque. Suspendisse varius sit amet ex a dapibus. In laoreet lacus in sem
+          ultrices maximus. Sed laoreet eros non purus sollicitudin aliquam. Aliquam nec laoreet est, id vestibulum
+          mauris. Praesent ullamcorper enim a sapien ultricies eleifend. Suspendisse pellentesque ullamcorper tempor.
+          Vivamus sit amet venenatis nisl, vel placerat velit. Curabitur quis purus velit.</p>
+        <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Fusce egestas
+          massa orci, ac cursus eros dictum vitae. Nam eu vulputate ipsum. Ut molestie urna at metus egestas, eget
+          sodales purus condimentum. Suspendisse ante lacus, pulvinar dapibus fringilla id, commodo sit amet leo. Donec
+          sit amet eleifend nibh, sed sagittis massa. Sed eleifend nisl a rutrum viverra. Integer libero elit, aliquam
+          sit amet odio ut, malesuada lacinia leo. Sed aliquet nisl lorem, non lobortis ligula bibendum eget. Interdum et
+          malesuada fames ac ante ipsum primis in faucibus.</p>
+        <p>Sed venenatis nec magna sit amet porttitor. Aenean in lacinia sapien. Donec nisi neque, placerat nec orci ut,
+          congue egestas lacus. Suspendisse potenti. Donec ultricies eget nibh at ullamcorper. Integer accumsan fringilla
+          magna quis tempor. Suspendisse potenti. Curabitur felis lorem, dignissim non aliquet sed, tempus quis nibh. Sed
+          interdum est lectus, vel commodo magna ullamcorper eget.</p>
+        <p>Fusce nibh nibh, aliquet nec urna at, dignissim vehicula erat. Interdum et malesuada fames ac ante ipsum
+          primis in faucibus. In mauris mi, aliquam id mauris sed, commodo finibus risus. Integer non orci in ligula
+          bibendum sodales. Etiam sed risus eu est suscipit porttitor id non tellus. Sed porta mi sed quam auctor
+          dignissim. Cras orci ligula, rutrum quis tortor at, viverra consectetur nisl. Aenean consectetur ligula nec
+          dolor posuere, a dictum tellus feugiat. Etiam luctus felis nec tellus tincidunt bibendum. Quisque sapien dolor,
+          tempus quis felis ut, tempor faucibus enim Pellentesque nibh nibh, accumsan et eleifend sed, blandit et metus.
+          Proin blandit dignissim lectus sed placerat. Ut quis iaculis lorem. Donec dignissim sagittis nulla a eleifend.
+          Aenean congue, libero quis pretium condimentum, velit libero pellentesque nulla, vitae commodo nibh velit non
+          turpis. Mauris sit amet accumsan nulla. Nullam imperdiet nisi et sodales consequat.</p>
+        <p>Etiam facilisis, tortor ut consequat eleifend, odio nunc vestibulum lorem, nec pellentesque tellus justo
+          euismod enim. Sed malesuada ante eu libero vulputate egestas. Morbi ac egestas lorem. Etiam vehicula in sem
+          eget sodales. Ut tempor enim quis libero ullamcorper rutrum. Morbi aliquam magna ut magna pulvinar varius.
+          Suspendisse eget libero arcu. Nulla cursus mattis augue id tempus. Phasellus lacus velit, egestas nec leo at,
+          lobortis pharetra lacus. Maecenas commodo elementum pretium. Nunc convallis ligula sit amet diam facilisis, a
+          maximus velit condimentum. Sed elementum hendrerit est, sit amet consequat mauris egestas ac.</p>
+        <p>Nullam sit amet turpis sodales, semper augue non, euismod lacus. Maecenas sit amet sagittis magna, a ultricies
+          urna. Phasellus quis neque diam. Vivamus vitae ligula ut massa tincidunt congue vitae nec eros. Suspendisse
+          justo lorem, efficitur non rutrum nec, blandit in leo. Aenean sodales vehicula sollicitudin. Donec rhoncus diam
+          quis sapien tempus tincidunt. Integer vitae odio eget nulla dictum aliquet. Donec et elementum odio, nec ornare
+          sapien. Vivamus lacus elit, semper molestie fermentum et, porttitor non velit. Mauris ultricies enim eu nibh
+          finibus facilisis. Curabitur vitae euismod urna.</p>
+        <p>Vestibulum convallis dolor nunc, a facilisis lectus dapibus eu. Curabitur auctor purus vel sem consequat
+          maximus. Proin ac auctor elit. Vestibulum sed elit est. Maecenas viverra augue et odio venenatis aliquam. Nulla
+          interdum faucibus nulla pulvinar egestas. Aliquam tempor accumsan purus, eget eleifend quam aliquet sed. Cras
+          fringilla fringilla est, quis pretium augue gravida sit amet. Mauris in lacus ac velit porta efficitur eget vel
+          eros. Pellentesque nec sapien dictum lorem ultricies aliquam id quis turpis. Aenean id fermentum metus, ac
+          eleifend purus. Duis ut efficitur sem. Ut rutrum eu magna tempus lacinia. In fermentum augue quis orci
+          sagittis, ut accumsan neque posuere. Nam lacus ex, lacinia sed purus ac, finibus efficitur turpis. Donec
+          gravida magna eget arcu tincidunt scelerisque.</p>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

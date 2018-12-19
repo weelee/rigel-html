@@ -14,6 +14,8 @@
     <meta name="theme-color" content="#ffffff">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
     <link rel="stylesheet" href="css/additionalstyles.css">
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
   </head>
   <body>
 
@@ -33,18 +35,22 @@ div (container)
 3. Required CSS classes
 - container div: "fill d-flex flex-direction-column align-items-center justify-content-center p-5"
 - div for Orion logo: "w-100 text-center text-sm-left"
+- img for Orion logo (for size control): "logo-orion"
 - div for title and login button: "w-100 p-3 flex-grow-1 text-center d-flex flex-direction-column align-items-center justify-content-center"
 
 4. Recommendation for background image
-Use background image so that it will not be distorted.
+Use CSS background-image instead of <img [src]> so that it will not be distorted.
 Place it in the <div.fill> element with the CSS classes "bkg-img bkg-position-top", 
 and use inline style to insert the background image file i.e. [style="background-image:url('/css/images/orion-backdrop.jpg');"]
 
 -->
+    <!-- CONTAINER: -->
     <div 
       class="body-content bkg-img bkg-position-top fill d-flex flex-direction-column align-items-center justify-content-center p-5"
       style="background-image:url('img/orion-backdrop.jpg');"
     >
+
+      <!-- Orion Logo: -->
       <div class="rigel-default w-100 text-center text-sm-left">
         <img 
           id="logo_img" 
@@ -52,7 +58,9 @@ and use inline style to insert the background image file i.e. [style="background
           src="img/Orion_White.png" 
         >
       </div>
+      <!-- /Orion Logo -->
 
+      <!-- Rigel Canada and Login button: -->
       <div class="w-100 p-3 flex-grow-1 text-center d-flex flex-direction-column align-items-center justify-content-center">
         <h1 class="text-white">Rigel Canada</h1>
         <h4>
@@ -61,7 +69,10 @@ and use inline style to insert the background image file i.e. [style="background
           >Login</a>
         </h4>
       </div>
+      <!-- /Rigel Canada and Login button -->
+
     </div>
+    <!-- /CONTAINER -->
 
   </body>
 </html>

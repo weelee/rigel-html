@@ -1,3 +1,38 @@
+.focus-none:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.bg-white {
+  background-color: #fff;
+}
+
+.link-white a {
+  color: #fff;
+}
+
+.link-white a:hover,
+.link-white a:focus,
+.link-white a:active {
+  color: #fff;
+}
+
+.text-theme {
+  color: #7399c6;
+}
+
+.bg-theme {
+  background-color: #7399c6;
+}
+
+.border-theme {
+  border-color: #7399c6;
+}
+
 .btn-outline-white {
   border-style: solid;
   border-width: 1px;
@@ -42,9 +77,38 @@
   padding-left: 3rem;
 }
 
+.pt-4 { 
+  padding-top: 1.5rem;
+}
+
+.pt-5 { 
+  padding-top: 3rem;
+}
+
 .my-4 {
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
+}
+
+.ml-1 {
+  margin-left: 0.25rem;
+}
+
+.ml-2 {
+  margin-left: 0.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.mb-5 {
+  margin-bottom: 3rem;
+}
+
+.my-3 { 
+  margin-top: 1rem;
+  margin-bottom: 1rem;
 }
 
 .w-100 {
@@ -101,6 +165,10 @@
   flex-shrink: 1;
 }
 
+.align-self-end {
+  align-self: flex-end;
+}
+
 .d-inline-block {
   display: inline-block !important;
 }
@@ -121,9 +189,122 @@
   overflow: auto;
 }
 
+.shadow { 
+  box-shadow: 0 0 12px 0 rgba(0,0,0,0.5);
+}
+
 .logo-orion {
   width: auto;
   height: 25px;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+}
+
+.main-menu ul:not([class*="my-"]):not([class*="mb-"]) {
+  margin-bottom: 0;
+}
+
+.main-menu:not(.open) ul {
+  display: none;
+}
+
+.main-menu:not(.open) .nav-text,
+.main-menu:not(.open) .dropdown-menu {
+  display: none;
+}
+
+.main-menu li a {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.main-menu .dropdown-toggle:hover,
+.main-menu .dropdown-toggle:focus,
+.main-menu .dropdown-toggle:active {
+  text-decoration: none;
+}
+
+.main-menu .site-nav .nav-text:not(.sub) {
+  font-size: 1.75rem;
+}
+
+.main-menu .glyphicon,
+.main-menu .nav-text {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.main-menu .glyphicon {
+  font-size: 2.5rem;
+  line-height: 2.5rem;
+  margin-right: 1rem;
+  margin-left: 0.5rem;
+}
+
+.main-menu .dropdown-menu li a {
+  color: inherit;
+}
+
+.main-menu .dropdown-menu li a:hover,
+.main-menu .dropdown-menu li a:focus,
+.main-menu .dropdown-menu li a:active {
+  background-color: transparent;
+}
+
+.main-menu .dropdown-menu li a .glyphicon {
+  font-size: 1rem;
+}
+
+.main-menu .dropdown .dropdown-menu {
+  position: relative;
+  float: none;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.nav-toggle {
+  border-style: none;
+  padding-top: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
+  padding-left: 8px;
+  background-color: transparent;
+}
+
+.nav-toggle .nav-bar {
+  display: block;
+  width: 24px;
+  height: 3px;
+  border-radius: 8px;
+  background-color: #fff;
+  transition: all 0.333s;
+  transform-origin: 50% 50%; 
+}
+
+.nav-toggle .nav-bar:nth-child(2) {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.nav-toggle.open .nav-bar:nth-child(1) {
+  transform: translateY(8px) rotate(135deg);
+}
+
+.nav-toggle.open .nav-bar:nth-child(2) {
+  opacity: 0;
+  transform: scale(0);
+}
+
+.nav-toggle.open .nav-bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-135deg);
 }
 
 @media (min-width:768px) {
@@ -135,6 +316,46 @@
 
   .text-sm-left {
     text-align: left;
+  }
+
+}
+
+@media (min-width:992px) {
+
+  .d-lg-flex {
+    display: flex;
+  }
+
+  .text-lg-left { 
+    text-align: left;
+  }
+
+  .mb-lg-4 {
+    margin-bottom: 1.5rem;
+  }
+
+  .mb-lg-0 { 
+    margin-bottom: 0;
+  }
+
+  .main-menu:not(.open) ul {
+    display: block;
+  }
+
+  .flex-direction-lg-row {
+    flex-direction: row;
+  }
+
+  .flex-direction-lg-column {
+    flex-direction: column;
+  }
+
+  .align-items-lg-stretch {
+    align-items: stretch;
+  }
+
+  .overflow-lg-auto {
+    overflow: auto;
   }
 
 }
