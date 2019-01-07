@@ -1,3 +1,9 @@
+.border-bottom {
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: #ccc;
+}
+
 .focus-none:focus {
   outline: none !important;
   box-shadow: none !important;
@@ -92,6 +98,10 @@
 
 .pt-5 { 
   padding-top: 3rem;
+}
+
+.pb-3 {
+  padding-bottom: 1rem;
 }
 
 .my-0 {
