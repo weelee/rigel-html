@@ -40,7 +40,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               id="logo_img" 
               class="img logo-orion d-lg-none" 
               src="img/Orion_White.png" 
-              style="width:auto; height:28px;"
+              style="width:auto; height:2rem;"
             >
           </div>
 
@@ -180,14 +180,21 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
     <div class="flex-grow-1 p-3 overflow-lg-auto">
       <div class="container-fluid">
 
-        <h1 class="text-theme text-uppercase my-3">Client Strategy</h1>
+        <div class="d-lg-flex my-3">
+          <div class="flex-grow-1">
+            <h1 class="text-theme text-uppercase my-0">Client Strategy</h1>
+          </div>
+          <div class="flex-shrink-0 d-none d-lg-block">
+            <img src="img/Orion_theme.png" style="width:auto; height:2.75rem;">
+          </div>
+        </div>
 
         <div class="pt-4 mb-4">
           <div class="d-inline-block">
             <b>Select Advertiser</b>
           </div>
           <div class="d-inline-block ml-2">
-            <span class="k-widget k-combobox k-header k-combobox-clearable" style="border: solid 1px #aaa; padding-top: 0.5rem; padding-bottom: 0.5rem;"><span tabindex="-1" unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input" type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser" tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false" aria-activedescendant="f6ec21bd-c2ee-4a1f-ba16-1f9c15fd6ebb"><span unselectable="on" class="k-icon k-clear-value k-i-close" title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select" role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text" value="" data-role="combobox" aria-disabled="false"></span><script>kendo.syncReady(function(){jQuery("#Advertisers").kendoComboBox({"change":client_strategy.onChangeSelectAdvertiser,"dataTextField":"AdvertiserName","dataValueField":"AdvertiserId","placeholder":"Select an Advertiser","suggest":true,"dataSource":[{"AdvertiserId":"a802fa2e-9c7e-4f90-ae36-e459577d0564","AdvertiserName":"Baskin Robbins"},{"AdvertiserId":"808115e2-3758-4170-8587-853c44d318fc","AdvertiserName":"Boston Pizza"},{"AdvertiserId":"cde2e3fc-f103-46de-b5ab-a6cb839a4998","AdvertiserName":"Carnival Cruises"},{"AdvertiserId":"de5d4d5d-e075-4164-871a-8150e602416a","AdvertiserName":"Coke"},{"AdvertiserId":"744425fe-0e82-439a-b1d4-b7e05bbb01ab","AdvertiserName":"Dr. Oetker"},{"AdvertiserId":"9368366a-95f1-44e8-8948-71412149b9e7","AdvertiserName":"Fitbit"},{"AdvertiserId":"d33812d4-cb01-4043-a280-db296185b28b","AdvertiserName":"Giant Tiger"},{"AdvertiserId":"3ceb8dac-2191-4a52-87fa-8d0d19c047c6","AdvertiserName":"H&M"},{"AdvertiserId":"791e6d4b-0a46-42b4-ba5b-40cb6b9de995","AdvertiserName":"Hershey's"},{"AdvertiserId":"1a2d56df-70ee-4f20-8d0e-ee2fb35b1fdd","AdvertiserName":"Informa"},{"AdvertiserId":"7504f355-a13a-408a-8ee4-58c17cc3fae3","AdvertiserName":"Intuit"},{"AdvertiserId":"98b9dbca-c684-4088-ad16-6d91b603548d","AdvertiserName":"Jelly Belly"},{"AdvertiserId":"6aaa9b6c-b1de-4217-bc93-9839e31f29a0","AdvertiserName":"Kijiji"},{"AdvertiserId":"c8e64b8f-3cb2-46dc-9f83-789a18da2bb8","AdvertiserName":"Labatt"},{"AdvertiserId":"f8b57e18-3da2-44c2-9c89-11537f46bee4","AdvertiserName":"McCormick"},{"AdvertiserId":"385d03d6-3885-4f9e-b116-42348252e05a","AdvertiserName":"Nestle"},{"AdvertiserId":"51bb2eae-7880-44c5-8700-b1b063967a15","AdvertiserName":"RBC"},{"AdvertiserId":"77a8ca18-bb0c-430b-977a-df39bb7ea6c8","AdvertiserName":"Rinnai"},{"AdvertiserId":"2be2c415-75f3-4771-9dd7-709ccd8b26e0","AdvertiserName":"SEAWORLD ENTERTAINMENT"},{"AdvertiserId":"894f32dd-2a40-4d8b-bd93-17356b3a489f","AdvertiserName":"Six Flags (La Ronde)"},{"AdvertiserId":"dd54dab0-83ea-48a5-ad6d-5b7e5f1001fa","AdvertiserName":"Sleep Country"},{"AdvertiserId":"c00c222f-aed9-4ef5-8f17-a1c397d2b247","AdvertiserName":"Sleep Country"},{"AdvertiserId":"dc2e31bb-4128-490c-b0db-0f211203996b","AdvertiserName":"Sony"},{"AdvertiserId":"2c8aa474-cbb5-4e57-8155-a9b500dd15d3","AdvertiserName":"Test Rigel Canada Notification"},{"AdvertiserId":"52e31690-013c-4cda-b2d4-b42bd1552cb6","AdvertiserName":"THE HERSHEY COMPANY"},{"AdvertiserId":"f6416e6a-9333-4607-9212-0c5aa25ded13","AdvertiserName":"Tim Hortons"},{"AdvertiserId":"059e4f88-f769-4102-8f47-a8c87b5d8f99","AdvertiserName":"Victoria's Secret"},{"AdvertiserId":"c216ff32-4e74-4301-b80e-7928dbc4186a","AdvertiserName":"Vizio"}]});});</script>
+            <span class="k-widget k-combobox k-header k-combobox-clearable" style="border: solid 1px #aaa; padding-top: 0.5rem; padding-bottom: 0.5rem;"><span tabindex="-1" unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input" type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser" tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false" aria-activedescendant="f6ec21bd-c2ee-4a1f-ba16-1f9c15fd6ebb"><span unselectable="on" class="k-icon k-clear-value k-i-close" title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select" role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text" value="" data-role="combobox" aria-disabled="false"></span>
           </div>
         </div>
 
