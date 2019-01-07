@@ -29,6 +29,15 @@
   background-color: #7399c6;
 }
 
+.bg-theme-grad-responsive {
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#263d5e+0,7399c6+100 */
+  background: rgb(38,61,94); /* Old browsers */
+  background: -moz-linear-gradient(left, rgba(38,61,94,1) 0%, rgba(115,153,198,1) 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(left, rgba(38,61,94,1) 0%,rgba(115,153,198,1) 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to right, rgba(38,61,94,1) 0%,rgba(115,153,198,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#263d5e', endColorstr='#7399c6',GradientType=1 ); /* IE6-9 */
+}
+
 .border-theme {
   border-color: #7399c6;
 }
@@ -88,6 +97,11 @@
 .my-4 {
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
+}
+
+.my-5 {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
 }
 
 .ml-1 {
@@ -322,6 +336,10 @@
 
 @media (min-width:992px) {
 
+  .d-lg-none {
+    display: none !important;
+  }
+
   .d-lg-flex {
     display: flex;
   }
@@ -332,6 +350,11 @@
 
   .mb-lg-4 {
     margin-bottom: 1.5rem;
+  }
+
+  .my-lg-0 {
+    margin-top: 0;
+    margin-bottom: 0;
   }
 
   .mb-lg-0 { 
@@ -356,6 +379,15 @@
 
   .overflow-lg-auto {
     overflow: auto;
+  }
+
+  .bg-theme-grad-responsive {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#7399c6+1,263d5e+100 */
+    background: rgb(115,153,198); /* Old browsers */
+    background: -moz-linear-gradient(top, rgba(115,153,198,1) 1%, rgba(38,61,94,1) 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top, rgba(115,153,198,1) 1%,rgba(38,61,94,1) 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom, rgba(115,153,198,1) 1%,rgba(38,61,94,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7399c6', endColorstr='#263d5e',GradientType=0 ); /* IE6-9 */
   }
 
 }
