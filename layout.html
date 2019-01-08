@@ -30,21 +30,21 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
   <!-- page layout -->
   <div class="fill d-flex align-items-lg-stretch flex-direction-column flex-direction-lg-row">
 
-    <div class="flex-shrink-0 bg-theme-grad-responsive text-white p-3 d-lg-flex align-items-stretch shadow">
+    <div class="flex-shrink-0 bg-theme-grad-responsive text-white d-lg-flex align-items-stretch shadow">
       <nav id="main-nav" class="main-menu d-lg-flex flex-direction-column align-items-stretch link-white">
 
         <div class="flex-shrink-0 d-flex align-items-center">
 
-          <div class="flex-shrink-0">
+          <div class="flex-shrink-0 p-3 d-lg-none">
             <img 
               id="logo_img" 
-              class="img logo-orion d-lg-none" 
+              class="img logo-orion" 
               src="img/Orion_White.png" 
               style="width:auto; height:2rem;"
             >
           </div>
 
-          <div class="flex-grow-1 text-right text-lg-left">
+          <div class="flex-grow-1 text-right text-lg-left p-3">
             <button 
               type="button"
               class="nav-toggle mb-lg-4 focus-none -js-toggle-class" 
@@ -58,7 +58,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
           </div>
         </div>
 
-        <ul class="site-nav flex-grow-1 list-unstyled my-5 my-lg-0">
+        <ul class="site-nav flex-grow-1 list-unstyled my-4 my-lg-0">
           <li class="dropdown">
             <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
               <i class="glyphicon glyphicon-knight gi-2x"></i>
@@ -67,7 +67,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </span>
             </a>
             <ul class="dropdown-menu" role="menu">
-              <li role="presentation" style="left: 38px;">
+              <li role="presentation">
                 <a href="/Atb">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
@@ -85,7 +85,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </span>
             </a>
             <ul class="dropdown-menu" role="menu">
-              <li role="presentation" style="left: 38px;">
+              <li role="presentation">
                 <a href="#">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
@@ -93,7 +93,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   </span>
                 </a>
               </li>
-              <li role="presentation" style="left: 38px;">
+              <li role="presentation">
                 <a href="#">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
@@ -111,7 +111,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </span>
             </a>
             <ul class="dropdown-menu" role="menu">
-              <li role="presentation" style="left: 38px;">
+              <li role="presentation">
                 <a href="/MediaPartnerAgreement">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
@@ -120,7 +120,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                 </a>
               </li>
 
-              <li role="presentation" style="left: 38px;">
+              <li role="presentation">
                 <a href="/MediaReconciliation">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
@@ -158,7 +158,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
                 <img src="img/unnamed_person.jpg" class="profile">
                 <span class="nav-text ml-2 -js-breakline-at-bracket">
-                  Last Name, First Name (CTY-DEP)
+                  Lastnamebond, Firstnamejames (CTY-DEP)
                 </span>
               </a>
               <ul class="dropdown-menu" role="menu">
@@ -177,19 +177,113 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
       </nav>
     </div>
 
-    <div class="flex-grow-1 p-3 overflow-lg-auto">
+    <div class="flex-grow-1 px-3 overflow-lg-auto">
       <div class="container-fluid">
 
-        <div class="d-lg-flex my-3 pb-3 border-bottom border-theme">
-          <div class="flex-grow-1">
-            <h1 class="text-theme text-uppercase my-0">Client Strategy</h1>
+        <div class="d-lg-flex align-items-start mb-4">
+          <div class="flex-grow-1 align-self-end">
+            <h1 class="text-neutral3 font-weight-bold text-uppercase mt-5 mb-2 mt-lg-0">Client Strategy</h1>
+            <h3 class="text-neutral1 my-0">Report Status &amp; Download</h3>
           </div>
-          <div class="flex-shrink-0 d-none d-lg-block">
-            <img src="img/Orion_theme.png" style="width:auto; height:2.75rem;">
+          <div class="flex-shrink-0 d-none d-lg-block bg-neutral1 mr-5 p-3 pt-logo">
+            <img src="img/orion_vertical_white.png" style="width:35px; height:auto;">
           </div>
         </div>
 
-        <div class="pt-4 mb-4">
+        <div class="my-5 py-3 border-top border-bottom border-y-dotted">
+          <div class="row">
+            <div class="col-xs-12 col-sm-6 col-md-4 my-3 my-lg-0">
+
+              <table class="w-100 w-md-auto">
+                <tr>
+                  <td class="pr-3">
+                    <b>Agreement Name:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    Burkhart OOH Test
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pr-3">
+                    <b>Agreement Type:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    Investment
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pr-3">
+                    <b>Cash Value:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    $99.99
+                  </td>
+                </tr>
+              </table>
+
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4 my-3 my-lg-0">
+
+              <table class="w-100 w-md-auto">
+                <tr>
+                  <td class="pr-3">
+                    <b>Consideration Amount:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    $9.99
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pr-3">
+                    <b>Media Type:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    OOH
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pr-3">
+                    <b>Trade Value:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    $0.99
+                  </td>
+                </tr>
+              </table>
+
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4 my-3 my-lg-0">
+
+              <table class="w-100 w-md-auto">
+                <tr>
+                  <td class="pr-3">
+                    <b>Start Date:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    November 30, 2015
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pr-3">
+                    <b>End Date:</b>
+                  </td>
+                  <td class="text-right text-md-left">
+                    November 31, 2019
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pr-3">
+                  </td>
+                  <td>
+                  </td>
+                </tr>
+              </table>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="my-4">
           <div class="d-inline-block">
             <b>Select Advertiser</b>
           </div>
@@ -197,6 +291,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
             <span class="k-widget k-combobox k-header k-combobox-clearable" style="border: solid 1px #aaa; padding-top: 0.5rem; padding-bottom: 0.5rem;"><span tabindex="-1" unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input" type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser" tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false" aria-activedescendant="f6ec21bd-c2ee-4a1f-ba16-1f9c15fd6ebb"><span unselectable="on" class="k-icon k-clear-value k-i-close" title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select" role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text" value="" data-role="combobox" aria-disabled="false"></span>
           </div>
         </div>
+
 
         <p>Quisque elit nibh, sollicitudin et quam ac, tempor tempus enim. Nulla bibendum, eros quis gravida tristique,
           odio orci condimentum metus, at dignissim tortor arcu nec sem. Praesent commodo arcu vel est fringilla
