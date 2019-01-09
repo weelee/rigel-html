@@ -592,6 +592,10 @@ ul.logout li.dropdown {
     flex-basis: auto !important;
   }
 
+  .text-sm-left {
+    text-align: left;
+  }
+
 }
 
 @media (max-width:767px) {
@@ -729,5 +733,5 @@ ul.logout li.dropdown {
 }
 
 @media (min-width:1200px) {
-  
+
 }
