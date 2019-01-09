@@ -1,3 +1,41 @@
+/*
+Bootstrap 3 + Bootstrap 4 polyfills 
+===================================
+
+IMPORTANT NOTE:
+Bootstrap 3 breakpoints: xs: (all screen sizes), sm: >= 768px, md: >= 992px, lg: >= 1200px
+Bootstrap 4 breakpoints: (default): (all screen sizes), sm: >= 576px, md: >= 768px, lg: >= 992px, xl: > 1200px
+
+Therefore,
+- sm in Bootstrap 3 == md in Bootstrap 4
+- md in Bootstrap 3 == lg in Bootstrap 4
+- lg in Bootstrap 3 == xl in Bootstrap 4
+
+Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills which follows the Bootstrap 4 breakpoint names.
+*/
+
+
+/* START: Bootstrap 4 polyfills: */
+.float-none {
+  float: none !important;
+}
+
+.align-top {
+  vertical-align: top;
+}
+
+.align-middle {
+  vertical-align: middle;
+}
+
+.align-bottom {
+  vertical-align: bottom;
+}
+
+.align-baseline {
+  vertical-align: baseline;
+}
+
 .border-bottom {
   border-bottom-style: solid;
   border-bottom-width: 1px;
@@ -13,6 +51,11 @@
 .border-y-dotted {
   border-top-style: dotted;
   border-bottom-style: dotted;
+}
+
+.border-y-dashed {
+  border-top-style: dashed;
+  border-bottom-style: dashed;
 }
 
 .focus-none:focus {
@@ -43,84 +86,11 @@
   text-decoration: none;
 }
 
-.text-neutral1{
-  color: #7399c6;
-}
-
-.bg-neutral1{
-  background-color: #7399c6;
-}
-
-.border-neutral1{
-  border-color: #7399c6;
-}
-
-.text-neutral2{
-  color: #283646;
-}
-
-.bg-neutral2{
-  background-color: #283646;
-}
-
-.border-neutral2{
-  border-color: #283646;
-}
-
-.text-neutral3 {
-  color: #557293;
-}
-
-.bg-neutral3 {
-  background-color: #557293;
-}
-
-.border-neutral3 {
-  border-color: #557293;
-}
-
-.text-dynamic1 {
-  color: #51A7F9;
-}
-
-.bg-dynamic1 {
-  background-color: #51A7F9;
-}
-
-.border-dynamic1 {
-  border-color: #51A7F9;
-}
-
-.text-dynamic2 {
-  color: #F5D328;
-}
-
-.bg-dynamic2 {
-  background-color: #F5D328;
-}
-
-.border-dynamic2 {
-  border-color: #F5D328;
-}
-
-.bg-theme-grad-responsive {
-  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#7399c6+0,283646+100 */
-  background: rgb(115,153,198); /* Old browsers */
-  background: -moz-linear-gradient(left, rgba(115,153,198,1) 0%, rgba(40,54,70,1) 100%); /* FF3.6-15 */
-  background: -webkit-linear-gradient(left, rgba(115,153,198,1) 0%,rgba(40,54,70,1) 100%); /* Chrome10-25,Safari5.1-6 */
-  background: linear-gradient(to right, rgba(115,153,198,1) 0%,rgba(40,54,70,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
-  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7399c6', endColorstr='#283646',GradientType=1 ); /* IE6-9 */
-}
-
 .btn-outline-white {
   border-style: solid;
   border-width: 1px;
   border-color: #fff;
   color: #fff;
-}
-
-.font-size-inherit {
-  font-size: inherit;
 }
 
 .btn-outline-white:hover,
@@ -271,10 +241,6 @@
   width: 100%;
 }
 
-.text-white {
-  color: #fff;
-}
-
 .bkg-img {
   background-size: cover;
   background-repeat: no-repeat;
@@ -285,16 +251,31 @@
   background-position-y: 0;
 }
 
-.text-white {
-  color: #fff;
-}
-
 .d-none {
   display: none !important;
 }
 
+
+.flex-fill {
+  flex-grow: 1 !important;
+  flex-shrink: 1 !important;
+  flex-basis: auto !important;
+}
+
 .d-flex {
   display: flex !important;
+}
+
+.d-flex > [class*="col-"] {
+  float: none;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.justify-content-between {
+  justify-content: space-between;
 }
 
 .align-items-start {
@@ -337,16 +318,91 @@
   flex-shrink: 1;
 }
 
-.align-self-end {
-  align-self: flex-end;
-}
-
 .d-inline-block {
   display: inline-block !important;
 }
 
 .position-absolute {
   position: absolute;
+}
+
+.shadow { 
+  box-shadow: 0 0 12px 0 rgba(0,0,0,0.5);
+}
+
+/* END: Bootstrap 4 polyfills: */
+
+.text-neutral1{
+  color: #7399c6;
+}
+
+.bg-neutral1{
+  background-color: #7399c6;
+}
+
+.border-neutral1{
+  border-color: #7399c6;
+}
+
+.text-neutral2{
+  color: #283646;
+}
+
+.bg-neutral2{
+  background-color: #283646;
+}
+
+.border-neutral2{
+  border-color: #283646;
+}
+
+.text-neutral3 {
+  color: #557293;
+}
+
+.bg-neutral3 {
+  background-color: #557293;
+}
+
+.border-neutral3 {
+  border-color: #557293;
+}
+
+.text-dynamic1 {
+  color: #51A7F9;
+}
+
+.bg-dynamic1 {
+  background-color: #51A7F9;
+}
+
+.border-dynamic1 {
+  border-color: #51A7F9;
+}
+
+.text-dynamic2 {
+  color: #F5D328;
+}
+
+.bg-dynamic2 {
+  background-color: #F5D328;
+}
+
+.border-dynamic2 {
+  border-color: #F5D328;
+}
+
+.bg-theme-grad-responsive {
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#7399c6+0,283646+100 */
+  background: rgb(115,153,198); /* Old browsers */
+  background: -moz-linear-gradient(left, rgba(115,153,198,1) 0%, rgba(40,54,70,1) 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(left, rgba(115,153,198,1) 0%,rgba(40,54,70,1) 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to right, rgba(115,153,198,1) 0%,rgba(40,54,70,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7399c6', endColorstr='#283646',GradientType=1 ); /* IE6-9 */
+}
+
+.font-size-inherit {
+  font-size: inherit;
 }
 
 .fill {
@@ -359,10 +415,6 @@
 
 .overflow-auto {
   overflow: auto;
-}
-
-.shadow { 
-  box-shadow: 0 0 12px 0 rgba(0,0,0,0.5);
 }
 
 .logo-orion {
@@ -402,17 +454,23 @@
   font-size: 1.75rem;
 }
 
-.main-menu .glyphicon,
+.main-menu .item-icon,
 .main-menu .nav-text {
   display: inline-block;
   vertical-align: middle;
 }
 
-.main-menu .glyphicon {
+.main-menu .item-icon {
+  width: 42px;
+}
+
+.main-menu .nav-text {
+  margin-left: 0.5rem;
+}
+
+.main-menu .item-icon .glyphicon {
   font-size: 2.5rem;
   line-height: 2.5rem;
-  margin-right: 1rem;
-  margin-left: 0.5rem;
 }
 
 .main-menu .dropdown-menu li a {
@@ -429,7 +487,14 @@
   font-size: 1rem;
 }
 
-ul.site-nav > li,
+ul.site-nav > li
+{
+  padding-top: 0.5rem;
+  padding-right: 1rem;
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;
+}
+
 ul.logout li.dropdown {
   padding-top: 1rem;
   padding-right: 1rem;
@@ -460,7 +525,10 @@ ul.logout li.dropdown {
   border: none;
   box-shadow: none;
   padding: 0;
-  margin: 0;
+  margin-top: 1rem;
+  margin-right: 0;
+  margin-bottom: 0;
+  margin-left: 0;
   min-width: 0;
 }
 
@@ -501,7 +569,48 @@ ul.logout li.dropdown {
   transform: translateY(-8px) rotate(-135deg);
 }
 
+@media (max-width:575px) {
+
+}
+
+@media (min-width:576px) {
+  .d-sm-flex {
+    display: flex;
+  }
+
+  .d-sm-flex > [class*="col-"] {
+    float: none;
+  }
+
+  .w-sm-auto {
+    width: auto;
+  }
+
+  .flex-sm-fill {
+    flex-grow: 1 !important;
+    flex-shrink: 1 !important;
+    flex-basis: auto !important;
+  }
+
+}
+
+@media (max-width:767px) {
+
+  .table-sm-striped > tbody > tr:nth-of-type(odd) {
+    background-color: rgba(150,159,171,0.2);
+  }
+
+}
+
 @media (min-width:768px) {
+
+  .d-md-flex {
+    display: flex;
+  }
+
+  .d-md-flex > [class*="col-"] {
+    float: none;
+  }
 
   .logo-orion {
     width: auto;
@@ -516,9 +625,26 @@ ul.logout li.dropdown {
     width: auto;
   }
 
+  .flex-md-fill {
+    flex-grow: 1 !important;
+    flex-shrink: 1 !important;
+    flex-basis: auto !important;
+  }
+}
+
+@media (max-width: 991px) {
+
 }
 
 @media (min-width:992px) {
+
+  .w-lg-auto {
+    width: auto;
+  }
+
+  .d-lg-flex {
+    display: flex;
+  }
 
   .d-lg-none {
     display: none !important;
@@ -526,6 +652,10 @@ ul.logout li.dropdown {
 
   .d-lg-flex {
     display: flex;
+  }
+
+  .d-lg-flex > [class*="col-"] {
+    float: none;
   }
 
   .d-lg-block {
@@ -565,6 +695,16 @@ ul.logout li.dropdown {
     flex-direction: column;
   }
 
+  .flex-lg-fill {
+    flex-grow: 1 !important;
+    flex-shrink: 1 !important;
+    flex-basis: auto !important;
+  }
+
+  .flex-grow-lg-1 {
+    flex-grow: 1;
+  }
+
   .align-items-lg-stretch {
     align-items: stretch;
   }
@@ -582,4 +722,12 @@ ul.logout li.dropdown {
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7399c6', endColorstr='#283646',GradientType=0 ); /* IE6-9 */
   }
 
+}
+
+@media (max-width:1199px) {
+
+}
+
+@media (min-width:1200px) {
+  
 }

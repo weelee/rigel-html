@@ -44,7 +44,9 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
             >
           </div>
 
-          <div class="flex-grow-1 text-right text-lg-left p-3">
+          <div class="flex-grow-1 d-lg-none"></div>
+
+          <div class="flex-shrink-0 p-3">
             <button 
               type="button"
               class="nav-toggle mb-lg-4 focus-none -js-toggle-class" 
@@ -56,12 +58,16 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               <span class="nav-bar"></span>
             </button>
           </div>
+
         </div>
 
         <ul class="site-nav flex-grow-1 list-unstyled my-4 my-lg-0">
-          <li class="dropdown">
+
+          <li class="dropdown active">
             <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
-              <i class="glyphicon glyphicon-knight gi-2x"></i>
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-knight gi-2x"></i>
+              </div>
               <span class="nav-text">
                 Client Strategy
               </span>
@@ -77,9 +83,12 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </li>
             </ul>
           </li>
+
           <li class="dropdown">
             <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
-              <i class="glyphicon glyphicon-usd gi-2x"></i>
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-usd gi-2x"></i>
+              </div>
               <span class="nav-text">
                 Finance
               </span>
@@ -103,9 +112,12 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </li>
             </ul>
           </li>
+
           <li class="dropdown">
             <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
-              <i class="glyphicon glyphicon-piggy-bank gi-2x"></i>
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-piggy-bank gi-2x"></i>
+              </div>
               <span class="nav-text">
                 Media Investment
               </span>
@@ -133,7 +145,9 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
 
           <li class="has-subnav">
             <a href="/Admin">
-              <i class="glyphicon glyphicon-cog gi-2x"></i>
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-cog gi-2x"></i>
+              </div>
               <span class="nav-text">
                 Admin
               </span>
@@ -142,7 +156,9 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
 
           <li>
             <a href="/Report">
-              <i class="glyphicon glyphicon-list-alt gi-2x"></i>
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-list-alt gi-2x"></i>
+              </div>
               <span class="nav-text">
                 Reports
               </span>
@@ -190,30 +206,30 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
           </div>
         </div>
 
-        <div class="my-5 py-3 border-top border-bottom border-y-dotted">
-          <div class="row">
-            <div class="col-xs-12 col-sm-6 col-md-4 my-3 my-lg-0">
+        <div class="my-5 py-3 border-top border-bottom border-neutral1 border-y-dashed">
+          <div class="row d-sm-flex flex-wrap">
+            <div class="col-xs-12 col-sm-6 flex-grow-1 w-lg-auto my-3 my-lg-0">
 
-              <table class="w-100 w-md-auto">
+              <table class="w-100 w-md-auto table-sm-striped">
                 <tr>
-                  <td class="pr-3">
-                    <b>Agreement Name:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    Agreement Name:
                   </td>
                   <td class="text-right text-md-left">
-                    Burkhart OOH Test
+                    Burkhart OOH Test Bla Bla Bla
                   </td>
                 </tr>
                 <tr>
-                  <td class="pr-3">
-                    <b>Agreement Type:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                  Agreement Type:
                   </td>
                   <td class="text-right text-md-left">
                     Investment
                   </td>
                 </tr>
                 <tr>
-                  <td class="pr-3">
-                    <b>Cash Value:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    Cash Value:
                   </td>
                   <td class="text-right text-md-left">
                     $99.99
@@ -222,28 +238,28 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </table>
 
             </div>
-            <div class="col-xs-12 col-sm-6 col-md-4 my-3 my-lg-0">
+            <div class="col-xs-12 w-md-auto flex-grow-lg-1 my-3 my-lg-0">
 
-              <table class="w-100 w-md-auto">
+              <table class="w-100 w-md-auto table-sm-striped">
                 <tr>
-                  <td class="pr-3">
-                    <b>Consideration Amount:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    Consideration Amount:
                   </td>
                   <td class="text-right text-md-left">
                     $9.99
                   </td>
                 </tr>
                 <tr>
-                  <td class="pr-3">
-                    <b>Media Type:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    Media Type:
                   </td>
                   <td class="text-right text-md-left">
                     OOH
                   </td>
                 </tr>
                 <tr>
-                  <td class="pr-3">
-                    <b>Trade Value:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    Trade Value:
                   </td>
                   <td class="text-right text-md-left">
                     $0.99
@@ -252,27 +268,27 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </table>
 
             </div>
-            <div class="col-xs-12 col-sm-6 col-md-4 my-3 my-lg-0">
+            <div class="col-xs-12 col-sm-6 w-lg-auto my-3 my-lg-0">
 
-              <table class="w-100 w-md-auto">
+              <table class="w-100 w-md-auto table-sm-striped">
                 <tr>
-                  <td class="pr-3">
-                    <b>Start Date:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    Start Date:
                   </td>
                   <td class="text-right text-md-left">
                     November 30, 2015
                   </td>
                 </tr>
                 <tr>
-                  <td class="pr-3">
-                    <b>End Date:</b>
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
+                    End Date:
                   </td>
                   <td class="text-right text-md-left">
                     November 31, 2019
                   </td>
                 </tr>
                 <tr>
-                  <td class="pr-3">
+                  <td class="pr-3 text-nowrap font-weight-bold align-top">
                   </td>
                   <td>
                   </td>
@@ -312,35 +328,6 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
           congue egestas lacus. Suspendisse potenti. Donec ultricies eget nibh at ullamcorper. Integer accumsan fringilla
           magna quis tempor. Suspendisse potenti. Curabitur felis lorem, dignissim non aliquet sed, tempus quis nibh. Sed
           interdum est lectus, vel commodo magna ullamcorper eget.</p>
-        <p>Fusce nibh nibh, aliquet nec urna at, dignissim vehicula erat. Interdum et malesuada fames ac ante ipsum
-          primis in faucibus. In mauris mi, aliquam id mauris sed, commodo finibus risus. Integer non orci in ligula
-          bibendum sodales. Etiam sed risus eu est suscipit porttitor id non tellus. Sed porta mi sed quam auctor
-          dignissim. Cras orci ligula, rutrum quis tortor at, viverra consectetur nisl. Aenean consectetur ligula nec
-          dolor posuere, a dictum tellus feugiat. Etiam luctus felis nec tellus tincidunt bibendum. Quisque sapien dolor,
-          tempus quis felis ut, tempor faucibus enim Pellentesque nibh nibh, accumsan et eleifend sed, blandit et metus.
-          Proin blandit dignissim lectus sed placerat. Ut quis iaculis lorem. Donec dignissim sagittis nulla a eleifend.
-          Aenean congue, libero quis pretium condimentum, velit libero pellentesque nulla, vitae commodo nibh velit non
-          turpis. Mauris sit amet accumsan nulla. Nullam imperdiet nisi et sodales consequat.</p>
-        <p>Etiam facilisis, tortor ut consequat eleifend, odio nunc vestibulum lorem, nec pellentesque tellus justo
-          euismod enim. Sed malesuada ante eu libero vulputate egestas. Morbi ac egestas lorem. Etiam vehicula in sem
-          eget sodales. Ut tempor enim quis libero ullamcorper rutrum. Morbi aliquam magna ut magna pulvinar varius.
-          Suspendisse eget libero arcu. Nulla cursus mattis augue id tempus. Phasellus lacus velit, egestas nec leo at,
-          lobortis pharetra lacus. Maecenas commodo elementum pretium. Nunc convallis ligula sit amet diam facilisis, a
-          maximus velit condimentum. Sed elementum hendrerit est, sit amet consequat mauris egestas ac.</p>
-        <p>Nullam sit amet turpis sodales, semper augue non, euismod lacus. Maecenas sit amet sagittis magna, a ultricies
-          urna. Phasellus quis neque diam. Vivamus vitae ligula ut massa tincidunt congue vitae nec eros. Suspendisse
-          justo lorem, efficitur non rutrum nec, blandit in leo. Aenean sodales vehicula sollicitudin. Donec rhoncus diam
-          quis sapien tempus tincidunt. Integer vitae odio eget nulla dictum aliquet. Donec et elementum odio, nec ornare
-          sapien. Vivamus lacus elit, semper molestie fermentum et, porttitor non velit. Mauris ultricies enim eu nibh
-          finibus facilisis. Curabitur vitae euismod urna.</p>
-        <p>Vestibulum convallis dolor nunc, a facilisis lectus dapibus eu. Curabitur auctor purus vel sem consequat
-          maximus. Proin ac auctor elit. Vestibulum sed elit est. Maecenas viverra augue et odio venenatis aliquam. Nulla
-          interdum faucibus nulla pulvinar egestas. Aliquam tempor accumsan purus, eget eleifend quam aliquet sed. Cras
-          fringilla fringilla est, quis pretium augue gravida sit amet. Mauris in lacus ac velit porta efficitur eget vel
-          eros. Pellentesque nec sapien dictum lorem ultricies aliquam id quis turpis. Aenean id fermentum metus, ac
-          eleifend purus. Duis ut efficitur sem. Ut rutrum eu magna tempus lacinia. In fermentum augue quis orci
-          sagittis, ut accumsan neque posuere. Nam lacus ex, lacinia sed purus ac, finibus efficitur turpis. Donec
-          gravida magna eget arcu tincidunt scelerisque.</p>
 
       </div>
     </div>

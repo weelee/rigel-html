@@ -29,7 +29,7 @@
         }
       });
     });
-    
+
     $(trigger).addClass ("-toggle-class-wired-");
   };
 
