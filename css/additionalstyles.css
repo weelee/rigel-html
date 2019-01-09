@@ -604,6 +604,12 @@ ul.logout li.dropdown {
     background-color: rgba(150,159,171,0.2);
   }
 
+  .table-sm-border-bottom > tbody > tr:not(:last-of-type) {
+    border-bottom-style: dotted;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(150,159,171,0.5);
+  }
+
 }
 
 @media (min-width:768px) {
