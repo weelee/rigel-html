@@ -947,7 +947,7 @@ ul.logout li.dropdown {
   }
 
   .main-menu.open {
-    width: 280px;
+    width: 300px;
   }
 
   .main-menu:not(.open) ul {
