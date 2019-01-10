@@ -372,6 +372,11 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 
 /* END: Bootstrap 4 polyfills: */
 
+.px-7 {
+  padding-right: 5rem;
+  padding-left: 5rem;
+}
+
 .bullet-before:not([class*="position-"]) {
   position: relative;
   padding-left: 0.8em;
