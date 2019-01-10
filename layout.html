@@ -30,8 +30,8 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
   <!-- page layout -->
   <div class="fill d-flex align-items-lg-stretch flex-direction-column flex-direction-lg-row">
 
-    <div class="flex-shrink-0 bg-theme-grad-responsive text-white d-lg-flex align-items-stretch shadow">
-      <nav id="main-nav" class="main-menu d-lg-flex flex-direction-column align-items-stretch link-white">
+    <div class="flex-shrink-0 bg-theme-grad-responsive shadow text-white d-lg-flex align-items-stretch">
+      <nav id="main-nav" class="main-menu overflow-hidden d-flex flex-direction-column align-items-stretch link-white -js-blur-removeclass -js-focus-addclass">
 
         <div class="flex-shrink-0 d-flex align-items-center">
 
@@ -46,24 +46,32 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
 
           <div class="flex-grow-1 d-lg-none"></div>
 
-          <div class="flex-shrink-0 p-3">
+          <div class="flex-shrink-0 p-3 my-lg-3">
             <button 
               type="button"
-              class="nav-toggle mb-lg-4 focus-none -js-toggle-class" 
+              class="nav-toggle focus-none -js-toggle-class" 
               data-toggle-target="#main-nav" 
               data-toggle-class="open"
+              data-toggle-stopbubble="true"
             >
-              <span class="nav-bar"></span>
-              <span class="nav-bar"></span>
-              <span class="nav-bar"></span>
+              <div class="d-lg-none">
+                <span class="nav-bar"></span>
+                <span class="nav-bar"></span>
+                <span class="nav-bar"></span>
+              </div>
+
+              <div class="d-none d-lg-block">
+                <img class="img-responsive open-hide" src="img/orion_orbs.png" style="width:auto; height:24px;">
+                <img class="img-responsive open-show" src="img/Orion_White.png" style="width:auto; height:24px;">
+              </div>
             </button>
           </div>
 
         </div>
 
-        <ul class="site-nav flex-grow-1 list-unstyled my-4 my-lg-0">
+        <ul class="site-nav flex-grow-1 list-unstyled text-nowrap overflow-auto overflow-lg-visible my-4 my-lg-0">
 
-          <li class="dropdown active">
+          <li class="dropdown">
             <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
               <div class="item-icon text-center d-inline-block">
                 <i class="glyphicon glyphicon-knight gi-2x"></i>
@@ -168,7 +176,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
 
         </ul>
 
-        <ul class="logout list-unstyled flex-shrink-0">
+        <ul class="logout list-unstyled text-nowrap overflow-ellipsis flex-shrink-0">
           <form action="/Account/LogOff" id="logoutForm" method="post">
             <li class="dropdown">
               <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
@@ -193,20 +201,15 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
       </nav>
     </div>
 
-    <div class="flex-grow-1 px-3 overflow-lg-auto">
+    <div class="flex-grow-1 px-3 overflow-auto">
       <div class="container-fluid">
 
-        <div class="d-lg-flex align-items-start mb-4">
-          <div class="flex-grow-1 align-self-end">
-            <h1 class="text-neutral3 font-weight-bold text-uppercase mt-5 mb-2 mt-lg-0">Client Strategy</h1>
-            <h3 class="text-neutral1 my-0">Report Status &amp; Download</h3>
-          </div>
-          <div class="flex-shrink-0 d-none d-lg-block bg-neutral1 mr-5 p-3 pt-logo">
-            <img src="img/orion_vertical_white.png" style="width:35px; height:auto;">
-          </div>
+        <div class="my-4">
+          <h1 class="text-neutral5 font-weight-bold text-uppercase mt-0 mb-2">Client Strategy</h1>
+          <h3 class="text-neutral3 my-0 bullet-before bullet-dynamic3">Report Status &amp; Download</h3>
         </div>
 
-        <div class="my-5 py-3 border-top border-bottom border-neutral1 border-y-dashed">
+        <div class="my-5 py-3 border-top border-bottom border-dynamic3 text-neutral4">
           <div 
             class="row d-sm-flex flex-wrap" 
             style="max-width:960px;"
@@ -218,7 +221,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     Agreement Name:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     Burkhart OOH Test Bla Bla Bla
                   </td>
                 </tr>
@@ -226,7 +229,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                   Agreement Type:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     Investment
                   </td>
                 </tr>
@@ -234,7 +237,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     Cash Value:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     $99.99
                   </td>
                 </tr>
@@ -248,7 +251,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     Consideration Amount:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     $9.99
                   </td>
                 </tr>
@@ -256,7 +259,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     Media Type:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     OOH
                   </td>
                 </tr>
@@ -264,7 +267,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     Trade Value:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     $0.99
                   </td>
                 </tr>
@@ -278,7 +281,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     Start Date:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     November 30, 2015
                   </td>
                 </tr>
@@ -286,14 +289,14 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                     End Date:
                   </td>
-                  <td class="text-right text-md-left">
+                  <td class="text-right text-md-left align-top">
                     November 31, 2019
                   </td>
                 </tr>
                 <tr>
                   <td class="pr-3 text-nowrap font-weight-bold align-top">
                   </td>
-                  <td>
+                  <td class="text-right text-md-left align-top text-neutral5">
                   </td>
                 </tr>
               </table>

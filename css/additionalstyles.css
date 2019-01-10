@@ -16,6 +16,26 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 
 
 /* START: Bootstrap 4 polyfills: */
+.overflow-ellipsis {
+  text-overflow: ellipsis;
+}
+
+.display-1 {
+  font-size: 5rem;
+}
+
+.display-2 {
+  font-size: 4.5rem;
+}
+
+.display-3 {
+  font-size: 3.5rem;
+}
+
+.display-4 {
+  font-size: 2.5rem;
+}
+
 .float-none {
   float: none !important;
 }
@@ -68,7 +88,7 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 }
 
 .text-white {
-  color: #fff;
+  color: #fff !important;
 }
 
 .bg-white {
@@ -121,6 +141,21 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   padding-left: 3rem;
 }
 
+.px-0 {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.px-1 { 
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+
+.px-2 {
+  padding-right: 0.5rem;
+  padding-left: 0.5rem;
+}
+
 .px-3 {
   padding-right: 1rem;
   padding-left: 1rem;
@@ -145,6 +180,11 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 
 .pb-3 {
   padding-bottom: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
 }
 
 .py-3 {
@@ -332,41 +372,95 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 
 /* END: Bootstrap 4 polyfills: */
 
+.bullet-before:not([class*="position-"]) {
+  position: relative;
+  padding-left: 0.8em;
+}
+
+.bullet-before:before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0.4em;
+  height: 0.4em;
+  background-color: #aaa;
+}
+
+.bg-white-05 {
+  background-color: rgba(255,255,255,0.5);
+}
+
+.bg-black-05 {
+  background-color: rgba(0,0,0,0.5);
+}
+
+.text-glow-black {
+  text-shadow: 0 0 1rem #000;
+}
+
 .text-neutral1{
-  color: #7399c6;
-}
-
-.bg-neutral1{
-  background-color: #7399c6;
-}
-
-.border-neutral1{
-  border-color: #7399c6;
-}
-
-.text-neutral2{
   color: #283646;
 }
 
-.bg-neutral2{
+.bg-neutral1{
   background-color: #283646;
 }
 
-.border-neutral2{
+.border-neutral1{
   border-color: #283646;
 }
 
+.text-neutral2{
+  color: #969FAB;
+}
+
+.bg-neutral2{
+  background-color: #969FAB;
+}
+
+.border-neutral2{
+  border-color: #969FAB;
+}
+
 .text-neutral3 {
-  color: #557293;
+  color: #7399C6;
 }
 
 .bg-neutral3 {
-  background-color: #557293;
+  background-color: #7399C6;
 }
 
 .border-neutral3 {
+  border-color: #7399C6;
+}
+
+.text-neutral4 {
+  color: #3E4246;
+}
+
+.bg-neutral4 {
+  background-color: #3E4246;
+}
+
+.border-neutral4 {
+  border-color: #3E4246;
+}
+
+.text-neutral5 {
+  color: #557293;
+}
+
+.bg-neutral5 {
+  background-color: #557293;
+}
+
+.border-neutral5 {
   border-color: #557293;
 }
+
 
 .text-dynamic1 {
   color: #51A7F9;
@@ -380,16 +474,88 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   border-color: #51A7F9;
 }
 
+.bullet-dynamic1:before {
+  background-color: #51A7F9;
+}
+
 .text-dynamic2 {
-  color: #F5D328;
+  color: #70BF41;
 }
 
 .bg-dynamic2 {
-  background-color: #F5D328;
+  background-color: #70BF41;
 }
 
 .border-dynamic2 {
+  border-color: #70BF41;
+}
+
+.bullet-dynamic2:before {
+  background-color: #70BF41;
+}
+
+.text-dynamic3 {
+  color: #F5D328;
+}
+
+.bg-dynamic3 {
+  background-color: #F5D328;
+}
+
+.border-dynamic3 {
   border-color: #F5D328;
+}
+
+.bullet-dynamic3:before {
+  background-color: #F5D328;
+}
+
+.text-dynamic4 {
+  color: #F39019;
+}
+
+.bg-dynamic4 {
+  background-color: #F39019;
+}
+
+.border-dynamic4 {
+  border-color: #F39019;
+}
+
+.bullet-dynamic4:before {
+  background-color: #F39019;
+}
+
+.text-dynamic5 {
+  color: #EC5D57;
+}
+
+.bg-dynamic5 {
+  background-color: #EC5D57;
+}
+
+.border-dynamic5 {
+  border-color: #EC5D57;
+}
+
+.bullet-dynamic5:before {
+  background-color: #EC5D57;
+}
+
+.text-dynamic6 {
+  color: #B36AE2;
+}
+
+.bg-dynamic6 {
+  background-color: #B36AE2;
+}
+
+.border-dynamic6 {
+  border-color: #B36AE2;
+}
+
+.bullet-dynamic6:before {
+  background-color: #B36AE2;
 }
 
 .bg-theme-grad-responsive {
@@ -417,9 +583,13 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   overflow: auto;
 }
 
+.overflow-hidden {
+  overflow: hidden;
+}
+
 .logo-orion {
   width: auto;
-  height: 25px;
+  max-height: 35px;
 }
 
 .profile {
@@ -427,8 +597,23 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   height: 42px;
 }
 
-.main-menu ul:not([class*="my-"]):not([class*="mb-"]) {
-  margin-bottom: 0;
+.wrapper-menu {
+  width: auto;
+  height: 55px;
+}
+
+.main-menu {
+  width: auto;
+  transition: height 0.333s ease-out;
+}
+
+.main-menu:not(.open) {
+  height: 55px;
+}
+
+.main-menu.open {
+  height: 480px;
+  max-height: 100vh;
 }
 
 .main-menu:not(.open) ul {
@@ -438,6 +623,18 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 .main-menu:not(.open) .nav-text,
 .main-menu:not(.open) .dropdown-menu {
   display: none;
+}
+
+.main-menu:not(.open) .open-show {
+  display: none !important;
+}
+
+.main-menu.open .open-hide {
+  display: none !important;
+}
+
+.main-menu ul:not([class*="my-"]):not([class*="mb-"]) {
+  margin-bottom: 0;
 }
 
 .main-menu li a {
@@ -515,7 +712,7 @@ ul.logout li.dropdown {
   padding-top: 0;
   padding-bottom: 0;
   padding-right: 1rem;
-  padding-left: 1.5rem;
+  padding-left: 3.2rem;
 }
 
 .main-menu .dropdown .dropdown-menu {
@@ -530,6 +727,11 @@ ul.logout li.dropdown {
   margin-bottom: 0;
   margin-left: 0;
   min-width: 0;
+}
+
+.dropdown-backdrop {
+  display: none;
+  pointer-events: none;
 }
 
 .nav-toggle {
@@ -556,16 +758,19 @@ ul.logout li.dropdown {
   margin-bottom: 5px;
 }
 
-.nav-toggle.open .nav-bar:nth-child(1) {
+/* .nav-toggle.open .nav-bar:nth-child(1), */
+.open .nav-toggle .nav-bar:nth-child(1) {
   transform: translateY(8px) rotate(135deg);
 }
 
-.nav-toggle.open .nav-bar:nth-child(2) {
+/* .nav-toggle.open .nav-bar:nth-child(2), */
+.open .nav-toggle .nav-bar:nth-child(2) {
   opacity: 0;
   transform: scale(0);
 }
 
-.nav-toggle.open .nav-bar:nth-child(3) {
+/* .nav-toggle.open .nav-bar:nth-child(3), */
+.open .nav-toggle .nav-bar:nth-child(3) {
   transform: translateY(-8px) rotate(-135deg);
 }
 
@@ -602,6 +807,7 @@ ul.logout li.dropdown {
 
   .table-sm-striped > tbody > tr:nth-of-type(odd) {
     background-color: rgba(150,159,171,0.2);
+    /* background-color: rgba(245,211,40,0.2); */
   }
 
   .table-sm-border-bottom > tbody > tr:not(:last-of-type) {
@@ -614,17 +820,36 @@ ul.logout li.dropdown {
 
 @media (min-width:768px) {
 
+  /* .display-1 {
+    font-size: 6rem;
+  }
+  
+  .display-2 {
+    font-size: 5.5rem;
+  }
+  
+  .display-3 {
+    font-size: 4.5rem;
+  }
+  
+  .display-4 {
+    font-size: 3.5rem;
+  } */
+  
+  .d-md-block {
+    display: block !important;
+  }
+
+  .d-md-none {
+    display: none !important;
+  }
+
   .d-md-flex {
     display: flex;
   }
 
   .d-md-flex > [class*="col-"] {
     float: none;
-  }
-
-  .logo-orion {
-    width: auto;
-    height: 35px;
   }
 
   .text-md-left {
@@ -680,6 +905,10 @@ ul.logout li.dropdown {
     margin-top: 0 !important;
   }
 
+  .mb-lg-0 { 
+    margin-bottom: 0;
+  }
+
   .mb-lg-4 {
     margin-bottom: 1.5rem;
   }
@@ -689,12 +918,42 @@ ul.logout li.dropdown {
     margin-bottom: 0;
   }
 
-  .mb-lg-0 { 
-    margin-bottom: 0;
+  .my-lg-3 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .my-lg-4 {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .main-menu {
+    transition: width 0.333s ease-out;
+  }
+
+  .main-menu.open,
+  .main-menu:not(.open) {
+    height: auto;
+  }
+
+  .main-menu:not(.open) {
+    width: 62px;
+  }
+
+  .main-menu.open {
+    width: 280px;
   }
 
   .main-menu:not(.open) ul {
     display: block;
+  }
+
+  .main-menu ul li .nav-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 220px;  
   }
 
   .flex-direction-lg-row {
@@ -721,6 +980,10 @@ ul.logout li.dropdown {
 
   .overflow-lg-auto {
     overflow: auto;
+  }
+
+  .overflow-lg-visible {
+    overflow: visible;
   }
 
   .bg-theme-grad-responsive {
