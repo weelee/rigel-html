@@ -614,11 +614,6 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
   height: 42px;
 }
 
-.wrapper-menu {
-  width: auto;
-  height: 55px;
-}
-
 .main-menu {
   width: auto;
   transition: height 0.333s ease-out;
