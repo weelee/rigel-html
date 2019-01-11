@@ -382,6 +382,8 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 
 /* END: Bootstrap 4 polyfills: */
 
+body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans','Tahoma',sans-serif; }
+
 .px-7 {
   padding-right: 5rem;
   padding-left: 5rem;

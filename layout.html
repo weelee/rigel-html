@@ -18,9 +18,6 @@
   <link rel="stylesheet" href="css/kendo-common.css">
   <link rel="stylesheet" href="css/kendo-fiori.css">
   <link rel="stylesheet" href="css/additionalstyles.css">
-  <style>
-body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans','Tahoma',sans-serif; }
-  </style>
   <script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
     crossorigin="anonymous"></script>
@@ -309,37 +306,38 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
         <div class="my-4">
 
 <!-- start:ATB -->
-<div class="fieldEditor">
-  <div style="padding-top: 20px">
-    <div class="label" style="display: inline-block; font-weight:700;">Select Advertiser: </div>
-    <div class="field" style="display: inline-block">
-      <span class="k-widget k-combobox k-header k-combobox-clearable" style="width: 300px;"><span tabindex="-1"
-          unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input"
-            type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser"
-            tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false"
-            aria-activedescendant="49185d06-c5ab-49e2-bcf3-9e760e57126f"><span unselectable="on" class="k-icon k-clear-value k-i-close"
-            title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select"
-            role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
-          data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text"
-          value="" data-role="combobox" aria-disabled="false"></span>
-      <script>if (typeof kendo == "object") { kendo.syncReady(function(){jQuery("#Advertisers").kendoComboBox({"change":client_strategy.onChangeSelectAdvertiser,"dataTextField":"AdvertiserName","dataValueField":"AdvertiserId","placeholder":"Select an Advertiser","suggest":true,"dataSource":[{"AdvertiserId":"a802fa2e-9c7e-4f90-ae36-e459577d0564","AdvertiserName":"Baskin Robbins"},{"AdvertiserId":"808115e2-3758-4170-8587-853c44d318fc","AdvertiserName":"Boston Pizza"},{"AdvertiserId":"cde2e3fc-f103-46de-b5ab-a6cb839a4998","AdvertiserName":"Carnival Cruises"},{"AdvertiserId":"de5d4d5d-e075-4164-871a-8150e602416a","AdvertiserName":"Coke"},{"AdvertiserId":"744425fe-0e82-439a-b1d4-b7e05bbb01ab","AdvertiserName":"Dr. Oetker"},{"AdvertiserId":"9368366a-95f1-44e8-8948-71412149b9e7","AdvertiserName":"Fitbit"},{"AdvertiserId":"d33812d4-cb01-4043-a280-db296185b28b","AdvertiserName":"Giant Tiger"},{"AdvertiserId":"3ceb8dac-2191-4a52-87fa-8d0d19c047c6","AdvertiserName":"H&M"},{"AdvertiserId":"791e6d4b-0a46-42b4-ba5b-40cb6b9de995","AdvertiserName":"Hershey's"},{"AdvertiserId":"1a2d56df-70ee-4f20-8d0e-ee2fb35b1fdd","AdvertiserName":"Informa"},{"AdvertiserId":"7504f355-a13a-408a-8ee4-58c17cc3fae3","AdvertiserName":"Intuit"},{"AdvertiserId":"98b9dbca-c684-4088-ad16-6d91b603548d","AdvertiserName":"Jelly Belly"},{"AdvertiserId":"6aaa9b6c-b1de-4217-bc93-9839e31f29a0","AdvertiserName":"Kijiji"},{"AdvertiserId":"c8e64b8f-3cb2-46dc-9f83-789a18da2bb8","AdvertiserName":"Labatt"},{"AdvertiserId":"f8b57e18-3da2-44c2-9c89-11537f46bee4","AdvertiserName":"McCormick"},{"AdvertiserId":"385d03d6-3885-4f9e-b116-42348252e05a","AdvertiserName":"Nestle"},{"AdvertiserId":"51bb2eae-7880-44c5-8700-b1b063967a15","AdvertiserName":"RBC"},{"AdvertiserId":"77a8ca18-bb0c-430b-977a-df39bb7ea6c8","AdvertiserName":"Rinnai"},{"AdvertiserId":"2be2c415-75f3-4771-9dd7-709ccd8b26e0","AdvertiserName":"SEAWORLD ENTERTAINMENT"},{"AdvertiserId":"894f32dd-2a40-4d8b-bd93-17356b3a489f","AdvertiserName":"Six Flags (La Ronde)"},{"AdvertiserId":"dd54dab0-83ea-48a5-ad6d-5b7e5f1001fa","AdvertiserName":"Sleep Country"},{"AdvertiserId":"c00c222f-aed9-4ef5-8f17-a1c397d2b247","AdvertiserName":"Sleep Country"},{"AdvertiserId":"dc2e31bb-4128-490c-b0db-0f211203996b","AdvertiserName":"Sony"},{"AdvertiserId":"2c8aa474-cbb5-4e57-8155-a9b500dd15d3","AdvertiserName":"Test Rigel Canada Notification"},{"AdvertiserId":"45ddedac-8e0b-44aa-a882-a9d100831f24","AdvertiserName":"Test Victoria's Secret"},{"AdvertiserId":"52e31690-013c-4cda-b2d4-b42bd1552cb6","AdvertiserName":"THE HERSHEY COMPANY"},{"AdvertiserId":"f6416e6a-9333-4607-9212-0c5aa25ded13","AdvertiserName":"Tim Hortons"},{"AdvertiserId":"059e4f88-f769-4102-8f47-a8c87b5d8f99","AdvertiserName":"Victoria's Secret"},{"AdvertiserId":"c216ff32-4e74-4301-b80e-7928dbc4186a","AdvertiserName":"Vizio"}]});}); }</script>
+<div class="k-content" style="width: auto;">
+  <div class="fieldEditor">
+    <div style="padding-top: 20px">
+      <div class="label" style="display: inline-block; font-weight:700;">Select Advertiser: </div>
+      <div class="field" style="display: inline-block">
+        <span class="k-widget k-combobox k-header k-combobox-clearable" style="width: 300px;"><span tabindex="-1"
+            unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input"
+              type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser"
+              tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false"
+              aria-activedescendant="5d5d1900-aa5e-4e1e-a878-2f6dd23a3469"><span unselectable="on" class="k-icon k-clear-value k-i-close"
+              title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select"
+              role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
+            data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text"
+            value="" data-role="combobox" aria-disabled="false"></span>
+        <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#Advertisers").kendoComboBox({"change":client_strategy.onChangeSelectAdvertiser,"dataTextField":"AdvertiserName","dataValueField":"AdvertiserId","placeholder":"Select an Advertiser","suggest":true,"dataSource":[{"AdvertiserId":"a802fa2e-9c7e-4f90-ae36-e459577d0564","AdvertiserName":"Baskin Robbins"},{"AdvertiserId":"808115e2-3758-4170-8587-853c44d318fc","AdvertiserName":"Boston Pizza"},{"AdvertiserId":"cde2e3fc-f103-46de-b5ab-a6cb839a4998","AdvertiserName":"Carnival Cruises"},{"AdvertiserId":"de5d4d5d-e075-4164-871a-8150e602416a","AdvertiserName":"Coke"},{"AdvertiserId":"744425fe-0e82-439a-b1d4-b7e05bbb01ab","AdvertiserName":"Dr. Oetker"},{"AdvertiserId":"9368366a-95f1-44e8-8948-71412149b9e7","AdvertiserName":"Fitbit"},{"AdvertiserId":"d33812d4-cb01-4043-a280-db296185b28b","AdvertiserName":"Giant Tiger"},{"AdvertiserId":"3ceb8dac-2191-4a52-87fa-8d0d19c047c6","AdvertiserName":"H&M"},{"AdvertiserId":"791e6d4b-0a46-42b4-ba5b-40cb6b9de995","AdvertiserName":"Hershey's"},{"AdvertiserId":"1a2d56df-70ee-4f20-8d0e-ee2fb35b1fdd","AdvertiserName":"Informa"},{"AdvertiserId":"7504f355-a13a-408a-8ee4-58c17cc3fae3","AdvertiserName":"Intuit"},{"AdvertiserId":"98b9dbca-c684-4088-ad16-6d91b603548d","AdvertiserName":"Jelly Belly"},{"AdvertiserId":"6aaa9b6c-b1de-4217-bc93-9839e31f29a0","AdvertiserName":"Kijiji"},{"AdvertiserId":"c8e64b8f-3cb2-46dc-9f83-789a18da2bb8","AdvertiserName":"Labatt"},{"AdvertiserId":"f8b57e18-3da2-44c2-9c89-11537f46bee4","AdvertiserName":"McCormick"},{"AdvertiserId":"385d03d6-3885-4f9e-b116-42348252e05a","AdvertiserName":"Nestle"},{"AdvertiserId":"51bb2eae-7880-44c5-8700-b1b063967a15","AdvertiserName":"RBC"},{"AdvertiserId":"77a8ca18-bb0c-430b-977a-df39bb7ea6c8","AdvertiserName":"Rinnai"},{"AdvertiserId":"2be2c415-75f3-4771-9dd7-709ccd8b26e0","AdvertiserName":"SEAWORLD ENTERTAINMENT"},{"AdvertiserId":"894f32dd-2a40-4d8b-bd93-17356b3a489f","AdvertiserName":"Six Flags (La Ronde)"},{"AdvertiserId":"dd54dab0-83ea-48a5-ad6d-5b7e5f1001fa","AdvertiserName":"Sleep Country"},{"AdvertiserId":"c00c222f-aed9-4ef5-8f17-a1c397d2b247","AdvertiserName":"Sleep Country"},{"AdvertiserId":"dc2e31bb-4128-490c-b0db-0f211203996b","AdvertiserName":"Sony"},{"AdvertiserId":"2c8aa474-cbb5-4e57-8155-a9b500dd15d3","AdvertiserName":"Test Rigel Canada Notification"},{"AdvertiserId":"45ddedac-8e0b-44aa-a882-a9d100831f24","AdvertiserName":"Test Victoria's Secret"},{"AdvertiserId":"52e31690-013c-4cda-b2d4-b42bd1552cb6","AdvertiserName":"THE HERSHEY COMPANY"},{"AdvertiserId":"f6416e6a-9333-4607-9212-0c5aa25ded13","AdvertiserName":"Tim Hortons"},{"AdvertiserId":"059e4f88-f769-4102-8f47-a8c87b5d8f99","AdvertiserName":"Victoria's Secret"},{"AdvertiserId":"c216ff32-4e74-4301-b80e-7928dbc4186a","AdvertiserName":"Vizio"}]});});</script>
+      </div>
     </div>
-  </div>
-  <div id="divAdvertisersAtbGrid" style="">
-    <h2 class="rigel_sectiontitle">List of Open/Approved ATBs</h2>
-    <div class="label" style="display: inline-block; font-weight: 700;">Filter: </div>
-    <div class="field" style="display: inline-block" id="divFilterAtbStatus">
-      <span class="k-widget k-combobox k-header k-combobox-clearable" style="width: 340px;"><span tabindex="-1"
-          unselectable="on" class="k-dropdown-wrap k-state-default"><input name="ddlAtbStatus_input" class="k-input"
-            type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select Open/Approved ATBs Filter"
-            tabindex="0" aria-disabled="false" aria-autocomplete="list" aria-owns="ddlAtbStatus_listbox" aria-busy="false"
-            aria-activedescendant="7bc119ac-a28d-436d-bd25-10b6bd75ab2e"><span unselectable="on" class="k-icon k-clear-value k-i-close"
-            title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select"
-            role="button" tabindex="-1" aria-controls="ddlAtbStatus_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
-          data-value-primitive="true" id="ddlAtbStatus" name="ddlAtbStatus" style="width: 340px; display: none;" type="text"
-          value="1" data-role="combobox" aria-disabled="false"></span>
-      <script>
-        if (typeof kendo == "object") { 
+    <div id="divAdvertisersAtbGrid" style="">
+      <h2 class="rigel_sectiontitle">List of Open/Approved ATBs</h2>
+      <div class="label" style="display: inline-block; font-weight: 700;">Filter: </div>
+      <div class="field" style="display: inline-block" id="divFilterAtbStatus">
+        <span class="k-widget k-combobox k-header k-combobox-clearable" style="width: 340px;"><span tabindex="-1"
+            unselectable="on" class="k-dropdown-wrap k-state-default"><input name="ddlAtbStatus_input" class="k-input"
+              type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select Open/Approved ATBs Filter"
+              tabindex="0" aria-disabled="false" aria-autocomplete="list" aria-owns="ddlAtbStatus_listbox" aria-busy="false"
+              aria-activedescendant="6c81b8f7-a25d-42da-bf1b-4ca59ea6c780"><span unselectable="on" class="k-icon k-clear-value k-i-close"
+              title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select"
+              role="button" tabindex="-1" aria-controls="ddlAtbStatus_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
+            data-value-primitive="true" id="ddlAtbStatus" name="ddlAtbStatus" style="width: 340px; display: none;" type="text"
+            value="1" data-role="combobox" aria-disabled="false"></span>
+        <script>
+          if (typeof kendo == "object") 
           kendo.syncReady(function () {
             jQuery("#ddlAtbStatus").kendoComboBox({
               "change": client_strategy.onChangeFilterAtbList,
@@ -358,165 +356,94 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               }]
             });
           });
-        }
-      </script>
-    </div>
-    <div>
-      <div id="GridATBList" name="GridATBList" style="width: auto;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
-        <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-CreateNewATB k-button"
-            onclick="client_strategy.redirectToCreatePage()" href="#">Create New ATB</a><a role="button" class="k-button k-button-icontext k-grid-Export k-button"
-            onclick="client_strategy.exportOpenAuthorizedAtbs('/Atb/ExportOpenAuthorizedAtbs/')" href="#">Export</a></div>
-        <div class="k-grid-header" style="padding-right: 15px;">
-          <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
-            <table role="grid" tabindex="-1">
-              <colgroup>
-                <col style="width:200px">
-                <col style="width:250px">
-                <col style="width:125px">
-                <col style="width:200px">
-                <col style="width:200px">
-                <col style="width:200px">
-                <col style="width:200px">
-                <col style="width:200px">
-                <col style="width:175px">
-                <col style="width:175px">
-                <col style="width:250px">
-              </colgroup>
-              <thead role="rowgroup">
-                <tr role="row">
-                  <th scope="col" id="14ba0445-98f4-4a8d-8637-9d58ccca6608" rowspan="1" data-index="0" class="k-header"></th>
-                  <th scope="col" role="columnheader" data-field="CampaignName" aria-haspopup="true" rowspan="1"
-                    data-title="Campaign Name" data-index="1" id="1056eae8-2148-4120-b972-c77e1ad457a3" class="k-header k-with-icon"
-                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
-                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Campaign Name</a></th>
-                  <th scope="col" role="columnheader" data-field="Template" aria-haspopup="true" rowspan="1" data-title="Media Type"
-                    data-index="2" id="9da59bc5-fba4-4817-9c1d-2f313f725a67" class="k-header k-with-icon" data-role="columnsorter"><a
-                      class="k-header-column-menu" href="#" title="Column Settings" aria-label="Column Settings"
-                      tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a class="k-link" href="#"
-                      tabindex="-1">Media Type</a></th>
-                  <th scope="col" role="columnheader" data-field="ClientNetBudgetDollar" aria-haspopup="true" rowspan="1"
-                    data-title="Client Net Budget $" data-aggregates="sum" data-index="3" id="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7"
-                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
-                      title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Client Net Budget $</a></th>
-                  <th scope="col" role="columnheader" data-field="NetCashDollar" aria-haspopup="true" rowspan="1"
-                    data-title="Net Cash $" data-aggregates="sum" data-index="4" id="a0868ec6-e6fe-4842-9b3e-c1b84197a27d"
-                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
-                      title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Net Cash $</a></th>
-                  <th scope="col" role="columnheader" data-field="TradeCreditDollar" aria-haspopup="true" rowspan="1"
-                    data-title="Trade Credits $" data-aggregates="sum" data-index="5" id="acb7aa9a-74b1-49c5-99d7-235138e24f87"
-                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
-                      title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Trade Credits $</a></th>
-                  <th scope="col" role="columnheader" data-field="NetCashPercent" aria-haspopup="true" rowspan="1"
-                    data-title="Client Net Cash %" data-index="6" id="eb03fd2a-371c-4cfe-b3f7-da9243751c22" class="k-header k-with-icon"
-                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
-                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Client Net Cash %</a></th>
-                  <th scope="col" role="columnheader" data-field="TradeCreditPercent" aria-haspopup="true" rowspan="1"
-                    data-title="Trade Credit %" data-index="7" id="133df1dc-096f-4d45-93ca-3d97c211a71b" class="k-header k-with-icon"
-                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
-                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Trade Credit %</a></th>
-                  <th scope="col" role="columnheader" data-field="AtbStatusId" aria-haspopup="true" rowspan="1"
-                    data-title="Atb Status Id" data-index="8" id="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" style="display:none"
-                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu k-state-active"
-                      href="#" title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Atb Status Id</a></th>
-                  <th scope="col" role="columnheader" data-field="AtbStatusName" aria-haspopup="true" rowspan="1"
-                    data-title="Status" data-index="9" id="c52f249c-0279-4bef-be91-43cd3f82dbdd" class="k-header k-with-icon"
-                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
-                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Status</a></th>
-                  <th scope="col" role="columnheader" data-field="LastUpdated" aria-haspopup="true" rowspan="1"
-                    data-title="Last Updated" data-index="10" id="6265872f-6e61-4457-86d4-c85a95df9c2b" class="k-header k-with-icon"
-                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
-                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Last Updated</a></th>
-                  <th scope="col" role="columnheader" data-field="CreatedBy" aria-haspopup="true" rowspan="1"
-                    data-title="Created By" data-index="11" id="acba7130-467c-45d5-ba6e-9b1da9888d94" class="k-header k-with-icon"
-                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
-                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
-                      class="k-link" href="#" tabindex="-1">Created By</a></th>
-                </tr>
-              </thead>
-            </table>
+        </script>
+      </div>
+      <div>
+        <div id="GridATBList" name="GridATBList" style="width: auto;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
+          <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-CreateNewATB k-button"
+              onclick="client_strategy.redirectToCreatePage()" href="createatb.html">Create New ATB</a><a role="button" class="k-button k-button-icontext k-grid-Export k-button"
+              onclick="client_strategy.exportOpenAuthorizedAtbs('/Atb/ExportOpenAuthorizedAtbs/')" href="#">Export</a></div>
+          <div class="k-grid-header" style="padding-right: 15px;">
+            <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
+              <table role="grid" tabindex="-1">
+                <colgroup>
+                  <col style="width:200px">
+                  <col style="width:250px">
+                  <col style="width:125px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:175px">
+                  <col style="width:175px">
+                  <col style="width:250px">
+                </colgroup>
+                <thead role="rowgroup">
+                  <tr role="row">
+                    <th scope="col" id="c8f41128-e0f2-405d-9930-02ce6233a090" rowspan="1" data-index="0" class="k-header"></th>
+                    <th scope="col" role="columnheader" data-field="CampaignName" aria-haspopup="true" rowspan="1"
+                      data-title="Campaign Name" data-index="1" id="2bca13d3-6466-43a7-8ba7-2697f361c8e8" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Campaign Name</a></th>
+                    <th scope="col" role="columnheader" data-field="Template" aria-haspopup="true" rowspan="1"
+                      data-title="Media Type" data-index="2" id="da566d96-0e2c-47ed-9b4b-d731b5771db4" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Media Type</a></th>
+                    <th scope="col" role="columnheader" data-field="ClientNetBudgetDollar" aria-haspopup="true" rowspan="1"
+                      data-title="Client Net Budget $" data-aggregates="sum" data-index="3" id="48619f4f-5efb-4ee7-a934-b625aaa12522"
+                      class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
+                        title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Client Net Budget $</a></th>
+                    <th scope="col" role="columnheader" data-field="NetCashDollar" aria-haspopup="true" rowspan="1"
+                      data-title="Net Cash $" data-aggregates="sum" data-index="4" id="4da269c1-6415-4de8-a7e9-efedae5a13ef"
+                      class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
+                        title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Net Cash $</a></th>
+                    <th scope="col" role="columnheader" data-field="TradeCreditDollar" aria-haspopup="true" rowspan="1"
+                      data-title="Trade Credits $" data-aggregates="sum" data-index="5" id="f2a7dc97-41ff-4845-9da0-934e2a2e758d"
+                      class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
+                        title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Trade Credits $</a></th>
+                    <th scope="col" role="columnheader" data-field="NetCashPercent" aria-haspopup="true" rowspan="1"
+                      data-title="Client Net Cash %" data-index="6" id="a0b7274c-4697-4277-bd58-a1a00887c72d" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Client Net Cash %</a></th>
+                    <th scope="col" role="columnheader" data-field="TradeCreditPercent" aria-haspopup="true" rowspan="1"
+                      data-title="Trade Credit %" data-index="7" id="f71523f3-e872-428c-8d71-35bd32933e22" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Trade Credit %</a></th>
+                    <th scope="col" role="columnheader" data-field="AtbStatusId" aria-haspopup="true" rowspan="1"
+                      data-title="Atb Status Id" data-index="8" id="662fda54-9661-4199-afc1-6d982b87f69d" style="display:none"
+                      class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu k-state-active"
+                        href="#" title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Atb Status Id</a></th>
+                    <th scope="col" role="columnheader" data-field="AtbStatusName" aria-haspopup="true" rowspan="1"
+                      data-title="Status" data-index="9" id="d999d1d3-f4c3-4664-92d3-49f04351104d" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Status</a></th>
+                    <th scope="col" role="columnheader" data-field="LastUpdated" aria-haspopup="true" rowspan="1"
+                      data-title="Last Updated" data-index="10" id="4e76b401-7113-4f90-a6f4-2920899cdb2f" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Last Updated</a></th>
+                    <th scope="col" role="columnheader" data-field="CreatedBy" aria-haspopup="true" rowspan="1"
+                      data-title="Created By" data-index="11" id="c4249c74-5e35-409a-bb91-45d7ac68930e" class="k-header k-with-icon"
+                      data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                        aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                        class="k-link" href="#" tabindex="-1">Created By</a></th>
+                  </tr>
+                </thead>
+              </table>
+            </div>
           </div>
-        </div>
-        <div class="k-grid-content k-auto-scrollable" style="height: 400px;">
-          <table role="grid" tabindex="0">
-            <colgroup>
-              <col style="width:200px">
-              <col style="width:250px">
-              <col style="width:125px">
-              <col style="width:200px">
-              <col style="width:200px">
-              <col style="width:200px">
-              <col style="width:200px">
-              <col style="width:200px">
-              <col style="width:175px">
-              <col style="width:175px">
-              <col style="width:250px">
-            </colgroup>
-            <tbody role="rowgroup">
-              <tr data-uid="c68a1a43-0824-40d3-9bab-c7b2cbe0bd1c" role="row">
-                <td class="k-command-cell" aria-describedby="14ba0445-98f4-4a8d-8637-9d58ccca6608" role="gridcell"><a
-                    role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
-                    role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
-                <td aria-describedby="1056eae8-2148-4120-b972-c77e1ad457a3" role="gridcell"><a href="Atb/Edit/1c99496b-098a-41b0-91ed-0c5d29576bbf">The
-                    Great Hershey</a></td>
-                <td aria-describedby="9da59bc5-fba4-4817-9c1d-2f313f725a67" role="gridcell">Network TV</td>
-                <td aria-describedby="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7" role="gridcell">$100,000.00</td>
-                <td aria-describedby="a0868ec6-e6fe-4842-9b3e-c1b84197a27d" role="gridcell">$80,000.00</td>
-                <td aria-describedby="acb7aa9a-74b1-49c5-99d7-235138e24f87" role="gridcell">$20,000.00</td>
-                <td aria-describedby="eb03fd2a-371c-4cfe-b3f7-da9243751c22" role="gridcell">0.00 %</td>
-                <td aria-describedby="133df1dc-096f-4d45-93ca-3d97c211a71b" role="gridcell">0.00 %</td>
-                <td style="display:none" aria-describedby="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" role="gridcell">1</td>
-                <td aria-describedby="c52f249c-0279-4bef-be91-43cd3f82dbdd" role="gridcell">Created</td>
-                <td aria-describedby="6265872f-6e61-4457-86d4-c85a95df9c2b" role="gridcell">01/07/2019 05:09 AM</td>
-                <td aria-describedby="acba7130-467c-45d5-ba6e-9b1da9888d94" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
-              </tr>
-              <tr class="k-alt" data-uid="c47acf77-a877-444f-88a7-7a119f61a3c2" role="row">
-                <td class="k-command-cell k-command-cell" aria-describedby="14ba0445-98f4-4a8d-8637-9d58ccca6608" role="gridcell"><a
-                    role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
-                    role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
-                <td aria-describedby="1056eae8-2148-4120-b972-c77e1ad457a3" role="gridcell"><a href="Atb/Edit/2accf52e-f3f1-49af-b56a-94bab81bd671">Test
-                    Campaign</a></td>
-                <td aria-describedby="9da59bc5-fba4-4817-9c1d-2f313f725a67" role="gridcell">Interactive</td>
-                <td aria-describedby="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7" role="gridcell">$0.00</td>
-                <td aria-describedby="a0868ec6-e6fe-4842-9b3e-c1b84197a27d" role="gridcell">$0.00</td>
-                <td aria-describedby="acb7aa9a-74b1-49c5-99d7-235138e24f87" role="gridcell">$0.00</td>
-                <td aria-describedby="eb03fd2a-371c-4cfe-b3f7-da9243751c22" role="gridcell">0.00 %</td>
-                <td aria-describedby="133df1dc-096f-4d45-93ca-3d97c211a71b" role="gridcell">0.00 %</td>
-                <td style="display:none" aria-describedby="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" role="gridcell">1</td>
-                <td aria-describedby="c52f249c-0279-4bef-be91-43cd3f82dbdd" role="gridcell">Created</td>
-                <td aria-describedby="6265872f-6e61-4457-86d4-c85a95df9c2b" role="gridcell">11/16/2018 02:35 AM</td>
-                <td aria-describedby="acba7130-467c-45d5-ba6e-9b1da9888d94" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
-              </tr>
-              <tr data-uid="34085d02-2a51-432c-b616-9fc40ebaf6fb" role="row">
-                <td class="k-command-cell" aria-describedby="14ba0445-98f4-4a8d-8637-9d58ccca6608" role="gridcell"><a
-                    role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
-                    role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
-                <td aria-describedby="1056eae8-2148-4120-b972-c77e1ad457a3" role="gridcell"><a href="Atb/Edit/d0ac455e-2684-4b65-bfe2-b837ff7a0704">dfssdf</a></td>
-                <td aria-describedby="9da59bc5-fba4-4817-9c1d-2f313f725a67" role="gridcell">Interactive</td>
-                <td aria-describedby="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7" role="gridcell">$0.00</td>
-                <td aria-describedby="a0868ec6-e6fe-4842-9b3e-c1b84197a27d" role="gridcell">$0.00</td>
-                <td aria-describedby="acb7aa9a-74b1-49c5-99d7-235138e24f87" role="gridcell">$0.00</td>
-                <td aria-describedby="eb03fd2a-371c-4cfe-b3f7-da9243751c22" role="gridcell">0.00 %</td>
-                <td aria-describedby="133df1dc-096f-4d45-93ca-3d97c211a71b" role="gridcell">0.00 %</td>
-                <td style="display:none" aria-describedby="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" role="gridcell">4</td>
-                <td aria-describedby="c52f249c-0279-4bef-be91-43cd3f82dbdd" role="gridcell">Submitted for Approval</td>
-                <td aria-describedby="6265872f-6e61-4457-86d4-c85a95df9c2b" role="gridcell">12/12/2018 07:08 AM</td>
-                <td aria-describedby="acba7130-467c-45d5-ba6e-9b1da9888d94" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="k-grid-footer" tabindex="-1" style="padding-right: 15px;">
-          <div class="k-grid-footer-wrap">
-            <table>
+          <div class="k-grid-content k-auto-scrollable" style="height: 400px;">
+            <table role="grid" tabindex="0">
               <colgroup>
                 <col style="width:200px">
                 <col style="width:250px">
@@ -530,51 +457,247 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                 <col style="width:175px">
                 <col style="width:250px">
               </colgroup>
-              <tbody>
-                <tr class="k-footer-template">
-                  <td>&nbsp;</td>
-                  <td>&nbsp;</td>
-                  <td>&nbsp;</td>
-                  <td>Total: $100,000.00</td>
-                  <td>Total: $80,000.00</td>
-                  <td>Total: $20,000.00</td>
-                  <td>&nbsp;</td>
-                  <td>&nbsp;</td>
-                  <td style="display:none">&nbsp;</td>
-                  <td>&nbsp;</td>
-                  <td>&nbsp;</td>
-                  <td>&nbsp;</td>
+              <tbody role="rowgroup">
+                <tr data-uid="9f0cb90b-2178-4202-8296-e79762eb589e" role="row">
+                  <td class="k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090" role="gridcell"><a
+                      role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                      role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/4df662ce-3540-4072-8066-ae49a41ecaa1">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Multiple</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$993.30</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$6.70</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">2</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Submitted for Review</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">01/04/2019 06:09 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr class="k-alt" data-uid="b4b8fca5-1a4f-479f-b00f-a41e044ae3b6" role="row">
+                  <td class="k-command-cell k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090"
+                    role="gridcell"><a role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete"
+                      href="#">Delete</a><a role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete"
+                      href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/8bf59d4a-a405-453e-aa7c-b114442deabf">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$595.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$405.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">01/11/2019 02:50 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr data-uid="ca2b6017-25c9-4455-b59b-6ce7f074a514" role="row">
+                  <td class="k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090" role="gridcell"><a
+                      role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                      role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/319e59bc-164e-4d48-b22b-b18824fafc5d">Copy
+                      of Regression Test Sprint 92</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Multiple</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$50.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$45.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$5.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">01/04/2019 06:43 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
+                </tr>
+                <tr class="k-alt" data-uid="1deb0c84-f45b-4faa-8e97-5ce834022823" role="row">
+                  <td class="k-command-cell k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090"
+                    role="gridcell"><a role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete"
+                      href="#">Delete</a><a role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete"
+                      href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/de06cb00-b888-414f-8bca-bdfb7dac799d">Test
+                      Campaign A</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$995.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$5.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">12/07/2018 02:38 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr data-uid="46971c1f-3176-47ce-ad5e-9de78f6a47d4" role="row">
+                  <td class="k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090" role="gridcell"><a
+                      role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                      role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/51b2b8dc-30be-4f99-86db-c825b857f187">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$595.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$405.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">12/15/2018 02:49 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr class="k-alt" data-uid="801973ed-1b8a-45d8-8e4f-d4459435b3d1" role="row">
+                  <td class="k-command-cell k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090"
+                    role="gridcell"><a role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete"
+                      href="#">Delete</a><a role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete"
+                      href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/b769ca2c-d34c-4e4d-bcf0-cdcbabb64310">Test
+                      Campaign A</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$595.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$405.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">12/02/2018 02:38 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr data-uid="f85fdb56-6bd5-43e4-9e0a-d171b993c804" role="row">
+                  <td class="k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090" role="gridcell"><a
+                      role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                      role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/a31db9e4-4d60-40d9-abc6-ce5c47bfd51c">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$595.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$405.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">01/04/2019 02:49 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr class="k-alt" data-uid="bba383e4-7cce-4cd3-b9c3-299b2bd37e20" role="row">
+                  <td class="k-command-cell k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090"
+                    role="gridcell"><a role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete"
+                      href="#">Delete</a><a role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete"
+                      href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/c00e8a02-e132-449d-aa05-cfd61c991334">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$595.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$405.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">12/16/2018 02:49 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr data-uid="062d8111-fa27-4994-a7a7-24bab02cab95" role="row">
+                  <td class="k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090" role="gridcell"><a
+                      role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                      role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/1d119484-d1f5-4eb5-92e3-d94d04edd9ff">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$995.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$5.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">01/05/2019 02:51 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
+                </tr>
+                <tr class="k-alt" data-uid="6b68e91f-f1ef-4654-bec5-563b1851a86d" role="row">
+                  <td class="k-command-cell k-command-cell" aria-describedby="c8f41128-e0f2-405d-9930-02ce6233a090"
+                    role="gridcell"><a role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete"
+                      href="#">Delete</a><a role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete"
+                      href="#">Copy</a></td>
+                  <td aria-describedby="2bca13d3-6466-43a7-8ba7-2697f361c8e8" role="gridcell"><a href="Atb/Edit/1ef74da3-b9f3-4499-b258-e557b82dd79a">Test
+                      Campaign 1</a></td>
+                  <td aria-describedby="da566d96-0e2c-47ed-9b4b-d731b5771db4" role="gridcell">Interactive</td>
+                  <td aria-describedby="48619f4f-5efb-4ee7-a934-b625aaa12522" role="gridcell">$1,000.00</td>
+                  <td aria-describedby="4da269c1-6415-4de8-a7e9-efedae5a13ef" role="gridcell">$595.00</td>
+                  <td aria-describedby="f2a7dc97-41ff-4845-9da0-934e2a2e758d" role="gridcell">$405.00</td>
+                  <td aria-describedby="a0b7274c-4697-4277-bd58-a1a00887c72d" role="gridcell">0.00 %</td>
+                  <td aria-describedby="f71523f3-e872-428c-8d71-35bd32933e22" role="gridcell">0.00 %</td>
+                  <td style="display:none" aria-describedby="662fda54-9661-4199-afc1-6d982b87f69d" role="gridcell">1</td>
+                  <td aria-describedby="d999d1d3-f4c3-4664-92d3-49f04351104d" role="gridcell">Created</td>
+                  <td aria-describedby="4e76b401-7113-4f90-a6f4-2920899cdb2f" role="gridcell">12/09/2018 02:49 AM</td>
+                  <td aria-describedby="c4249c74-5e35-409a-bb91-45d7ac68930e" role="gridcell">Test1, MbwNa (LAN-MBW)</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <div class="k-grid-footer" tabindex="-1" style="padding-right: 15px;">
+            <div class="k-grid-footer-wrap">
+              <table>
+                <colgroup>
+                  <col style="width:200px">
+                  <col style="width:250px">
+                  <col style="width:125px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:200px">
+                  <col style="width:175px">
+                  <col style="width:175px">
+                  <col style="width:250px">
+                </colgroup>
+                <tbody>
+                  <tr class="k-footer-template">
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td>Total: $10,050.00</td>
+                    <td>Total: $7,193.30</td>
+                    <td>Total: $2,856.70</td>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td style="display:none">&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="k-pager-wrap k-grid-pager k-widget k-floatwrap" data-role="pager"><a href="#" aria-label="Go to the first page"
+              title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1"
+              tabindex="-1"><span class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page"
+              title="Go to the previous page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span
+                class="k-icon k-i-arrow-60-left"></span></a>
+            <ul class="k-pager-numbers k-reset">
+              <li class="k-current-page"><span class="k-link k-pager-nav">1</span></li>
+              <li><span class="k-state-selected">1</span></li>
+              <li><a tabindex="-1" href="#" class="k-link" data-page="2">2</a></li>
+            </ul><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav"
+              data-page="2" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page"
+              title="Go to the last page" class="k-link k-pager-nav k-pager-last" data-page="2" tabindex="-1"><span
+                class="k-icon k-i-arrow-end-right"></span></a><span class="k-pager-sizes k-label"><span title="" class="k-widget k-dropdown k-header"
+                unselectable="on" role="listbox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns=""
+                aria-live="polite" aria-disabled="false" aria-busy="false" aria-activedescendant="903b47d4-d266-47c3-9a7d-99889d500509"
+                style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span
+                    unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select
+                  data-role="dropdownlist" style="display: none;" aria-label="10">
+                  <option value="3">3</option>
+                  <option value="5">5</option>
+                  <option value="10" selected="selected">10</option>
+                  <option value="100">100</option>
+                </select></span>items per page</span><span class="k-pager-info k-label">1 - 10 of 11 items</span>
+          </div>
         </div>
-        <div class="k-pager-wrap k-grid-pager k-widget k-floatwrap" data-role="pager"><a href="#" aria-label="Go to the first page"
-            title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1"
-            tabindex="-1"><span class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page"
-            title="Go to the previous page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span
-              class="k-icon k-i-arrow-60-left"></span></a>
-          <ul class="k-pager-numbers k-reset">
-            <li class="k-current-page"><span class="k-link k-pager-nav">1</span></li>
-            <li><span class="k-state-selected">1</span></li>
-          </ul><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav k-state-disabled"
-            data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page"
-            title="Go to the last page" class="k-link k-pager-nav k-pager-last k-state-disabled" data-page="1" tabindex="-1"><span
-              class="k-icon k-i-arrow-end-right"></span></a><span class="k-pager-sizes k-label"><span title="" class="k-widget k-dropdown k-header"
-              unselectable="on" role="listbox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns=""
-              aria-live="polite" aria-disabled="false" aria-busy="false" aria-activedescendant="ebd1152b-1ef2-48c9-8222-80bf10d2f161"
-              style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span
-                  unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select
-                data-role="dropdownlist" style="display: none;" aria-label="10">
-                <option value="3">3</option>
-                <option value="5">5</option>
-                <option value="10" selected="selected">10</option>
-                <option value="100">100</option>
-              </select></span>items per page</span><span class="k-pager-info k-label">1 - 3 of 3 items</span>
-        </div>
-      </div>
-      <script>
-        if (typeof kendo == "object") { 
+        <script>
+          if (typeof kendo == "object") 
           kendo.syncReady(function () {
             jQuery("#GridATBList").kendoGrid({
               "autoBind": false,
@@ -864,8 +987,8 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               }
             });
           });
-        }
-      </script>
+        </script>
+      </div>
     </div>
   </div>
 </div>
