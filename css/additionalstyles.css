@@ -795,6 +795,18 @@ ul.logout li.dropdown {
   transform: translateY(-8px) rotate(-135deg);
 }
 
+/* START: Kendo UI overrides */
+
+.fieldEditor .label {
+  color: #000;
+}
+
+.fieldEditor .field {
+  margin-bottom: 1rem;
+}
+
+/* END: Kendo UI overrides */
+
 @media (max-width:575px) {
 
 }

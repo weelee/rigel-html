@@ -15,6 +15,8 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
     crossorigin="anonymous">
+  <link rel="stylesheet" href="css/kendo-common.css">
+  <link rel="stylesheet" href="css/kendo-fiori.css">
   <link rel="stylesheet" href="css/additionalstyles.css">
   <style>
 body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans','Tahoma',sans-serif; }
@@ -305,34 +307,571 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
         </div>
 
         <div class="my-4">
-          <div class="d-inline-block">
-            <b>Select Advertiser</b>
-          </div>
-          <div class="d-inline-block ml-2">
-            <span class="k-widget k-combobox k-header k-combobox-clearable" style="border: solid 1px #aaa; padding-top: 0.5rem; padding-bottom: 0.5rem;"><span tabindex="-1" unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input" type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser" tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false" aria-activedescendant="f6ec21bd-c2ee-4a1f-ba16-1f9c15fd6ebb"><span unselectable="on" class="k-icon k-clear-value k-i-close" title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select" role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text" value="" data-role="combobox" aria-disabled="false"></span>
+
+<!-- start:ATB -->
+<div class="fieldEditor">
+  <div style="padding-top: 20px">
+    <div class="label" style="display: inline-block; font-weight:700;">Select Advertiser: </div>
+    <div class="field" style="display: inline-block">
+      <span class="k-widget k-combobox k-header k-combobox-clearable" style="width: 300px;"><span tabindex="-1"
+          unselectable="on" class="k-dropdown-wrap k-state-default"><input name="Advertisers_input" class="k-input"
+            type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select an Advertiser"
+            tabindex="0" aria-disabled="false" aria-autocomplete="both" aria-owns="Advertisers_listbox" aria-busy="false"
+            aria-activedescendant="49185d06-c5ab-49e2-bcf3-9e760e57126f"><span unselectable="on" class="k-icon k-clear-value k-i-close"
+            title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select"
+            role="button" tabindex="-1" aria-controls="Advertisers_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
+          data-value-primitive="true" id="Advertisers" name="Advertisers" style="width: 300px; display: none;" type="text"
+          value="" data-role="combobox" aria-disabled="false"></span>
+      <script>if (typeof kendo == "object") { kendo.syncReady(function(){jQuery("#Advertisers").kendoComboBox({"change":client_strategy.onChangeSelectAdvertiser,"dataTextField":"AdvertiserName","dataValueField":"AdvertiserId","placeholder":"Select an Advertiser","suggest":true,"dataSource":[{"AdvertiserId":"a802fa2e-9c7e-4f90-ae36-e459577d0564","AdvertiserName":"Baskin Robbins"},{"AdvertiserId":"808115e2-3758-4170-8587-853c44d318fc","AdvertiserName":"Boston Pizza"},{"AdvertiserId":"cde2e3fc-f103-46de-b5ab-a6cb839a4998","AdvertiserName":"Carnival Cruises"},{"AdvertiserId":"de5d4d5d-e075-4164-871a-8150e602416a","AdvertiserName":"Coke"},{"AdvertiserId":"744425fe-0e82-439a-b1d4-b7e05bbb01ab","AdvertiserName":"Dr. Oetker"},{"AdvertiserId":"9368366a-95f1-44e8-8948-71412149b9e7","AdvertiserName":"Fitbit"},{"AdvertiserId":"d33812d4-cb01-4043-a280-db296185b28b","AdvertiserName":"Giant Tiger"},{"AdvertiserId":"3ceb8dac-2191-4a52-87fa-8d0d19c047c6","AdvertiserName":"H&M"},{"AdvertiserId":"791e6d4b-0a46-42b4-ba5b-40cb6b9de995","AdvertiserName":"Hershey's"},{"AdvertiserId":"1a2d56df-70ee-4f20-8d0e-ee2fb35b1fdd","AdvertiserName":"Informa"},{"AdvertiserId":"7504f355-a13a-408a-8ee4-58c17cc3fae3","AdvertiserName":"Intuit"},{"AdvertiserId":"98b9dbca-c684-4088-ad16-6d91b603548d","AdvertiserName":"Jelly Belly"},{"AdvertiserId":"6aaa9b6c-b1de-4217-bc93-9839e31f29a0","AdvertiserName":"Kijiji"},{"AdvertiserId":"c8e64b8f-3cb2-46dc-9f83-789a18da2bb8","AdvertiserName":"Labatt"},{"AdvertiserId":"f8b57e18-3da2-44c2-9c89-11537f46bee4","AdvertiserName":"McCormick"},{"AdvertiserId":"385d03d6-3885-4f9e-b116-42348252e05a","AdvertiserName":"Nestle"},{"AdvertiserId":"51bb2eae-7880-44c5-8700-b1b063967a15","AdvertiserName":"RBC"},{"AdvertiserId":"77a8ca18-bb0c-430b-977a-df39bb7ea6c8","AdvertiserName":"Rinnai"},{"AdvertiserId":"2be2c415-75f3-4771-9dd7-709ccd8b26e0","AdvertiserName":"SEAWORLD ENTERTAINMENT"},{"AdvertiserId":"894f32dd-2a40-4d8b-bd93-17356b3a489f","AdvertiserName":"Six Flags (La Ronde)"},{"AdvertiserId":"dd54dab0-83ea-48a5-ad6d-5b7e5f1001fa","AdvertiserName":"Sleep Country"},{"AdvertiserId":"c00c222f-aed9-4ef5-8f17-a1c397d2b247","AdvertiserName":"Sleep Country"},{"AdvertiserId":"dc2e31bb-4128-490c-b0db-0f211203996b","AdvertiserName":"Sony"},{"AdvertiserId":"2c8aa474-cbb5-4e57-8155-a9b500dd15d3","AdvertiserName":"Test Rigel Canada Notification"},{"AdvertiserId":"45ddedac-8e0b-44aa-a882-a9d100831f24","AdvertiserName":"Test Victoria's Secret"},{"AdvertiserId":"52e31690-013c-4cda-b2d4-b42bd1552cb6","AdvertiserName":"THE HERSHEY COMPANY"},{"AdvertiserId":"f6416e6a-9333-4607-9212-0c5aa25ded13","AdvertiserName":"Tim Hortons"},{"AdvertiserId":"059e4f88-f769-4102-8f47-a8c87b5d8f99","AdvertiserName":"Victoria's Secret"},{"AdvertiserId":"c216ff32-4e74-4301-b80e-7928dbc4186a","AdvertiserName":"Vizio"}]});}); }</script>
+    </div>
+  </div>
+  <div id="divAdvertisersAtbGrid" style="">
+    <h2 class="rigel_sectiontitle">List of Open/Approved ATBs</h2>
+    <div class="label" style="display: inline-block; font-weight: 700;">Filter: </div>
+    <div class="field" style="display: inline-block" id="divFilterAtbStatus">
+      <span class="k-widget k-combobox k-header k-combobox-clearable" style="width: 340px;"><span tabindex="-1"
+          unselectable="on" class="k-dropdown-wrap k-state-default"><input name="ddlAtbStatus_input" class="k-input"
+            type="text" autocomplete="off" title="" style="" role="combobox" aria-expanded="false" placeholder="Select Open/Approved ATBs Filter"
+            tabindex="0" aria-disabled="false" aria-autocomplete="list" aria-owns="ddlAtbStatus_listbox" aria-busy="false"
+            aria-activedescendant="7bc119ac-a28d-436d-bd25-10b6bd75ab2e"><span unselectable="on" class="k-icon k-clear-value k-i-close"
+            title="clear" role="button" tabindex="-1"></span><span unselectable="on" class="k-select" aria-label="select"
+            role="button" tabindex="-1" aria-controls="ddlAtbStatus_listbox"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
+          data-value-primitive="true" id="ddlAtbStatus" name="ddlAtbStatus" style="width: 340px; display: none;" type="text"
+          value="1" data-role="combobox" aria-disabled="false"></span>
+      <script>
+        if (typeof kendo == "object") { 
+          kendo.syncReady(function () {
+            jQuery("#ddlAtbStatus").kendoComboBox({
+              "change": client_strategy.onChangeFilterAtbList,
+              "dataTextField": "Text",
+              "dataValueField": "Value",
+              "placeholder": "Select Open/Approved ATBs Filter",
+              "value": "1",
+              "dataSource": [{
+                "Text": "Open ATBs",
+                "Value": "1",
+                "Selected": false
+              }, {
+                "Text": "Approved ATBs",
+                "Value": "2",
+                "Selected": false
+              }]
+            });
+          });
+        }
+      </script>
+    </div>
+    <div>
+      <div id="GridATBList" name="GridATBList" style="width: auto;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
+        <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-CreateNewATB k-button"
+            onclick="client_strategy.redirectToCreatePage()" href="#">Create New ATB</a><a role="button" class="k-button k-button-icontext k-grid-Export k-button"
+            onclick="client_strategy.exportOpenAuthorizedAtbs('/Atb/ExportOpenAuthorizedAtbs/')" href="#">Export</a></div>
+        <div class="k-grid-header" style="padding-right: 15px;">
+          <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
+            <table role="grid" tabindex="-1">
+              <colgroup>
+                <col style="width:200px">
+                <col style="width:250px">
+                <col style="width:125px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:175px">
+                <col style="width:175px">
+                <col style="width:250px">
+              </colgroup>
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th scope="col" id="14ba0445-98f4-4a8d-8637-9d58ccca6608" rowspan="1" data-index="0" class="k-header"></th>
+                  <th scope="col" role="columnheader" data-field="CampaignName" aria-haspopup="true" rowspan="1"
+                    data-title="Campaign Name" data-index="1" id="1056eae8-2148-4120-b972-c77e1ad457a3" class="k-header k-with-icon"
+                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Campaign Name</a></th>
+                  <th scope="col" role="columnheader" data-field="Template" aria-haspopup="true" rowspan="1" data-title="Media Type"
+                    data-index="2" id="9da59bc5-fba4-4817-9c1d-2f313f725a67" class="k-header k-with-icon" data-role="columnsorter"><a
+                      class="k-header-column-menu" href="#" title="Column Settings" aria-label="Column Settings"
+                      tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a class="k-link" href="#"
+                      tabindex="-1">Media Type</a></th>
+                  <th scope="col" role="columnheader" data-field="ClientNetBudgetDollar" aria-haspopup="true" rowspan="1"
+                    data-title="Client Net Budget $" data-aggregates="sum" data-index="3" id="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7"
+                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
+                      title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Client Net Budget $</a></th>
+                  <th scope="col" role="columnheader" data-field="NetCashDollar" aria-haspopup="true" rowspan="1"
+                    data-title="Net Cash $" data-aggregates="sum" data-index="4" id="a0868ec6-e6fe-4842-9b3e-c1b84197a27d"
+                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
+                      title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Net Cash $</a></th>
+                  <th scope="col" role="columnheader" data-field="TradeCreditDollar" aria-haspopup="true" rowspan="1"
+                    data-title="Trade Credits $" data-aggregates="sum" data-index="5" id="acb7aa9a-74b1-49c5-99d7-235138e24f87"
+                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu" href="#"
+                      title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Trade Credits $</a></th>
+                  <th scope="col" role="columnheader" data-field="NetCashPercent" aria-haspopup="true" rowspan="1"
+                    data-title="Client Net Cash %" data-index="6" id="eb03fd2a-371c-4cfe-b3f7-da9243751c22" class="k-header k-with-icon"
+                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Client Net Cash %</a></th>
+                  <th scope="col" role="columnheader" data-field="TradeCreditPercent" aria-haspopup="true" rowspan="1"
+                    data-title="Trade Credit %" data-index="7" id="133df1dc-096f-4d45-93ca-3d97c211a71b" class="k-header k-with-icon"
+                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Trade Credit %</a></th>
+                  <th scope="col" role="columnheader" data-field="AtbStatusId" aria-haspopup="true" rowspan="1"
+                    data-title="Atb Status Id" data-index="8" id="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" style="display:none"
+                    class="k-header k-with-icon" data-role="columnsorter"><a class="k-header-column-menu k-state-active"
+                      href="#" title="Column Settings" aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Atb Status Id</a></th>
+                  <th scope="col" role="columnheader" data-field="AtbStatusName" aria-haspopup="true" rowspan="1"
+                    data-title="Status" data-index="9" id="c52f249c-0279-4bef-be91-43cd3f82dbdd" class="k-header k-with-icon"
+                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Status</a></th>
+                  <th scope="col" role="columnheader" data-field="LastUpdated" aria-haspopup="true" rowspan="1"
+                    data-title="Last Updated" data-index="10" id="6265872f-6e61-4457-86d4-c85a95df9c2b" class="k-header k-with-icon"
+                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Last Updated</a></th>
+                  <th scope="col" role="columnheader" data-field="CreatedBy" aria-haspopup="true" rowspan="1"
+                    data-title="Created By" data-index="11" id="acba7130-467c-45d5-ba6e-9b1da9888d94" class="k-header k-with-icon"
+                    data-role="columnsorter"><a class="k-header-column-menu" href="#" title="Column Settings"
+                      aria-label="Column Settings" tabindex="-1"><span class="k-icon k-i-more-vertical"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Created By</a></th>
+                </tr>
+              </thead>
+            </table>
           </div>
         </div>
+        <div class="k-grid-content k-auto-scrollable" style="height: 400px;">
+          <table role="grid" tabindex="0">
+            <colgroup>
+              <col style="width:200px">
+              <col style="width:250px">
+              <col style="width:125px">
+              <col style="width:200px">
+              <col style="width:200px">
+              <col style="width:200px">
+              <col style="width:200px">
+              <col style="width:200px">
+              <col style="width:175px">
+              <col style="width:175px">
+              <col style="width:250px">
+            </colgroup>
+            <tbody role="rowgroup">
+              <tr data-uid="c68a1a43-0824-40d3-9bab-c7b2cbe0bd1c" role="row">
+                <td class="k-command-cell" aria-describedby="14ba0445-98f4-4a8d-8637-9d58ccca6608" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                    role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                <td aria-describedby="1056eae8-2148-4120-b972-c77e1ad457a3" role="gridcell"><a href="Atb/Edit/1c99496b-098a-41b0-91ed-0c5d29576bbf">The
+                    Great Hershey</a></td>
+                <td aria-describedby="9da59bc5-fba4-4817-9c1d-2f313f725a67" role="gridcell">Network TV</td>
+                <td aria-describedby="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7" role="gridcell">$100,000.00</td>
+                <td aria-describedby="a0868ec6-e6fe-4842-9b3e-c1b84197a27d" role="gridcell">$80,000.00</td>
+                <td aria-describedby="acb7aa9a-74b1-49c5-99d7-235138e24f87" role="gridcell">$20,000.00</td>
+                <td aria-describedby="eb03fd2a-371c-4cfe-b3f7-da9243751c22" role="gridcell">0.00 %</td>
+                <td aria-describedby="133df1dc-096f-4d45-93ca-3d97c211a71b" role="gridcell">0.00 %</td>
+                <td style="display:none" aria-describedby="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" role="gridcell">1</td>
+                <td aria-describedby="c52f249c-0279-4bef-be91-43cd3f82dbdd" role="gridcell">Created</td>
+                <td aria-describedby="6265872f-6e61-4457-86d4-c85a95df9c2b" role="gridcell">01/07/2019 05:09 AM</td>
+                <td aria-describedby="acba7130-467c-45d5-ba6e-9b1da9888d94" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
+              </tr>
+              <tr class="k-alt" data-uid="c47acf77-a877-444f-88a7-7a119f61a3c2" role="row">
+                <td class="k-command-cell k-command-cell" aria-describedby="14ba0445-98f4-4a8d-8637-9d58ccca6608" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                    role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                <td aria-describedby="1056eae8-2148-4120-b972-c77e1ad457a3" role="gridcell"><a href="Atb/Edit/2accf52e-f3f1-49af-b56a-94bab81bd671">Test
+                    Campaign</a></td>
+                <td aria-describedby="9da59bc5-fba4-4817-9c1d-2f313f725a67" role="gridcell">Interactive</td>
+                <td aria-describedby="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7" role="gridcell">$0.00</td>
+                <td aria-describedby="a0868ec6-e6fe-4842-9b3e-c1b84197a27d" role="gridcell">$0.00</td>
+                <td aria-describedby="acb7aa9a-74b1-49c5-99d7-235138e24f87" role="gridcell">$0.00</td>
+                <td aria-describedby="eb03fd2a-371c-4cfe-b3f7-da9243751c22" role="gridcell">0.00 %</td>
+                <td aria-describedby="133df1dc-096f-4d45-93ca-3d97c211a71b" role="gridcell">0.00 %</td>
+                <td style="display:none" aria-describedby="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" role="gridcell">1</td>
+                <td aria-describedby="c52f249c-0279-4bef-be91-43cd3f82dbdd" role="gridcell">Created</td>
+                <td aria-describedby="6265872f-6e61-4457-86d4-c85a95df9c2b" role="gridcell">11/16/2018 02:35 AM</td>
+                <td aria-describedby="acba7130-467c-45d5-ba6e-9b1da9888d94" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
+              </tr>
+              <tr data-uid="34085d02-2a51-432c-b616-9fc40ebaf6fb" role="row">
+                <td class="k-command-cell" aria-describedby="14ba0445-98f4-4a8d-8637-9d58ccca6608" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-Delete k-grid-CustomDelete" href="#">Delete</a><a
+                    role="button" class="k-button k-button-icontext k-grid-Copy k-grid-CustomDelete" href="#">Copy</a></td>
+                <td aria-describedby="1056eae8-2148-4120-b972-c77e1ad457a3" role="gridcell"><a href="Atb/Edit/d0ac455e-2684-4b65-bfe2-b837ff7a0704">dfssdf</a></td>
+                <td aria-describedby="9da59bc5-fba4-4817-9c1d-2f313f725a67" role="gridcell">Interactive</td>
+                <td aria-describedby="2cf0e29a-cc29-4fbd-9986-b0ddec5170c7" role="gridcell">$0.00</td>
+                <td aria-describedby="a0868ec6-e6fe-4842-9b3e-c1b84197a27d" role="gridcell">$0.00</td>
+                <td aria-describedby="acb7aa9a-74b1-49c5-99d7-235138e24f87" role="gridcell">$0.00</td>
+                <td aria-describedby="eb03fd2a-371c-4cfe-b3f7-da9243751c22" role="gridcell">0.00 %</td>
+                <td aria-describedby="133df1dc-096f-4d45-93ca-3d97c211a71b" role="gridcell">0.00 %</td>
+                <td style="display:none" aria-describedby="f2a7dba7-6c4e-4eb5-935f-d28c81f353b4" role="gridcell">4</td>
+                <td aria-describedby="c52f249c-0279-4bef-be91-43cd3f82dbdd" role="gridcell">Submitted for Approval</td>
+                <td aria-describedby="6265872f-6e61-4457-86d4-c85a95df9c2b" role="gridcell">12/12/2018 07:08 AM</td>
+                <td aria-describedby="acba7130-467c-45d5-ba6e-9b1da9888d94" role="gridcell">Kaur, Sangita (KUL-MBW)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="k-grid-footer" tabindex="-1" style="padding-right: 15px;">
+          <div class="k-grid-footer-wrap">
+            <table>
+              <colgroup>
+                <col style="width:200px">
+                <col style="width:250px">
+                <col style="width:125px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:175px">
+                <col style="width:175px">
+                <col style="width:250px">
+              </colgroup>
+              <tbody>
+                <tr class="k-footer-template">
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>Total: $100,000.00</td>
+                  <td>Total: $80,000.00</td>
+                  <td>Total: $20,000.00</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td style="display:none">&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="k-pager-wrap k-grid-pager k-widget k-floatwrap" data-role="pager"><a href="#" aria-label="Go to the first page"
+            title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1"
+            tabindex="-1"><span class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page"
+            title="Go to the previous page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span
+              class="k-icon k-i-arrow-60-left"></span></a>
+          <ul class="k-pager-numbers k-reset">
+            <li class="k-current-page"><span class="k-link k-pager-nav">1</span></li>
+            <li><span class="k-state-selected">1</span></li>
+          </ul><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav k-state-disabled"
+            data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page"
+            title="Go to the last page" class="k-link k-pager-nav k-pager-last k-state-disabled" data-page="1" tabindex="-1"><span
+              class="k-icon k-i-arrow-end-right"></span></a><span class="k-pager-sizes k-label"><span title="" class="k-widget k-dropdown k-header"
+              unselectable="on" role="listbox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns=""
+              aria-live="polite" aria-disabled="false" aria-busy="false" aria-activedescendant="ebd1152b-1ef2-48c9-8222-80bf10d2f161"
+              style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span
+                  unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select
+                data-role="dropdownlist" style="display: none;" aria-label="10">
+                <option value="3">3</option>
+                <option value="5">5</option>
+                <option value="10" selected="selected">10</option>
+                <option value="100">100</option>
+              </select></span>items per page</span><span class="k-pager-info k-label">1 - 3 of 3 items</span>
+        </div>
+      </div>
+      <script>
+        if (typeof kendo == "object") { 
+          kendo.syncReady(function () {
+            jQuery("#GridATBList").kendoGrid({
+              "autoBind": false,
+              "columnResizeHandleWidth": 8,
+              "columnMenu": true,
+              "navigatable": true,
+              "noRecords": {
+                "template": "\u003ctr\u003e\u003ctd\u003e\u003cbr /\u003e\u003cbr /\u003eNo Records\u003cbr /\u003e\u003cbr /\u003e\u003c/td\u003e\u003c/tr\u003e"
+              },
+              "sortable": true,
+              "columns": [{
+                "width": "200px",
+                "command": [{
+                  "attr": " class=\"k-grid-CustomDelete\"",
+                  "text": "Delete",
+                  "name": "Delete",
+                  "click": kendo_custom.gridDeleteConfirm
+                }, {
+                  "attr": " class=\"k-grid-CustomDelete\"",
+                  "text": "Copy",
+                  "name": "Copy",
+                  "click": client_strategy.copyAtb
+                }]
+              }, {
+                "title": "Campaign Name",
+                "width": "250px",
+                "template": "\u003ca href=\u0027Atb/Edit/#= Id #\u0027\u003e#= CampaignName #\u003c/a\u003e",
+                "field": "CampaignName",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true
+              }, {
+                "title": "Media Type",
+                "width": "125px",
+                "template": "#= Template #",
+                "field": "Template",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true
+              }, {
+                "title": "Client Net Budget $",
+                "width": "200px",
+                "template": "#=kendo.format(\u0027{0:C}\u0027, ClientNetBudgetDollar)#",
+                "footerTemplate": "Total: #= kendo.format(\u0027{0:C}\u0027,sum) #",
+                "field": "ClientNetBudgetDollar",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true,
+                "aggregates": ["sum"]
+              }, {
+                "title": "Net Cash $",
+                "width": "200px",
+                "template": "#=kendo.format(\u0027{0:C}\u0027, NetCashDollar)#",
+                "footerTemplate": "Total: #= kendo.format(\u0027{0:C}\u0027,sum) #",
+                "field": "NetCashDollar",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true,
+                "aggregates": ["sum"]
+              }, {
+                "title": "Trade Credits $",
+                "width": "200px",
+                "template": "#=kendo.format(\u0027{0:C}\u0027, TradeCreditDollar)#",
+                "footerTemplate": "Total: #= kendo.format(\u0027{0:C}\u0027,sum) #",
+                "field": "TradeCreditDollar",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true,
+                "aggregates": ["sum"]
+              }, {
+                "title": "Client Net Cash %",
+                "width": "200px",
+                "template": "#=kendo.format(\u0027{0:P}\u0027, NetCashPercent)#",
+                "field": "NetCashPercent",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true,
+                "editor": "\u003cinput class=\"text-box single-line\" data-val=\"true\" data-val-number=\"The field NetCashPercent must be a number.\" data-val-required=\"The NetCashPercent field is required.\" id=\"NetCashPercent\" name=\"NetCashPercent\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"NetCashPercent\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
+              }, {
+                "title": "Trade Credit %",
+                "width": "200px",
+                "template": "#=kendo.format(\u0027{0:P}\u0027, TradeCreditPercent)#",
+                "field": "TradeCreditPercent",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true,
+                "editor": "\u003cinput class=\"text-box single-line\" data-val=\"true\" data-val-number=\"The field TradeCreditPercent must be a number.\" data-val-required=\"The TradeCreditPercent field is required.\" id=\"TradeCreditPercent\" name=\"TradeCreditPercent\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"TradeCreditPercent\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
+              }, {
+                "title": "Atb Status Id",
+                "hidden": true,
+                "template": "#= AtbStatusId #",
+                "field": "AtbStatusId",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true
+              }, {
+                "title": "Status",
+                "width": "175px",
+                "template": "#= AtbStatusName #",
+                "field": "AtbStatusName",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true
+              }, {
+                "title": "Last Updated",
+                "width": "175px",
+                "template": "#= LastUpdated #",
+                "field": "LastUpdated",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true
+              }, {
+                "title": "Created By",
+                "width": "250px",
+                "template": "#= CreatedBy #",
+                "field": "CreatedBy",
+                "filterable": {
+                  "messages": {
+                    "selectedItemsFormat": "{0} selected items"
+                  },
+                  "checkAll": false
+                },
+                "encoded": true
+              }],
+              "pageable": {
+                "autoBind": false,
+                "pageSizes": [3, 5, 10, 100],
+                "buttonCount": 5
+              },
+              "filterable": {
+                "messages": {
+                  "selectedItemsFormat": "{0} selected items"
+                }
+              },
+              "resizable": true,
+              "scrollable": {
+                "height": "400px"
+              },
+              "editable": {
+                "confirmation": false,
+                "confirmDelete": "Delete",
+                "cancelDelete": "Cancel",
+                "mode": "inline",
+                "create": true,
+                "update": true,
+                "destroy": true
+              },
+              "toolbar": [{
+                "attr": " class=\"k-button\" onclick=\"client_strategy.redirectToCreatePage()\"",
+                "text": "Create New ATB",
+                "name": "Create New ATB"
+              }, {
+                "attr": " class=\"k-button\" onclick=\"client_strategy.exportOpenAuthorizedAtbs(\u0026#x27;/Atb/ExportOpenAuthorizedAtbs/\u0026#x27;)\"",
+                "text": "Export",
+                "name": "Export"
+              }],
+              "dataSource": {
+                "type": (function () {
+                  if (kendo.data.transports['aspnetmvc-ajax']) {
+                    return 'aspnetmvc-ajax';
+                  } else {
+                    throw new Error('The kendo.aspnetmvc.min.js script is not included.');
+                  }
+                })(),
+                "transport": {
+                  "read": {
+                    "url": "/Atb/List",
+                    "data": client_strategy.GetAtbList_Parameters,
+                    "type": "GET"
+                  },
+                  "prefix": "",
+                  "destroy": {
+                    "url": "/Atb/Delete"
+                  }
+                },
+                "pageSize": 10,
+                "page": 1,
+                "total": 0,
+                "aggregate": [{
+                  "field": "ClientNetBudgetDollar",
+                  "aggregate": "sum"
+                }, {
+                  "field": "NetCashDollar",
+                  "aggregate": "sum"
+                }, {
+                  "field": "TradeCreditDollar",
+                  "aggregate": "sum"
+                }],
+                "schema": {
+                  "data": "Data",
+                  "total": "Total",
+                  "errors": "Errors",
+                  "model": {
+                    "id": "Id",
+                    "fields": {
+                      "Id": {
+                        "type": "string"
+                      },
+                      "CampaignName": {
+                        "editable": false,
+                        "type": "string"
+                      },
+                      "AtbStatusId": {
+                        "editable": false,
+                        "type": "number"
+                      },
+                      "AtbStatusName": {
+                        "editable": false,
+                        "type": "string"
+                      },
+                      "LastUpdated": {
+                        "editable": false,
+                        "type": "string"
+                      },
+                      "CreatedBy": {
+                        "editable": false,
+                        "type": "string"
+                      },
+                      "ClientNetBudgetDollar": {
+                        "editable": false,
+                        "type": "number"
+                      },
+                      "ClientNetBudgetPercent": {
+                        "type": "number"
+                      },
+                      "NetCashDollar": {
+                        "editable": false,
+                        "type": "number"
+                      },
+                      "NetCashPercent": {
+                        "type": "number"
+                      },
+                      "TradeCreditDollar": {
+                        "editable": false,
+                        "type": "number"
+                      },
+                      "TradeCreditPercent": {
+                        "type": "number"
+                      },
+                      "Template": {
+                        "editable": false,
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            });
+          });
+        }
+      </script>
+    </div>
+  </div>
+</div>
+<!-- end:ATB -->
 
-
-        <p>Quisque elit nibh, sollicitudin et quam ac, tempor tempus enim. Nulla bibendum, eros quis gravida tristique,
-          odio orci condimentum metus, at dignissim tortor arcu nec sem. Praesent commodo arcu vel est fringilla
-          condimentum. Donec ultricies est non ligula finibus, sed posuere metus vehicula. Integer vel ante risus. Etiam
-          ultrices aliquet nibh a pretium. Nullam sollicitudin nibh tortor, quis volutpat nisi consequat quis.</p>
-        <p>Aenean pellentesque tortor risus, in consequat purus porttitor quis. Quisque eu cursus massa. Etiam et
-          ultricies urna. Quisque id vulputate neque. Suspendisse varius sit amet ex a dapibus. In laoreet lacus in sem
-          ultrices maximus. Sed laoreet eros non purus sollicitudin aliquam. Aliquam nec laoreet est, id vestibulum
-          mauris. Praesent ullamcorper enim a sapien ultricies eleifend. Suspendisse pellentesque ullamcorper tempor.
-          Vivamus sit amet venenatis nisl, vel placerat velit. Curabitur quis purus velit.</p>
-        <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Fusce egestas
-          massa orci, ac cursus eros dictum vitae. Nam eu vulputate ipsum. Ut molestie urna at metus egestas, eget
-          sodales purus condimentum. Suspendisse ante lacus, pulvinar dapibus fringilla id, commodo sit amet leo. Donec
-          sit amet eleifend nibh, sed sagittis massa. Sed eleifend nisl a rutrum viverra. Integer libero elit, aliquam
-          sit amet odio ut, malesuada lacinia leo. Sed aliquet nisl lorem, non lobortis ligula bibendum eget. Interdum et
-          malesuada fames ac ante ipsum primis in faucibus.</p>
-        <p>Sed venenatis nec magna sit amet porttitor. Aenean in lacinia sapien. Donec nisi neque, placerat nec orci ut,
-          congue egestas lacus. Suspendisse potenti. Donec ultricies eget nibh at ullamcorper. Integer accumsan fringilla
-          magna quis tempor. Suspendisse potenti. Curabitur felis lorem, dignissim non aliquet sed, tempus quis nibh. Sed
-          interdum est lectus, vel commodo magna ullamcorper eget.</p>
+        </div>
 
       </div>
     </div>
