@@ -41,14 +41,18 @@
       triggerOnClick ();
     });
 
-    $(settings.target).find ('li').not ($(trigger)).each (function (index, item) {
+    $(settings.target).find ('a, button').not ($(trigger)).each (function (index, item) {
       $(item).on ("click.checkIfGotClass", function (clickevent) {
+
         if (!$(settings.target).hasClass (settings.class)) {
-          console.log ("toggle");
           clickevent.stopPropagation ();
           triggerOnClick ();
-          return false;
         }
+        else if (!$(item).hasClass ("dropdown-toggle")) {
+          clickevent.stopPropagation ();
+          triggerOnClick ();
+        }
+
       });
     });
 
@@ -70,17 +74,17 @@
     $(element).addClass ("-blur-removeclass-wired-");
   };
 
-  $.fn.focusAddClass = function (options) {
+  $.fn.clickAddClass = function (options) {
     var element = this;
     var settings = $.extend ({
-      class: ($(element).attr ('data-focus-addclass') || "open"),
+      class: ($(element).attr ('data-click-addclass') || "open"),
     }, options);
 
-    $(element).on ("click.focusAddClass", function () {
+    $(element).on ("click.clickAddClass", function () {
       $(element).addClass (settings.class);
     });
 
-    $(element).addClass ("-focus-addclass-wired-");
+    $(element).addClass ("-click-addclass-wired-");
   };
 
   $.fn.breaklineAtBracket = function (options) {
@@ -107,8 +111,8 @@
       $(item).blurRemoveClass ();
     });
   
-    $('.-js-focus-addclass').each (function (index, item) {
-      $(item).focusAddClass ();
+    $('.-js-click-addclass').each (function (index, item) {
+      $(item).clickAddClass ();
     });
   
     $('.-js-breakline-at-bracket').each (function (index, item) {

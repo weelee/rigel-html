@@ -161,6 +161,11 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   padding-left: 1rem;
 }
 
+.px-4 {
+  padding-right: 1.5rem;
+  padding-left: 1.5rem;
+}
+
 .px-5 {
   padding-right: 3rem;
   padding-left: 3rem;
@@ -275,6 +280,11 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 .my-3 { 
   margin-top: 1rem;
   margin-bottom: 1rem;
+}
+
+.mx-auto {
+  margin-right: auto;
+  margin-left: auto;
 }
 
 .w-100 {
@@ -621,21 +631,27 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   max-height: 100vh;
 }
 
-.main-menu:not(.open) ul {
-  display: none;
-}
-
 .main-menu:not(.open) .nav-text,
 .main-menu:not(.open) .dropdown-menu {
   display: none;
 }
 
 .main-menu:not(.open) .open-show {
-  display: none !important;
+  display: none;
 }
 
 .main-menu.open .open-hide {
-  display: none !important;
+  display: none;
+}
+
+.main-menu .wrapper-logo .logo-closed,
+.main-menu .wrapper-logo .logo-open
+{
+  height: 24px;
+}
+
+.main-menu .wrapper-logo .logo-closed {
+  display: none;
 }
 
 .main-menu ul:not([class*="my-"]):not([class*="mb-"]) {
@@ -910,6 +926,10 @@ ul.logout li.dropdown {
     margin-top: 0 !important;
   }
 
+  .mt-lg-2 {
+    margin-top: 0.5rem;
+  }
+
   .mb-lg-0 { 
     margin-bottom: 0;
   }
@@ -921,6 +941,11 @@ ul.logout li.dropdown {
   .my-lg-0 {
     margin-top: 0;
     margin-bottom: 0;
+  }
+
+  .my-lg-2 {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
   }
 
   .my-lg-3 {
@@ -950,8 +975,21 @@ ul.logout li.dropdown {
     width: 300px;
   }
 
-  .main-menu:not(.open) ul {
+  .main-menu:not(.open) .wrapper-logo .logo-closed {
     display: block;
+  }
+
+  .main-menu:not(.open) .wrapper-logo .logo-open {
+    display: none;
+  }
+
+  .main-menu.open .wrapper-logo .logo-closed {
+    display: none;
+  }
+
+  .main-menu .wrapper-logo .logo-closed,
+  .main-menu .wrapper-logo .logo-open {
+    height: 32px;
   }
 
   .main-menu ul li .nav-text {

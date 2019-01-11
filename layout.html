@@ -31,22 +31,26 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
   <div class="fill d-flex align-items-lg-stretch flex-direction-column flex-direction-lg-row">
 
     <div class="flex-shrink-0 bg-theme-grad-responsive shadow text-white d-lg-flex align-items-stretch">
-      <nav id="main-nav" class="main-menu overflow-hidden d-flex flex-direction-column align-items-stretch link-white -js-blur-removeclass -js-focus-addclass">
+      <nav id="main-nav" class="main-menu overflow-hidden d-flex flex-direction-column align-items-stretch link-white -js-blur-removeclass -js-click-addclass">
 
         <div class="flex-shrink-0 d-flex align-items-center">
 
-          <div class="flex-shrink-0 p-3 d-lg-none">
+          <div class="flex-shrink-0 py-3 px-4 mt-lg-2 mb-lg-4 wrapper-logo">
+            <img 
+              class="img-responsive logo-closed" 
+              src="img/orion_orbs.png" 
+            >
+
             <img 
               id="logo_img" 
-              class="img logo-orion" 
+              class="img-responsive logo-open" 
               src="img/Orion_White.png" 
-              style="width:auto; height:2rem;"
             >
           </div>
 
           <div class="flex-grow-1 d-lg-none"></div>
 
-          <div class="flex-shrink-0 p-3 my-lg-3">
+          <div class="flex-shrink-0 p-3 my-lg-3 d-lg-none">
             <button 
               type="button"
               class="nav-toggle focus-none -js-toggle-class" 
@@ -54,15 +58,10 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               data-toggle-class="open"
               data-toggle-stopbubble="true"
             >
-              <div class="d-lg-none">
+              <div>
                 <span class="nav-bar"></span>
                 <span class="nav-bar"></span>
                 <span class="nav-bar"></span>
-              </div>
-
-              <div class="d-none d-lg-block">
-                <img class="img-responsive open-hide" src="img/orion_orbs.png" style="width:auto; height:24px;">
-                <img class="img-responsive open-show" src="img/Orion_White.png" style="width:auto; height:24px;">
               </div>
             </button>
           </div>
@@ -72,7 +71,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
         <ul class="site-nav flex-grow-1 list-unstyled text-nowrap overflow-auto overflow-lg-visible my-4 my-lg-0">
 
           <li class="dropdown">
-            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
               <div class="item-icon text-center d-inline-block">
                 <i class="glyphicon glyphicon-knight gi-2x"></i>
               </div>
@@ -82,7 +81,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
             </a>
             <ul class="dropdown-menu" role="menu">
               <li role="presentation">
-                <a href="#">
+                <a href="#atb">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
                     Open / Approved ATBs
@@ -103,7 +102,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
             </a>
             <ul class="dropdown-menu" role="menu">
               <li role="presentation">
-                <a href="#">
+                <a href="#tcu">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
                     Trade Credits Utilization
@@ -111,7 +110,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
                 </a>
               </li>
               <li role="presentation">
-                <a href="#">
+                <a href="#rmkt">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
                     Remarketing
@@ -124,7 +123,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
           <li class="dropdown">
             <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
               <div class="item-icon text-center d-inline-block">
-                <i class="glyphicon glyphicon-piggy-bank gi-2x"></i>
+                <i class="glyphicon glyphicon-stats gi-2x"></i>
               </div>
               <span class="nav-text">
                 Media Investment
@@ -132,7 +131,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
             </a>
             <ul class="dropdown-menu" role="menu">
               <li role="presentation">
-                <a href="#">
+                <a href="#mpi">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
                     Media Partner Agreements
@@ -141,7 +140,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
               </li>
 
               <li role="presentation">
-                <a href="#">
+                <a href="#mrc">
                   <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
                   <span class="nav-text sub">
                     Media Reconciliation
@@ -152,7 +151,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
           </li>
 
           <li class="has-subnav">
-            <a href="#">
+            <a href="#admin">
               <div class="item-icon text-center d-inline-block">
                 <i class="glyphicon glyphicon-cog gi-2x"></i>
               </div>
@@ -163,7 +162,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
           </li>
 
           <li>
-            <a href="#">
+            <a href="#reports">
               <div class="item-icon text-center d-inline-block">
                 <i class="glyphicon glyphicon-list-alt gi-2x"></i>
               </div>
@@ -206,7 +205,7 @@ body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida
 
         <div class="my-4">
           <h1 class="text-neutral5 font-weight-bold text-uppercase mt-0 mb-2">Client Strategy</h1>
-          <h3 class="text-neutral3 my-0 bullet-before bullet-dynamic3">Report Status &amp; Download</h3>
+          <h3 class="text-neutral3 my-0">Report Status &amp; Download</h3>
         </div>
 
         <div class="my-5 py-3 border-top border-bottom border-dynamic3 text-neutral4">
