@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Report &mdash; Rigel Canada</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" sizes="72x72" href="favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <meta name="msapplication-TileColor" content="#2b5797">
+  <meta name="msapplication-config" content="favicon/browserconfig.xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="css/kendo-common.css">
+  <link rel="stylesheet" href="css/kendo-fiori.css">
+  <link rel="stylesheet" href="css/additionalstyles.css">
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+    crossorigin="anonymous"></script>
+  <script src="js/additionalfunctions.js"></script>
+</head>
+
+<body>
+
+  <!-- page layout -->
+  <div class="fill d-flex align-items-lg-stretch flex-direction-column flex-direction-lg-row">
+
+    <div class="flex-shrink-0 bg-theme-grad-responsive shadow text-white d-lg-flex align-items-stretch">
+      <nav id="main-nav" class="main-menu overflow-hidden d-flex flex-direction-column align-items-stretch link-white -js-blur-removeclass -js-click-addclass">
+
+        <div class="flex-shrink-0 d-flex align-items-center">
+
+          <div class="flex-shrink-0 py-3 px-4 mt-lg-2 mb-lg-4 wrapper-logo">
+            <img 
+              class="img-responsive logo-closed" 
+              src="img/orion_orbs.png" 
+            >
+
+            <img 
+              id="logo_img" 
+              class="img-responsive logo-open" 
+              src="img/Orion_White.png" 
+            >
+          </div>
+
+          <div class="flex-grow-1 d-lg-none"></div>
+
+          <div class="flex-shrink-0 p-3 my-lg-3 d-lg-none">
+            <button 
+              type="button"
+              class="nav-toggle focus-none -js-toggle-class" 
+              data-toggle-target="#main-nav" 
+              data-toggle-class="open"
+              data-toggle-stopbubble="true"
+            >
+              <div>
+                <span class="nav-bar"></span>
+                <span class="nav-bar"></span>
+                <span class="nav-bar"></span>
+              </div>
+            </button>
+          </div>
+
+        </div>
+
+        <ul class="site-nav flex-grow-1 list-unstyled text-nowrap overflow-auto overflow-lg-visible my-4 my-lg-0">
+
+          <li class="dropdown">
+            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-knight gi-2x"></i>
+              </div>
+              <span class="nav-text">
+                Client Strategy
+              </span>
+            </a>
+            <ul class="dropdown-menu" role="menu">
+              <li role="presentation">
+                <a href="layout.html">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Open / Approved ATBs
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-usd gi-2x"></i>
+              </div>
+              <span class="nav-text">
+                Finance
+              </span>
+            </a>
+            <ul class="dropdown-menu" role="menu">
+              <li role="presentation">
+                <a href="#tcu">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Trade Credits Utilization
+                  </span>
+                </a>
+              </li>
+              <li role="presentation">
+                <a href="#rmkt">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Remarketing
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-stats gi-2x"></i>
+              </div>
+              <span class="nav-text">
+                Media Investment
+              </span>
+            </a>
+            <ul class="dropdown-menu" role="menu">
+              <li role="presentation">
+                <a href="mpa.html">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Media Partner Agreements
+                  </span>
+                </a>
+              </li>
+
+              <li role="presentation">
+                <a href="mrc.html">
+                  <i class="glyphicon glyphicon glyphicon-triangle-right gi-xs"></i>
+                  <span class="nav-text sub">
+                    Media Reconciliation
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="has-subnav">
+            <a href="admin.html">
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-cog gi-2x"></i>
+              </div>
+              <span class="nav-text">
+                Admin
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a href="report.html">
+              <div class="item-icon text-center d-inline-block">
+                <i class="glyphicon glyphicon-list-alt gi-2x"></i>
+              </div>
+              <span class="nav-text">
+                Reports
+              </span>
+            </a>
+
+          </li>
+
+        </ul>
+
+        <ul class="logout list-unstyled text-nowrap overflow-ellipsis flex-shrink-0">
+          <form action="/Account/LogOff" id="logoutForm" method="post">
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+                <img src="img/unnamed_person.jpg" class="profile">
+                <span class="nav-text ml-2 -js-breakline-at-bracket">
+                  Lastnamebond, Firstnamejames (CTY-DEP)
+                </span>
+              </a>
+              <ul class="dropdown-menu" role="menu">
+                <li style="margin-left: 0">
+                  <a href="./">
+                    <i class="glyphicon glyphicon-log-out gi-2x"></i>
+                    <span class="nav-text">Log Off</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <input name="__RequestVerificationToken" type="hidden" value="CfDJ8KI4sb3HkTlLhqoXCRFF6AbiTMTd7z07sVCenqPIDQzKq4cgPx3A4Z3pyQUmr6-5YVVu4zPi1u8iD5bUlYBNbRwoFn9rQd_Hu9Q7OfKkdFtpPT1ZeEahIZnIpH-E396BEWwW2yC69ftdpd77XMNKpnUBs49E6KBVYbaXeQziIqv1rCuOb6km5dcH6SdsamRFpw">
+          </form>
+        </ul>
+
+      </nav>
+    </div>
+
+    <div class="flex-grow-1 px-3 overflow-auto">
+      <div class="container-fluid">
+
+        <div class="my-4">
+          <h1 class="text-neutral5 font-weight-bold text-uppercase mt-0 mb-2">Client Strategy</h1>
+          <h3 class="text-neutral3 my-0">Report Status &amp; Download</h3>
+        </div>
+
+        <div class="my-4">
+
+<!-- start: Report -->
+
+<div class="k-content" style="width: auto;">
+
+  <div id="pageSubTitle" class="rigel_page_subsection_title">
+    Reports Status &amp; Download
+  </div>
+  <br>
+  <br>
+  <div>
+    <div id="Reports" name="Reports" style="height: auto;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
+      <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-SubmitReport"
+          onclick="report.showReportSubmissionWindow()" href="#">Submit Report</a></div>
+      <div class="k-grid-header" style="padding-right: 15px;">
+        <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
+          <table role="grid" tabindex="-1">
+            <colgroup>
+              <col style="width:100px">
+              <col style="width:100px">
+              <col style="width:100px">
+              <col style="width:100px">
+              <col style="width:100px">
+              <col style="width:100px">
+              <col style="width:100px">
+              <col style="width:100px">
+            </colgroup>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" id="999634a7-bded-43c8-8cc3-8eddb6904293" rowspan="1" data-index="0" class="k-header"></th>
+                <th scope="col" role="columnheader" data-field="Id" aria-haspopup="true" rowspan="1" data-title="Id"
+                  data-index="1" id="be6df7ad-4890-4000-af1e-d2d1fc4ad977" style="display:none" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Id</a></th>
+                <th scope="col" role="columnheader" data-field="SubmittedByUserId" aria-haspopup="true" rowspan="1"
+                  data-title="SubmittedByUserId" data-index="2" id="f3936d7a-c1bf-4333-a2a0-7628220b1007" style="display:none"
+                  class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#"
+                    title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a
+                    class="k-link" href="#" tabindex="-1">SubmittedByUserId</a></th>
+                <th scope="col" role="columnheader" data-field="DateCreated" aria-haspopup="true" rowspan="1"
+                  data-title="Date Submitted" data-index="3" id="e32b82d9-b6d2-46bb-88d5-b20433830c5c" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Date
+                    Submitted</a></th>
+                <th scope="col" role="columnheader" data-field="ReportName" aria-haspopup="true" rowspan="1" data-title="Report Name"
+                  data-index="4" id="f89a07bf-f43a-4957-9ef6-a00472d1984a" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Report
+                    Name</a></th>
+                <th scope="col" role="columnheader" data-field="ReportTemplate" aria-haspopup="true" rowspan="1"
+                  data-title="Report Template" data-index="5" id="455eb80d-1045-4756-be8b-189b253198df" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Report
+                    Template</a></th>
+                <th scope="col" role="columnheader" data-field="SubmittedBy" aria-haspopup="true" rowspan="1"
+                  data-title="Submitted By" data-index="6" id="a32144a4-0030-4c46-b942-c984785f9298" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Submitted
+                    By</a></th>
+                <th scope="col" role="columnheader" data-field="ReportStatus" aria-haspopup="true" rowspan="1"
+                  data-title="Status" data-index="7" id="277a2f1e-8b1d-46c2-be42-73d1b302d69a" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Status</a></th>
+                <th scope="col" role="columnheader" data-field="DateCompleted" aria-haspopup="true" rowspan="1"
+                  data-title="Completion Date" data-index="8" id="bf6a240f-8774-4783-a308-6dea88446d58" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Completion
+                    Date</a></th>
+                <th scope="col" role="columnheader" data-field="HasReportAttached" aria-haspopup="true" rowspan="1"
+                  data-title="Attachment" data-index="9" id="91db78ab-41b9-483d-8f6e-1383f32824a1" class="k-header k-with-icon k-filterable"
+                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Attachment</a></th>
+              </tr>
+            </thead>
+          </table>
+          <div class="k-resize-handle" style="top: 0px; left: 525px; height: 46.0031px; width: 24px; display: none;">
+            <div class="k-resize-handle-inner"></div>
+          </div>
+        </div>
+      </div>
+      <div class="k-grid-content k-auto-scrollable" style="height: 349.989px;">
+        <table role="grid" tabindex="0">
+          <colgroup>
+            <col style="width:100px">
+            <col style="width:100px">
+            <col style="width:100px">
+            <col style="width:100px">
+            <col style="width:100px">
+            <col style="width:100px">
+            <col style="width:100px">
+            <col style="width:100px">
+          </colgroup>
+          <tbody role="rowgroup">
+            <tr data-uid="37e4dcb1-a7a8-4cce-89e9-6fe6b08d73c7" role="row">
+              <td class="k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">545b5359-42b4-4552-2abe-08d679c27820</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">18</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/14/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Test Trade1</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Trade</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Wansuzila Wanhusain</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/14/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fTest+Trade1Trade20190114_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr class="k-alt" data-uid="27493f24-d81a-494e-bee6-097b0734841d" role="row">
+              <td class="k-command-cell k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">f1d0ca8f-eadb-49b9-54f9-08d6778fcf13</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">6</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/11/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Trade Test MM 2</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Trade</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Marwan AlDubai</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/11/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fTrade+Test+MM+2Trade20190111_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr data-uid="5c0b242f-fcb6-460e-8934-d1b45e819f59" role="row">
+              <td class="k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">4c940f87-3683-46af-efc3-08d676ff5269</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">8</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/10/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Jermaine Test 1</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Participating Spend</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Jermaine Montaut</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/10/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fJermaine+Test+1ParticipatingSpend20190110_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr class="k-alt" data-uid="c991ac0a-f1dc-4cb9-a07a-3e95bdb51a12" role="row">
+              <td class="k-command-cell k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">8acc30fa-5dcd-47ac-efc2-08d676ff5269</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">18</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/10/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">PS Test Suzi</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Participating Spend</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Wansuzila Wanhusain</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/10/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fPS+Test+SuziParticipatingSpend20190110_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr data-uid="76236cf3-441c-40d6-98a0-b8ec5213cd2a" role="row">
+              <td class="k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">c86c262a-1212-4208-0a3b-08d676c05dd1</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">5</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/10/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Test Trade Report</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Trade</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Sangita Kaur</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/10/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fTest+Trade+Report_Trade_20190110.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr class="k-alt" data-uid="6473da22-cc68-45e8-b7ec-65c9fda0a60f" role="row">
+              <td class="k-command-cell k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">44b30800-c3a8-4ff2-0a3a-08d676c05dd1</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">6</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/10/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Participating Saving Test MM
+                1</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Participating Spend</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Marwan AlDubai</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/10/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fParticipating+Saving+Test+MM+1ParticipatingSpend20190110_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr data-uid="b267f293-bb76-47a8-8c41-c4ef1a22666c" role="row">
+              <td class="k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">50f5427a-7d6c-457b-0a39-08d676c05dd1</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">18</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/10/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Test2</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Participating Spend</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Wansuzila Wanhusain</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/10/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fTest2ParticipatingSpend20190110_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr class="k-alt" data-uid="bf8cad72-44b0-4959-8d22-957f028b4c01" role="row">
+              <td class="k-command-cell k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">4213a0b6-1f36-417e-bdac-08d676b2282e</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">18</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/10/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Trade1</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Trade</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Wansuzila Wanhusain</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/10/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fTrade1_Trade_20190110.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr data-uid="c0ce84a8-cb1c-42aa-b673-1bf4aa85ac99" role="row">
+              <td class="k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">a5bfd435-9611-4261-35af-08d675895a31</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">11</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/08/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Chris Jan8 test 2018</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Participating Spend</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Chris Micka</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/08/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fChris+Jan8+test+2018ParticipatingSpend20190108_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+            <tr class="k-alt" data-uid="b80fbd73-83e8-434f-a6ad-08b3cbd67bcf" role="row">
+              <td class="k-command-cell k-command-cell" aria-describedby="999634a7-bded-43c8-8cc3-8eddb6904293" role="gridcell"><a
+                  role="button" class="k-button k-button-icontext k-grid-Delete" href="#"><span class="k-icon k-i-delete"></span>Delete</a></td>
+              <td style="display:none" aria-describedby="be6df7ad-4890-4000-af1e-d2d1fc4ad977" role="gridcell">37e0335d-6476-4219-1c1b-08d67257d5ca</td>
+              <td style="display:none" aria-describedby="f3936d7a-c1bf-4333-a2a0-7628220b1007" role="gridcell">9</td>
+              <td aria-describedby="e32b82d9-b6d2-46bb-88d5-b20433830c5c" role="gridcell">01/04/2019</td>
+              <td aria-describedby="f89a07bf-f43a-4957-9ef6-a00472d1984a" role="gridcell">Branimir test</td>
+              <td aria-describedby="455eb80d-1045-4756-be8b-189b253198df" role="gridcell">Participating Spend</td>
+              <td aria-describedby="a32144a4-0030-4c46-b942-c984785f9298" role="gridcell">Branimir Milovanovic</td>
+              <td aria-describedby="277a2f1e-8b1d-46c2-be42-73d1b302d69a" role="gridcell">Completed</td>
+              <td aria-describedby="bf6a240f-8774-4783-a308-6dea88446d58" role="gridcell">01/04/2019</td>
+              <td aria-describedby="91db78ab-41b9-483d-8f6e-1383f32824a1" role="gridcell"><a href="/Utility/DownloadS3File?filePath=qa%2fapp%2freports%2fBranimir+testParticipatingSpend20190104_.xlsx"><span
+                    class="k-icon k-i-attachment"> </span></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="k-pager-wrap k-grid-pager k-widget k-floatwrap" data-role="pager"><a href="#" aria-label="Go to the first page"
+          title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1" tabindex="-1"><span
+            class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page" title="Go to the previous page"
+          class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-left"></span></a>
+        <ul class="k-pager-numbers k-reset">
+          <li class="k-current-page"><span class="k-link k-pager-nav">1</span></li>
+          <li><span class="k-state-selected">1</span></li>
+          <li><a tabindex="-1" href="#" class="k-link" data-page="2">2</a></li>
+          <li><a tabindex="-1" href="#" class="k-link" data-page="3">3</a></li>
+          <li><a tabindex="-1" href="#" class="k-link" data-page="4">4</a></li>
+        </ul><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav"
+          data-page="2" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page"
+          title="Go to the last page" class="k-link k-pager-nav k-pager-last" data-page="4" tabindex="-1"><span class="k-icon k-i-arrow-end-right"></span></a><span
+          class="k-pager-sizes k-label"><span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox"
+            aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns="" aria-live="polite" aria-disabled="false"
+            aria-busy="false" aria-activedescendant="6f55d10e-4616-42b5-8ba4-59165c61f22f" style=""><span unselectable="on"
+              class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span
+                unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select
+              data-role="dropdownlist" aria-label="10" style="display: none;">
+              <option value="3">3</option>
+              <option value="5">5</option>
+              <option value="10" selected="selected">10</option>
+              <option value="100">100</option>
+            </select></span>items per page</span><a href="#" class="k-pager-refresh k-link" title="Refresh" aria-label="Refresh"><span
+            class="k-icon k-i-reload"></span></a><span class="k-pager-info k-label">1 - 10 of 35 items</span>
+      </div>
+    </div>
+    <script>
+      if (typeof kendo == "object") kendo.syncReady(function () {
+        jQuery("#Reports").kendoGrid({
+          "dataBound": report.onDataBound,
+          "autoBind": true,
+          "columnResizeHandleWidth": 8,
+          "navigatable": true,
+          "noRecords": {
+            "template": "\u003ctr\u003e\u003ctd\u003e\u003cbr /\u003e\u003cbr /\u003eNo Records\u003cbr /\u003e\u003cbr /\u003e\u003c/td\u003e\u003c/tr\u003e"
+          },
+          "sortable": true,
+          "columns": [{
+            "width": "100px",
+            "command": [{
+              "text": "Delete",
+              "name": "Delete",
+              "iconClass": "k-icon k-i-delete",
+              "click": kendo_custom.gridDeleteConfirm
+            }]
+          }, {
+            "title": "Id",
+            "hidden": true,
+            "field": "Id",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true
+          }, {
+            "title": "SubmittedByUserId",
+            "hidden": true,
+            "field": "SubmittedByUserId",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true,
+            "editor": "\u003cinput class=\"text-box single-line\" data-val=\"true\" data-val-required=\"The SubmittedByUserId field is required.\" id=\"SubmittedByUserId\" name=\"SubmittedByUserId\" type=\"number\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"SubmittedByUserId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
+          }, {
+            "title": "Date Submitted",
+            "width": "100px",
+            "field": "DateCreated",
+            "format": "{0:MM/dd/yyyy}",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "ui": kendo_custom.gridDateFilter,
+              "checkAll": false
+            },
+            "encoded": true
+          }, {
+            "title": "Report Name",
+            "width": "100px",
+            "field": "ReportName",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true
+          }, {
+            "title": "Report Template",
+            "width": "100px",
+            "field": "ReportTemplate",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true,
+            "editor": "\u003cinput class=\"text-box single-line\" id=\"ReportTemplate\" name=\"ReportTemplate\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"ReportTemplate\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
+          }, {
+            "title": "Submitted By",
+            "width": "100px",
+            "field": "SubmittedBy",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true
+          }, {
+            "title": "Status",
+            "width": "100px",
+            "field": "ReportStatus",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true,
+            "editor": "\u003cinput class=\"text-box single-line\" id=\"ReportStatus\" name=\"ReportStatus\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"ReportStatus\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
+          }, {
+            "title": "Completion Date",
+            "width": "100px",
+            "field": "DateCompleted",
+            "format": "{0:MM/dd/yyyy}",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "ui": kendo_custom.gridDateFilter,
+              "checkAll": false
+            },
+            "encoded": true
+          }, {
+            "title": "Attachment",
+            "width": "100px",
+            "template": "#if(HasReportAttached == true){#\u003ca href=/Utility/DownloadS3File?filePath=#=ReportUrl#\u003e\u003cspan class=\u0027k-icon k-i-attachment\u0027\u003e \u003c/span\u003e\u003c/a\u003e# } #",
+            "field": "HasReportAttached",
+            "filterable": {
+              "messages": {
+                "selectedItemsFormat": "{0} selected items"
+              },
+              "checkAll": false
+            },
+            "encoded": true
+          }],
+          "pageable": {
+            "refresh": true,
+            "pageSizes": [3, 5, 10, 100],
+            "buttonCount": 5
+          },
+          "filterable": {
+            "extra": false,
+            "messages": {
+              "selectedItemsFormat": "{0} selected items"
+            }
+          },
+          "resizable": true,
+          "scrollable": {
+            "height": "400px"
+          },
+          "editable": {
+            "confirmation": false,
+            "confirmDelete": "Delete",
+            "cancelDelete": "Cancel",
+            "mode": "inline",
+            "create": true,
+            "update": true,
+            "destroy": true
+          },
+          "toolbar": [{
+            "attr": " onclick=\"report.showReportSubmissionWindow()\"",
+            "text": "Submit Report",
+            "name": null
+          }],
+          "dataSource": {
+            "type": (function () {
+              if (kendo.data.transports['aspnetmvc-ajax']) {
+                return 'aspnetmvc-ajax';
+              } else {
+                throw new Error('The kendo.aspnetmvc.min.js script is not included.');
+              }
+            })(),
+            "transport": {
+              "read": {
+                "url": "/Report/List",
+                "data": forecasted_buys.forecastedBuysGridParameters
+              },
+              "prefix": "",
+              "create": {
+                "url": "/Report/Create"
+              },
+              "destroy": {
+                "url": "/Report/Delete/#=Id#"
+              }
+            },
+            "pageSize": 10,
+            "page": 1,
+            "total": 0,
+            "error": forecasted_buys.onGridError,
+            "schema": {
+              "data": "Data",
+              "total": "Total",
+              "errors": "Errors",
+              "model": {
+                "id": "Id",
+                "fields": {
+                  "Id": {
+                    "editable": false,
+                    "type": "string"
+                  },
+                  "ReportName": {
+                    "editable": false,
+                    "type": "string"
+                  },
+                  "ReportTemplate": {
+                    "type": "string"
+                  },
+                  "ReportUrl": {
+                    "editable": false,
+                    "type": "string"
+                  },
+                  "SubmittedByUserId": {
+                    "type": "number"
+                  },
+                  "SubmittedBy": {
+                    "editable": false,
+                    "type": "string"
+                  },
+                  "Status": {
+                    "editable": false,
+                    "type": "number"
+                  },
+                  "ReportStatus": {
+                    "type": "string"
+                  },
+                  "HasReportAttached": {
+                    "editable": false,
+                    "type": "boolean"
+                  },
+                  "IsActive": {
+                    "type": "boolean"
+                  },
+                  "DateCreated": {
+                    "editable": false,
+                    "type": "date"
+                  },
+                  "DateCompleted": {
+                    "editable": false,
+                    "type": "date",
+                    "defaultValue": null
+                  }
+                }
+              }
+            }
+          }
+        });
+      });
+    </script>
+  </div>
+</div>
+
+<div class="k-overlay" style="display: block; z-index: 10002; opacity: 0.5;"></div>
+
+<div class="k-widget k-window" data-role="draggable" style="padding-top: 33px; min-width: 90px; min-height: 50px; width: 320px; top: 347.453px; left: 610px; z-index: 10003; opacity: 1; transform: scale(1);">
+  <div class="k-window-titlebar k-header" style="margin-top: -33px;"><span class="k-window-title" id="report_submission_window_wnd_title">Submit
+      Report</span>
+    <div class="k-window-actions"><a role="button" href="#" class="k-button k-bare k-button-icon k-window-action"
+        aria-label="Close"><span class="k-icon k-i-close"></span></a></div>
+  </div>
+  <div id="report_submission_window" data-role="window" class="k-window-content k-content" style="overflow: hidden;"
+    tabindex="0" role="dialog" aria-labelledby="report_submission_window_wnd_title">
+    <div class="k-content" style="width: auto;">
+      <div id="form-div">
+        <form id="CreateReportSubmission" data-ajax="true" data-ajax-method="POST" data-ajax-success="report.onSuccessReportSubmission"
+          data-ajax-begin="" data-ajax-loading="divAjaxLoaderIcon" data-ajax-loading-duration="5000" action="/Report/CreateReportSubmission"
+          method="post">
+          <div class="container-fluid">
+            <div class="row">
+              <div class="form-group">
+                <label class="col-xs-offest-0 col-xs-4">Report Name</label>
+                <div class="col-xs-offest-0 col-xs-8">
+
+                  <input class="k-textbox" data-val="true" data-val-required="This field is required." id="Name" name="Name"
+                    style="width: 280px;" value="">
+                  <span class="field-validation-valid text-danger" data-valmsg-for="Name" data-valmsg-replace="true"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="col-xs-offest-0 col-xs-4">Report Template</label>
+                <div class="col-xs-offest-0 col-xs-8">
+                  <span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
+                    aria-expanded="false" tabindex="0" aria-owns="Template_listbox" aria-live="polite" aria-disabled="false"
+                    aria-busy="false" aria-activedescendant="95f3fa56-a9ce-470a-b6a4-1774c6a1d05e" style="width: 280px;"><span
+                      unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">Select
+                        Report...</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
+                      data-val="true" data-val-required="This field is required." data-value-primitive="true" id="Template"
+                      name="Template" style="width: 280px; display: none;" type="text" value="" data-role="dropdownlist"></span>
+                  <script>if (typeof kendo == "object")kendo.syncReady(function(){jQuery("#Template").kendoDropDownList({"autoBind":true,"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select Report...","dataSource":[{"Id":"ParticipatingSpend","Name":"Participating Spend"},{"Id":"Trade","Name":"Trade"},{"Id":"Savings","Name":"Savings"},{"Id":"Revenue","Name":"Revenue"},{"Id":"MonthlyRevenueAccrual","Name":"Monthly Revenue Accrual"}]});});</script>
+                  <span class="field-validation-valid text-danger" data-valmsg-for="Template" data-valmsg-replace="true"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="col-xs-offest-0 col-xs-4">Year</label>
+                <div class="col-xs-offest-0 col-xs-8">
+                  <span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
+                    aria-expanded="false" tabindex="0" aria-owns="Year_listbox" aria-live="polite" aria-disabled="false"
+                    aria-busy="false" style="width: 280px;" aria-activedescendant="d2e712b4-00bd-4e84-b68e-a459fc84bad4"><span
+                      unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">Select
+                        Year...</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
+                      data-val="true" data-val-required="This field is required." data-value-primitive="true" id="Year"
+                      name="Year" style="width: 280px; display: none;" type="text" value="" data-role="dropdownlist"></span>
+                  <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#Year").kendoDropDownList({"autoBind":true,"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select Year...","dataSource":[{"Id":"2016","Name":"2016"},{"Id":"2017","Name":"2017"},{"Id":"2018","Name":"2018"}]});});</script>
+                  <span class="field-validation-valid text-danger" data-valmsg-for="Year" data-valmsg-replace="true"></span>
+                </div>
+              </div>
+            </div>
+            <br><br>
+          </div>
+          <input name="__RequestVerificationToken" type="hidden" value="CfDJ8MlgrXZ7E3JFqSs6uERSJ4ZC41bzBqEvxXfiKHnChGr3hgBK9SNRBw-ADxkJEbS3_WOtvxcs4DBwjKoIKP_n0ox0txufxuE2QkrzO_p9RLpMW8Tewn7KXFCMqCNsqrCtlqggOw0IgN53QLDobvPF2YkW5JZ-4Whcg5JoQ1WimOoGxT0Uxf1mmQBOG8TPuUdG4Q">
+        </form>
+
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="form-group">
+        <div class="submit-report-window-footer-offset col-xs-7">
+          <button class="k-primary k-button k-button-icontext" id="btnCreate" name="btnCreate" type="button" data-role="button"
+            role="button" aria-disabled="false" tabindex="0"><span class="k-icon k-i-pencil"></span>OK</button>
+          <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#btnCreate").kendoButton({"click":report.onCreateReportSubmission,"icon":"pencil","spriteCssClass":"k-font-icon k-i-pencil"});});</script>
+
+
+          <button id="btnCancel" name="btnCancel" type="button" data-role="button" class="k-button k-button-icontext"
+            role="button" aria-disabled="false" tabindex="0" onclick="jQuery('.k-overlay, .k-widget.k-window').css({ 'display':'none', });"><span class="k-icon k-i-cancel"></span>Cancel</button>
+          <script>
+            if (typeof kendo == "object") kendo.syncReady(function () {
+              jQuery("#btnCancel").kendoButton({
+                "click": report.onCancelReportSubmission,
+                "icon": "cancel",
+                "spriteCssClass": "k-font-icon k-i-x"
+              });
+            });
+          </script>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- end: Report -->
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+
+</html>
