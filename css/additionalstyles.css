@@ -906,8 +906,12 @@ ul.logout li.dropdown {
   border-style: none;
 }
 
+.k-grid .k-grid-toolbar {
+  border-bottom-color: #7399C6;
+}
+
 .k-grid .k-header {
-  background-color: transparent;
+  background-color: transparent;  
 }
 
 .k-grid tr th,
@@ -916,43 +920,90 @@ ul.logout li.dropdown {
   border-right-color: transparent;
 }
 
-.k-grid-header
-{
-  background-color: rgba(115,153,198,0.15);
+.k-grid .k-grid-footer {
+  border-bottom-color: rgba(150,159,171,0.333);
+  border-bottom-width: 3px;
 }
 
-.k-grid-header .k-grid-header-wrap {
+.k-grid .k-grid-footer-wrap {
+  border-top-color: transparent;
+}
+
+.k-grid .k-grid-footer-wrap table tr td {
+  border-style: none;
+}
+
+.k-grid .k-grid-header {
+  background-color: rgba(115,153,198,0.15);
+  border-bottom-color: rgba(115,153,198,0.7);
+}
+
+.k-grid .k-grid-header .k-grid-header-wrap {
   border-color: transparent;
 }
 
-.k-grid-header table thead tr,
-.k-grid-header table thead tr:hover {
+.k-grid .k-grid-header table thead tr,
+.k-grid .k-grid-header table thead tr:hover {
   background-color: transparent;
 }
 
-.k-grid-header table thead .k-header {
+.k-grid .k-grid-header table thead .k-header {
   font-weight: bold;
 }
 
-.k-grid-content table tbody tr:nth-child(odd),
-.k-grid-content table tbody tr:nth-child(odd):hover {
+.k-grid .k-grid-content table tbody tr:nth-child(odd),
+.k-grid .k-grid-content table tbody tr:nth-child(odd):hover {
   background-color: rgba(150,159,171,0.1);
 }
 
-.k-grid-content table tbody tr:nth-child(even),
-.k-grid-content table tbody tr:nth-child(even):hover {
+.k-grid .k-grid-content table tbody tr:nth-child(even),
+.k-grid .k-grid-content table tbody tr:nth-child(even):hover {
   background-color: transparent;
 }
 
-.k-grid-content table tr td {
+.k-grid .k-grid-content table tr td {
   border-top-color: rgba(150,159,171,0.2);
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
 
-.k-grid-content .k-button {
+.k-grid .k-grid-content .k-button {
   padding-top: 0.35rem;
   padding-bottom: 0.35rem;
+}
+
+.k-grid .k-pager-wrap {
+  margin-top: 1rem;
+  border-top-color: transparent;
+  background-color: transparent;
+}
+
+.k-grid .k-pager-wrap .k-link,
+.k-grid .k-pager-wrap .k-pager-numbers .k-link,
+.k-grid .k-pager-wrap .k-pager-numbers .k-state-selected {
+  margin-top: 1rem;
+  border-width: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.k-grid .k-pager-wrap .k-dropdown-wrap {
+  border-radius: 4px;
+}
+
+.k-grid .k-pager-wrap .k-dropdown-wrap:hover {
+  border-color: #51A7F9;
+  background-color: rgba(81,167,249,0.05);
+  box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
+}
+
+.k-grid .k-pager-wrap .k-pager-numbers .k-state-selected {
+  background-color: #51A7F9;
+  color: #fff;
+}
+
+.k-grid .k-pager-wrap .k-pager-info {
+  color: #969FAB;
 }
 
 /* END: Kendo UI overrides */
