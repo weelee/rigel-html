@@ -120,6 +120,13 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
   color: #000;
 }
 
+.p-2 {
+  padding-top: 0.5rem;
+  padding-right: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
 .p-3 {
   padding-top: 1rem;
   padding-right: 1rem;
@@ -382,7 +389,9 @@ Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills 
 
 /* END: Bootstrap 4 polyfills: */
 
-body { font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans','Tahoma',sans-serif; }
+body { 
+  font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans','Tahoma',sans-serif; 
+}
 
 .px-7 {
   padding-right: 5rem;
@@ -792,14 +801,158 @@ ul.logout li.dropdown {
   transform: translateY(-8px) rotate(-135deg);
 }
 
+.rigel_sectiontitle {
+  font-weight: bold;
+  color: #7399C6;
+  font-size: 2.5rem;
+  margin-bottom: 1.75rem;
+  position: relative;
+}
+
 /* START: Kendo UI overrides */
+
+.k-content {
+  border-top-style: dashed;
+  border-top-width: 1px;
+  border-top-color: #F5D328;
+}
 
 .fieldEditor .label {
   color: #000;
+  font-size: 1em;
+  padding-left: 0;
 }
 
 .fieldEditor .field {
   margin-bottom: 1rem;
+}
+
+.field .k-widget,
+.field .k-widget .k-input {
+  background-color: transparent;
+}
+
+.k-button {
+  border-radius: 4px;
+  font-weight: bold;
+  border-style: none;
+  background-color: #557293;
+  background: linear-gradient(#7399C6, #6582a3);
+  color: #fff;
+  transition: all 0.5s;
+}
+
+.k-button:hover,
+.k-button:focus {
+  background-color: #557293;
+  background: linear-gradient(#7aa3d2, #6c8baa);
+  color: #fff;
+  box-shadow: 0 0 8px 0 rgba(0,0,0,0.25);
+}
+
+.k-button:active {
+  background: linear-gradient(#6c8baa, #7399C6);
+}
+
+.k-button[class*="-Copy"] {
+  background-color: #70BF41;
+  background: linear-gradient(#70BF41, #60AF31);
+}
+
+.k-button[class*="-Copy"]:hover,
+.k-button[class*="-Copy"]:focus {
+  background-color: #60AF31;
+  background: linear-gradient(#77C748, #70BF41);
+}
+
+.k-button[class*="-Copy"]:active {
+  background-color: #60AF31;
+  background: linear-gradient(#70BF41, #77C748);
+}
+
+.k-button[class*="-Delete"] {
+  background-color: #EC5D57;
+  background: linear-gradient(#EC5D57, #dC4D47);
+}
+
+.k-button[class*="-Delete"]:hover,
+.k-button[class*="-Delete"]:focus {
+  background-color: #dC4D47;
+  background: linear-gradient(#dC4D47, #cC3D37);
+}
+
+.k-button[class*="-Delete"]:active {
+  background: linear-gradient(#cC3D37, #dC4D47);
+}
+
+.k-button + .k-button {
+  margin-left: 0.5rem;
+}
+
+.field .k-state-default {
+  border-color: #969FAB;
+  border-radius: 4px;
+  transition: all 0.5s;
+}
+
+.field .k-dropdown-wrap:hover,
+.field .k-state-hover {
+  border-color: #51A7F9;
+  background-color: rgba(81,167,249,0.05);
+  box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
+}
+
+.k-grid {
+  border-style: none;
+}
+
+.k-grid .k-header {
+  background-color: transparent;
+}
+
+.k-grid tr th,
+.k-grid tr td,
+.k-grid .k-grid-footer-wrap {
+  border-right-color: transparent;
+}
+
+.k-grid-header
+{
+  background-color: rgba(115,153,198,0.15);
+}
+
+.k-grid-header .k-grid-header-wrap {
+  border-color: transparent;
+}
+
+.k-grid-header table thead tr,
+.k-grid-header table thead tr:hover {
+  background-color: transparent;
+}
+
+.k-grid-header table thead .k-header {
+  font-weight: bold;
+}
+
+.k-grid-content table tbody tr:nth-child(odd),
+.k-grid-content table tbody tr:nth-child(odd):hover {
+  background-color: rgba(150,159,171,0.1);
+}
+
+.k-grid-content table tbody tr:nth-child(even),
+.k-grid-content table tbody tr:nth-child(even):hover {
+  background-color: transparent;
+}
+
+.k-grid-content table tr td {
+  border-top-color: rgba(150,159,171,0.2);
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.k-grid-content .k-button {
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
 }
 
 /* END: Kendo UI overrides */
