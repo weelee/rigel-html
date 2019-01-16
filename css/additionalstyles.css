@@ -800,17 +800,29 @@ ul.logout li.dropdown {
   transform: translateY(-8px) rotate(-135deg);
 }
 
-.rigel_sectiontitle {
-  font-weight: bold;
+.rigel_sectiontitle,
+.rigel_sectiontitle_2 {
+  display: block;
   color: #7399C6;
   font-size: 2.5rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
   position: relative;
+}
+
+.rigel_sectiontitle {
+  font-weight: bold;
+}
+
+.k-content .rigel_sectiontitle_2 {
+  margin-top: 1.5rem;
 }
 
 /* START: Kendo UI overrides */
 
-.k-content {
+.k-content:before {
+  content: "";
+  display: block;
   border-top-style: dashed;
   border-top-width: 1px;
   border-top-color: #F5D328;
@@ -836,7 +848,7 @@ ul.logout li.dropdown {
   font-weight: bold;
   border-style: none;
   background-color: #51A7F9;
-  background: linear-gradient(#51A7F9, #4197E9);
+  background-image: linear-gradient(#51A7F9, #4197E9);
   color: #fff;
   transition: all 0.5s;
 }
@@ -844,44 +856,74 @@ ul.logout li.dropdown {
 .k-button:hover,
 .k-button:focus {
   background-color: #4197E9;
-  background: linear-gradient(#4197E9, #3187D9);
+  background-image: linear-gradient(#4197E9, #3187D9);
   color: #fff;
   box-shadow: 0 0 8px 0 rgba(0,0,0,0.5);
 }
 
 .k-button:active {
-  background: linear-gradient(#3187D9, #4197E9);
+  background-image: linear-gradient(#3187D9, #4197E9);
+}
+
+.k-button.k-grid-add {
+  background-color: #70BF41;
+  background-image: linear-gradient(#70BF41, #60AF31);
+}
+
+.k-button.k-grid-add:hover,
+.k-button.k-grid-add:focus {
+  background-color: #60AF31;
+  background-image: linear-gradient(#60AF31, #509F21);
+}
+
+.k-button.k-grid-add:active {
+  background-color: #60AF31;
+  background-image: linear-gradient(#509F21, #60AF31);
+}
+
+.k-button[class*="-Export"] {
+  background-color: #B36AE2;
+  background-image: linear-gradient(#B36AE2, #a35Ad2);
+}
+
+.k-button[class*="-Export"]:hover,
+.k-button[class*="-Export"]:focus {
+  background-color: #a35Ad2;
+  background-image: linear-gradient(#a35Ad2, #934Ac2);
+}
+
+.k-button[class*="-Export"]:active {
+  background-image: linear-gradient(#934Ac2, #a35Ad2);
 }
 
 .k-button[class*="-Copy"] {
-  background-color: #70BF41;
-  background: linear-gradient(#70BF41, #60AF31);
+  background-color: #6582A3;
+  background-image: linear-gradient(#6582A3, #506d8c);
 }
 
 .k-button[class*="-Copy"]:hover,
 .k-button[class*="-Copy"]:focus {
-  background-color: #60AF31;
-  background: linear-gradient(#60AF31, #509F21);
+  background-color: #506d8c;
+  background-image: linear-gradient(#7592B3, #6582A3);
 }
 
 .k-button[class*="-Copy"]:active {
-  background-color: #60AF31;
-  background: linear-gradient(#509F21, #60AF31);
+  background-image: linear-gradient(#6582A3, #7592B3);
 }
 
 .k-button[class*="-Delete"] {
-  background-color: #EC5D57;
-  background: linear-gradient(#EC5D57, #dC4D47);
+  background-color: #F39019;
+  background-image: linear-gradient(#F39019, #e38009);
 }
 
 .k-button[class*="-Delete"]:hover,
 .k-button[class*="-Delete"]:focus {
-  background-color: #dC4D47;
-  background: linear-gradient(#dC4D47, #cC3D37);
+  background-color: #e38009;
+  background-image: linear-gradient(#e38009, #d37007);
 }
 
 .k-button[class*="-Delete"]:active {
-  background: linear-gradient(#cC3D37, #dC4D47);
+  background-image: linear-gradient(#d37007, #e38009);
 }
 
 .k-button + .k-button {
@@ -1017,6 +1059,8 @@ ul.logout li.dropdown {
 
 .k-grid .k-pager-wrap .k-pager-info {
   color: #969FAB;
+  font-weight: bold;
+  font-size: 0.95em;
 }
 
 /* END: Kendo UI overrides */
