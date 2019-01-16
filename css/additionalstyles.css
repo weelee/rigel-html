@@ -633,8 +633,7 @@ body {
 }
 
 .main-menu.open {
-  height: 480px;
-  max-height: 100vh;
+  height: 100vh;
 }
 
 .main-menu:not(.open) .nav-text,
@@ -836,22 +835,22 @@ ul.logout li.dropdown {
   border-radius: 4px;
   font-weight: bold;
   border-style: none;
-  background-color: #557293;
-  background: linear-gradient(#7399C6, #6582a3);
+  background-color: #51A7F9;
+  background: linear-gradient(#51A7F9, #4197E9);
   color: #fff;
   transition: all 0.5s;
 }
 
 .k-button:hover,
 .k-button:focus {
-  background-color: #557293;
-  background: linear-gradient(#7aa3d2, #6c8baa);
+  background-color: #4197E9;
+  background: linear-gradient(#4197E9, #3187D9);
   color: #fff;
-  box-shadow: 0 0 8px 0 rgba(0,0,0,0.25);
+  box-shadow: 0 0 8px 0 rgba(0,0,0,0.5);
 }
 
 .k-button:active {
-  background: linear-gradient(#6c8baa, #7399C6);
+  background: linear-gradient(#3187D9, #4197E9);
 }
 
 .k-button[class*="-Copy"] {
@@ -862,12 +861,12 @@ ul.logout li.dropdown {
 .k-button[class*="-Copy"]:hover,
 .k-button[class*="-Copy"]:focus {
   background-color: #60AF31;
-  background: linear-gradient(#77C748, #70BF41);
+  background: linear-gradient(#60AF31, #509F21);
 }
 
 .k-button[class*="-Copy"]:active {
   background-color: #60AF31;
-  background: linear-gradient(#70BF41, #77C748);
+  background: linear-gradient(#509F21, #60AF31);
 }
 
 .k-button[class*="-Delete"] {
@@ -968,8 +967,8 @@ ul.logout li.dropdown {
 }
 
 .k-grid .k-grid-content .k-button {
-  padding-top: 0.35rem;
-  padding-bottom: 0.35rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
 }
 
 .k-grid .k-pager-wrap {
@@ -998,8 +997,22 @@ ul.logout li.dropdown {
 }
 
 .k-grid .k-pager-wrap .k-pager-numbers .k-state-selected {
+  border-radius: 4px;
   background-color: #51A7F9;
   color: #fff;
+}
+
+.k-grid .k-pager-wrap .k-pager-last + .k-pager-sizes {
+  margin-left: 1.5rem;
+}
+
+.k-grid .k-pager-wrap .k-pager-sizes .k-dropdown-wrap .k-input {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.k-grid .k-pager-wrap .k-pager-sizes .k-dropdown-wrap .k-select {
+  line-height: 3rem;
 }
 
 .k-grid .k-pager-wrap .k-pager-info {
@@ -1054,7 +1067,11 @@ ul.logout li.dropdown {
 
 @media (min-width:768px) {
 
-  /* .display-1 {
+  .main-menu.open {
+    height: 50vh;
+  }
+
+    /* .display-1 {
     font-size: 6rem;
   }
   
