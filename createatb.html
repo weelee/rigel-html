@@ -2,7 +2,7 @@
 <html>
 
 <head>
-  <title>Create New ATB &mdash; Rigel Canada</title>
+  <title>Manage / Create New ATB &mdash; Rigel Canada</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="apple-touch-icon" sizes="72x72" href="favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
@@ -226,7 +226,7 @@
       data-ajax-begin="client_strategy_manage_atb.onAjaxRequestBegin" data-ajax-loading="divAjaxLoaderIcon"
       data-ajax-loading-duration="5000" action="/Atb/Edit/de06cb00-b888-414f-8bca-bdfb7dac799d" method="post"
       novalidate="novalidate">
-      <div class="container-fluid">
+      <div class="">
         <div class="row">
           <div class="col-lg-12">
             <input data-val="true" data-val-required="The Id field is required." id="Id" name="Id" type="hidden" value="de06cb00-b888-414f-8bca-bdfb7dac799d">
@@ -279,10 +279,10 @@
             </div>
 
           </div>
-          <div class="col-lg-6">
-            <div class="row">
+          <div class="col-lg-7">
+
               <h2 class="rigel_sectiontitle">Attachment</h2>
-              <div id="filesGrid" name="filesGrid" style="height: auto; width: 700px;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
+              <div id="filesGrid" name="filesGrid" style="height: auto;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
                 <div class="k-header k-grid-toolbar">
                   <div class="toolbar">
                     <div class="k-widget k-upload k-header k-upload-empty">
@@ -359,7 +359,7 @@
                     items to display</span></div>
               </div>
               <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#filesGrid").kendoGrid({"columnMenu":true,"navigatable":true,"noRecords":{"template":"\u003cbr/\u003e\u003ctr\u003e\u003ctd\u003e No data found... \u003c/td\u003e\u003c/tr\u003e"},"sortable":true,"columns":[{"title":"File Name","width":"200px","template":"\u003ca href=\u0027/Atb/DownloadAttachmentFile?id=#= Id #\u0027\u003e#= Filename #\u003c/a\u003e","field":"Filename","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput class=\"text-box single-line\" id=\"Filename\" name=\"Filename\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"Filename\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"title":"File Size","width":"150px","template":"#= kendo.format(\u0027{0:N0}\u0027, (Size / 1024)) # KB","field":"Size","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput class=\"text-box single-line\" data-val=\"true\" data-val-number=\"The field Size must be a number.\" data-val-required=\"The Size field is required.\" id=\"Size\" name=\"Size\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"Size\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"title":"Date Modified","width":"200px","field":"DateModified","format":"{0:MM/dd/yyyy}","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput class=\"text-box single-line\" data-val=\"true\" data-val-required=\"The DateModified field is required.\" id=\"DateModified\" name=\"DateModified\" type=\"datetime-local\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"DateModified\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"command":[{"attr":" class=\"k-grid-CustomDelete\"","text":"Delete","name":"Delete","click":kendo_custom.gridDeleteConfirm}]}],"pageable":{"numeric":false,"previousNext":false,"refresh":true,"pageSizes":[10,25,50,100],"buttonCount":10},"filterable":{"messages":{"selectedItemsFormat":"{0} selected items"}},"resizable":true,"scrollable":{"height":"400px"},"editable":{"confirmation":false,"confirmDelete":"Delete","cancelDelete":"Cancel","mode":"inline","create":true,"update":true,"destroy":true},"toolbar":kendo.template(jQuery('#FileAttachmentGridToolbarTemplate').html()),"dataSource":{"type":(function(){if(kendo.data.transports['aspnetmvc-ajax']){return 'aspnetmvc-ajax';} else{throw new Error('The kendo.aspnetmvc.min.js script is not included.');}})(),"transport":{"read":{"url":"/Atb/GetAttachmentFiles?atbId=de06cb00-b888-414f-8bca-bdfb7dac799d"},"prefix":"","destroy":{"url":"/Atb/DeleteAttachmentFile?atbId=de06cb00-b888-414f-8bca-bdfb7dac799d"}},"pageSize":10,"page":1,"total":0,"serverPaging":true,"serverSorting":true,"serverFiltering":true,"serverGrouping":true,"serverAggregates":true,"filter":[],"requestEnd":client_strategy.onGridRequestEnd,"schema":{"data":"Data","total":"Total","errors":"Errors","model":{"id":"Id","fields":{"Id":{"type":"string"},"DateModified":{"type":"date"},"Filename":{"type":"string"},"Size":{"type":"number"}}}}}});});</script>
-            </div>
+
           </div>
         </div>
         <!-- Authorization to Buy -->
@@ -604,7 +604,7 @@
       </div>
 
       <br>
-      <div style="padding-left: 15px;">
+      <div>
         <div class="k-tabstrip-wrapper">
           <div class="k-widget k-tabstrip k-header k-floatwrap k-tabstrip-top" id="tabstrip" style="height: 100%; width: 100%; top:0px"
             data-role="tabstrip" tabindex="0" role="tablist">
@@ -615,7 +615,7 @@
             </ul>
             <div class="k-content k-state-active" id="tabstrip-1" style="display:block" role="tabpanel" aria-expanded="true">
               <label class="k-label">Notes</label>
-              <div class="row" style="margin-right: 0;">
+              <div class="row">
                 <div class="col-xs-9">
                   <table cellspacing="4" cellpadding="0" class="k-widget k-editor k-header k-editor-widget" role="presentation"
                     style="width: 680px; height: 40px;">
@@ -668,49 +668,51 @@
                   </table>
                 </div>
               </div>
-              <br>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <label class="col-xs-2 ">Legal Language</label>
-                <div class="col-xs-9">
-                  <span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
-                    aria-expanded="false" tabindex="0" aria-owns="LegalLanguageId_listbox" aria-live="polite"
-                    aria-disabled="false" aria-busy="false" aria-activedescendant="185465ad-e2f9-4273-a43a-0580c66dc49d"
-                    style="width: 280px;"><span unselectable="on" class="k-dropdown-wrap k-state-default"><span
-                        unselectable="on" class="k-input">ATB 2.0</span><span unselectable="on" class="k-select"
-                        aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-val="true"
-                      data-val-required="This field is required." data-value-primitive="true" id="LegalLanguageId" name="LegalLanguageId"
-                      style="width: 280px; display: none;" type="text" value="B885B827-477C-428B-83B2-18D98EC1023B"
-                      data-role="dropdownlist"></span>
-                  <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#LegalLanguageId").kendoDropDownList({"autoBind":true,"dataTextField":"Name","dataValueField":"Id","value":"B885B827-477C-428B-83B2-18D98EC1023B","dataSource":[{"Id":"66B63B6E-4ED1-40FF-BD2D-E2D101E9B6EE","Name":"ATB 1.0"},{"Id":"AC81FB2D-D04C-45D7-AF78-AD829E6A8210","Name":"ATB 1.1"},{"Id":"B885B827-477C-428B-83B2-18D98EC1023B","Name":"ATB 2.0"},{"Id":"2EE0DB75-41FF-42F1-A5EC-A058C97462D8","Name":"ATB 2.1"},{"Id":"96BC5AC0-6773-453D-89C6-A9CA01174CFE","Name":"Branimir Test"},{"Id":"27532D02-5D33-4F7B-91D0-A9CA0117F983","Name":"Branimir Test 2"},{"Id":"2AB2F8C4-7D59-42CB-99CC-A9CA01181A29","Name":"Branimir Test 3"},{"Id":"695235B0-52D5-4BEC-82F3-A9D100E714E6","Name":"Chris ATB LL test "},{"Id":"7FF4060B-5765-4850-8186-A9CA018B4FBB","Name":"JohnnyLegal"},{"Id":"79175BD6-AAA8-48B8-A2BF-A9C900556DB9","Name":"Suzi"},{"Id":"349C8EDA-235D-45C2-A2D9-A9C900268BE8","Name":"test"},{"Id":"E6CA4D82-E0F3-4B68-8686-A9C900558C63","Name":"Wan"},{"Id":"E5A1DFF3-78CC-424B-973A-A9C900575BB1","Name":"Wan Suzila"},{"Id":"4CD3A70D-BB5E-4309-9482-A9C9005808F2","Name":"WanSuzila"},{"Id":"4B033DD1-FEF6-4CD8-9DF6-A9C900BFA077","Name":"WanSuzila Wan Husain"},{"Id":"CA977C69-F610-4C17-A270-A9C900C13B0B","Name":"WanSuzila WanHusain"},{"Id":"87705E04-EEC5-4727-826F-A9C900BF630C","Name":"WS"}]});});</script>
-                  <span class="field-validation-valid text-danger" data-valmsg-for="LegalLanguageId"
-                    data-valmsg-replace="true"></span>
+              <br />
+
+              <div class="form-horizontal">
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Legal Language</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
+                    <span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
+                      aria-expanded="false" tabindex="0" aria-owns="LegalLanguageId_listbox" aria-live="polite"
+                      aria-disabled="false" aria-busy="false" aria-activedescendant="185465ad-e2f9-4273-a43a-0580c66dc49d"
+                      style="width:100%;"
+                    ><span unselectable="on" class="k-dropdown-wrap k-state-default"><span
+                          unselectable="on" class="k-input">ATB 2.0</span><span unselectable="on" class="k-select"
+                          aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input data-val="true"
+                        data-val-required="This field is required." data-value-primitive="true" id="LegalLanguageId" name="LegalLanguageId"
+                        style="width: 280px; display: none;" type="text" value="B885B827-477C-428B-83B2-18D98EC1023B"
+                        data-role="dropdownlist"></span>
+                    <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#LegalLanguageId").kendoDropDownList({"autoBind":true,"dataTextField":"Name","dataValueField":"Id","value":"B885B827-477C-428B-83B2-18D98EC1023B","dataSource":[{"Id":"66B63B6E-4ED1-40FF-BD2D-E2D101E9B6EE","Name":"ATB 1.0"},{"Id":"AC81FB2D-D04C-45D7-AF78-AD829E6A8210","Name":"ATB 1.1"},{"Id":"B885B827-477C-428B-83B2-18D98EC1023B","Name":"ATB 2.0"},{"Id":"2EE0DB75-41FF-42F1-A5EC-A058C97462D8","Name":"ATB 2.1"},{"Id":"96BC5AC0-6773-453D-89C6-A9CA01174CFE","Name":"Branimir Test"},{"Id":"27532D02-5D33-4F7B-91D0-A9CA0117F983","Name":"Branimir Test 2"},{"Id":"2AB2F8C4-7D59-42CB-99CC-A9CA01181A29","Name":"Branimir Test 3"},{"Id":"695235B0-52D5-4BEC-82F3-A9D100E714E6","Name":"Chris ATB LL test "},{"Id":"7FF4060B-5765-4850-8186-A9CA018B4FBB","Name":"JohnnyLegal"},{"Id":"79175BD6-AAA8-48B8-A2BF-A9C900556DB9","Name":"Suzi"},{"Id":"349C8EDA-235D-45C2-A2D9-A9C900268BE8","Name":"test"},{"Id":"E6CA4D82-E0F3-4B68-8686-A9C900558C63","Name":"Wan"},{"Id":"E5A1DFF3-78CC-424B-973A-A9C900575BB1","Name":"Wan Suzila"},{"Id":"4CD3A70D-BB5E-4309-9482-A9C9005808F2","Name":"WanSuzila"},{"Id":"4B033DD1-FEF6-4CD8-9DF6-A9C900BFA077","Name":"WanSuzila Wan Husain"},{"Id":"CA977C69-F610-4C17-A270-A9C900C13B0B","Name":"WanSuzila WanHusain"},{"Id":"87705E04-EEC5-4727-826F-A9C900BF630C","Name":"WS"}]});});</script>
+                    <span class="field-validation-valid text-danger" data-valmsg-for="LegalLanguageId"
+                      data-valmsg-replace="true"></span>
+                  </div>
                 </div>
-              </div>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <div>
-                  <label class="col-xs-2 ">Approver Name</label>
-                  <div class="col-xs-9">
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Approver Name</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
                     <input class="k-textbox" data-val="true" data-val-required="This field is required." id="ApproverName"
                       name="ApproverName" style="width: 100%;" value="Test Approver 1">
                     <span class="field-validation-valid text-danger" data-valmsg-for="ApproverName" data-valmsg-replace="true"></span>
                   </div>
                 </div>
-              </div>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <div>
-                  <label class="col-xs-2 ">Title</label>
-                  <div class="col-xs-9">
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Title</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
                     <input class="k-textbox" data-val="true" data-val-required="This field is required." id="TitleField"
                       name="TitleField" style="width: 100%;" value="Test Title 1">
                     <span class="field-validation-valid text-danger" data-valmsg-for="TitleField" data-valmsg-replace="true"></span>
                   </div>
                 </div>
-              </div>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <div>
-                  <label class="col-xs-2 ">Date</label>
-                  <div class="col-xs-9">
-                    <span class="k-widget k-datepicker k-header" style="width: 280px;"><span class="k-picker-wrap k-state-default"><input
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Date</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
+                    <span class="k-widget k-datepicker k-header" style="width:100%;"><span class="k-picker-wrap k-state-default"><input
                           data-val="true" data-val-required="This field is required." id="SignatureDate" name="SignatureDate"
                           style="width: 100%;" type="text" value="M/d/yyyy" data-role="datepicker" class="k-input" role="combobox"
                           aria-expanded="false" aria-owns="SignatureDate_dateview" aria-disabled="false" readonly="readonly"><span
@@ -721,39 +723,37 @@
                       data-valmsg-replace="true"></span>
                   </div>
                 </div>
-              </div>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <div>
-                  <label class="col-xs-2 ">Company</label>
-                  <div class="col-xs-9">
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Company</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
                     <input class="k-textbox" data-val="true" data-val-required="This field is required." id="Company"
                       name="Company" style="width: 100%;" value="Test Company 1">
                     <span class="field-validation-valid text-danger" data-valmsg-for="Company" data-valmsg-replace="true"></span>
-
                   </div>
                 </div>
-              </div>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <div>
-                  <label class="col-xs-2 ">Address</label>
-                  <div class="col-xs-9">
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Address</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
                     <input class="k-textbox" data-val="true" data-val-required="This field is required." id="Address"
                       name="Address" style="width: 100%;" value="Test Address 1">
                     <span class="field-validation-valid text-danger" data-valmsg-for="Address" data-valmsg-replace="true"></span>
                   </div>
                 </div>
-              </div>
-              <div class="row" style="margin-right: 0; padding-top: 15px;">
-                <div>
-                  <label class="col-xs-2 ">Client Email Address</label>
-                  <div class="col-xs-8">
+
+                <div class="form-group">
+                  <label class="col-xs-12 col-sm-3 col-md-2 control-label">Client Email Address</label>
+                  <div class="col-xs-12 col-sm-6 col-md-4">
                     <input class="k-textbox" data-val="true" data-val-email="Invalid email address" data-val-required="This field is required."
                       id="ClientEmailAddress" name="ClientEmailAddress" style="width: 100%;" value="client@abc.com">
                     <span class="field-validation-valid text-danger" data-valmsg-for="ClientEmailAddress"
                       data-valmsg-replace="true"></span>
                   </div>
                 </div>
+
               </div>
+
             </div>
           </div>
         </div>

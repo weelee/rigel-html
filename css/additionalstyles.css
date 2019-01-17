@@ -828,6 +828,10 @@ ul.logout li.dropdown {
   border-top-color: #F5D328;
 }
 
+.k-tabstrip .k-content:before {
+  border-top-style: none;
+}
+
 .fieldEditor .label {
   color: #000;
   font-size: 1em;
@@ -930,21 +934,56 @@ ul.logout li.dropdown {
   margin-left: 0.5rem;
 }
 
-.field .k-state-default {
+input[readonly] {
+  border-color: transparent;
+}
+
+input[readonly]:hover {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.k-picker-wrap input {
+  background-color: transparent;
+}
+
+.k-input,
+.k-textbox,
+.k-dropdown-wrap,
+.k-picker-wrap,
+.k-textbox > input {
   border-color: #969FAB;
   border-radius: 4px;
   transition: all 0.5s;
 }
 
-.field .k-dropdown-wrap:hover,
+.k-editor {
+  background-color: rgba(81,167,249,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+input.k-input:hover,
+.k-textbox:hover,
+.k-dropdown-wrap:hover,
+.k-picker-wrap:hover,
 .field .k-state-hover {
   border-color: #51A7F9;
   background-color: rgba(81,167,249,0.05);
   box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
 }
 
+.k-picker-wrap .k-input:hover {
+  box-shadow: none;
+  background-color: transparent;
+}
+
 .k-grid {
   border-style: none;
+}
+
+.k-grid .k-icon {
+  opacity: 0.7;
 }
 
 .k-grid .k-grid-toolbar {
@@ -953,6 +992,13 @@ ul.logout li.dropdown {
 
 .k-grid .k-header {
   background-color: transparent;  
+}
+
+.k-grid .k-header .k-upload {
+  border-radius: 4px;
+  margin-top: -.714em;
+  margin-right: -.714em;
+  margin-left: -.714em;
 }
 
 .k-grid tr th,
@@ -964,6 +1010,7 @@ ul.logout li.dropdown {
 .k-grid .k-grid-footer {
   border-bottom-color: rgba(150,159,171,0.333);
   border-bottom-width: 3px;
+  margin-bottom: 1rem;
 }
 
 .k-grid .k-grid-footer-wrap {
@@ -1008,13 +1055,13 @@ ul.logout li.dropdown {
   padding-bottom: 0.5rem;
 }
 
+.k-grid .k-header .k-upload .k-upload-button,
 .k-grid .k-grid-content .k-button {
   padding-top: 0.3rem;
   padding-bottom: 0.3rem;
 }
 
 .k-grid .k-pager-wrap {
-  margin-top: 1rem;
   border-top-color: transparent;
   background-color: transparent;
 }
@@ -1028,14 +1075,8 @@ ul.logout li.dropdown {
   padding-bottom: 0;
 }
 
-.k-grid .k-pager-wrap .k-dropdown-wrap {
+.k-dropdown-wrap {
   border-radius: 4px;
-}
-
-.k-grid .k-pager-wrap .k-dropdown-wrap:hover {
-  border-color: #51A7F9;
-  background-color: rgba(81,167,249,0.05);
-  box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
 }
 
 .k-grid .k-pager-wrap .k-pager-numbers .k-state-selected {
@@ -1061,6 +1102,13 @@ ul.logout li.dropdown {
   color: #969FAB;
   font-weight: bold;
   font-size: 0.95em;
+}
+
+.k-panelbar .k-tabstrip > .k-content, 
+.k-tabstrip > .k-content {
+  padding-right: 0;
+  padding-left: 0;
+  /* overflow: visible; */
 }
 
 /* END: Kendo UI overrides */
