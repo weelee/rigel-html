@@ -220,7 +220,7 @@
     <div id="MediaReconciliationGridList" name="MediaReconciliationGridList" style="width: auto;" data-role="grid"
       class="k-grid k-widget k-display-block k-editable">
       <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-Export k-button"
-          onclick="media_reconciliation.exportData('/MediaReconciliation/ExportData/')" href="#">Export</a></div>
+          onclick="media_reconciliation.exportData('/MediaReconciliation/ExportData/')" href="#"><span class="glyphicon glyphicon-export"></span>&nbsp;Export</a></div>
       <div class="k-grid-header" style="padding-right: 15px;">
         <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
           <table role="grid" tabindex="-1">
@@ -404,8 +404,8 @@
           <tbody role="rowgroup">
             <tr data-uid="5c56950c-582c-480c-8eee-5b6c6080baa6" role="row" class="k-grid-edit-row" data-role="editable">
               <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-primary k-grid-update" href="#"><span class="k-icon k-i-check"></span>Update</a><a
-                  role="button" class="k-button k-button-icontext k-grid-cancel" href="#"><span class="k-icon k-i-cancel"></span>Cancel</a></td>
+                  role="button" class="k-button k-button-icontext k-primary k-grid-update" href="#"><span class="glyphicon glyphicon-ok-sign"></span>&nbsp;Update</a><a
+                  role="button" class="k-button k-button-icontext k-grid-cancel" href="#"><span class="glyphicon glyphicon-remove-sign"></span>&nbsp;Cancel</a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell"
                 data-container-for="Id"><span class="field-validation-valid" data-valmsg-for="Id" data-valmsg-replace="true"></span></td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell"
@@ -438,7 +438,7 @@
                       aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input id="MediaProviderContractId"
                     name="MediaProviderContractId" type="text" value="" data-role="dropdownlist" data-bind="value:MediaProviderContractId"
                     style="display: none;"></span>
-                <script>kendo.syncReady(function(){jQuery("#MediaProviderContractId").kendoDropDownList({"autoBind":false,"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select opportunity name...","valuePrimitive":true,"dataSource":{"transport":{"read":{"url":"/MediaReconciliation/ListMediaProviderContracts","data":kendo_custom.getMediaProviderId},"prefix":""},"schema":{"errors":"Errors"}}});});</script>
+                <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#MediaProviderContractId").kendoDropDownList({"autoBind":false,"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select opportunity name...","valuePrimitive":true,"dataSource":{"transport":{"read":{"url":"/MediaReconciliation/ListMediaProviderContracts","data":kendo_custom.getMediaProviderId},"prefix":""},"schema":{"errors":"Errors"}}});});</script>
                 <span class="field-validation-valid" data-valmsg-for="MediaProviderContractId" data-valmsg-replace="true"></span>
               </td>
               <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell" data-container-for="MediaBankId"><span
@@ -448,7 +448,7 @@
                       media bank...</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
                     disabled="disabled" id="MediaBankId" name="MediaBankId" type="text" value="" data-role="dropdownlist"
                     data-bind="value:MediaBankId" style="display: none;"></span>
-                <script>kendo.syncReady(function(){jQuery("#MediaBankId").kendoDropDownList({"autoBind":false,"cascadeFrom":"MediaProviderContractId","dataTextField":"Name","dataValueField":"Id","enable":false,"optionLabel":"Select media bank...","valuePrimitive":true,"dataSource":{"transport":{"read":{"url":"/MediaReconciliation/ListMediaBanks","data":kendo_custom.getMediaProviderContractId},"prefix":""},"serverFiltering":true,"filter":[],"schema":{"errors":"Errors"}}});});</script>
+                <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#MediaBankId").kendoDropDownList({"autoBind":false,"cascadeFrom":"MediaProviderContractId","dataTextField":"Name","dataValueField":"Id","enable":false,"optionLabel":"Select media bank...","valuePrimitive":true,"dataSource":{"transport":{"read":{"url":"/MediaReconciliation/ListMediaBanks","data":kendo_custom.getMediaProviderContractId},"prefix":""},"serverFiltering":true,"filter":[],"schema":{"errors":"Errors"}}});});</script>
                 <span class="field-validation-valid" data-valmsg-for="MediaBankId" data-valmsg-replace="true"></span>
               </td>
               <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell" data-container-for="BuyType"><span
@@ -459,7 +459,7 @@
                       buy type...</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
                     id="BuyType" name="BuyType" type="text" value="" data-role="dropdownlist" data-bind="value:BuyType"
                     style="display: none;"></span>
-                <script>kendo.syncReady(function(){jQuery("#BuyType").kendoDropDownList({"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select buy type...","valuePrimitive":true,"dataSource":[{"Id":"Cash","Name":"Cash"},{"Id":"Trade","Name":"Trade"}]});});</script><span
+                <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#BuyType").kendoDropDownList({"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select buy type...","valuePrimitive":true,"dataSource":[{"Id":"Cash","Name":"Cash"},{"Id":"Trade","Name":"Trade"}]});});</script><span
                   class="field-validation-valid" data-valmsg-for="BuyType" data-valmsg-replace="true"></span>
               </td>
               <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell" data-container-for="Notes"><input
@@ -469,7 +469,7 @@
             </tr>
             <tr class="k-alt" data-uid="4a152227-aa2e-488c-bf09-d264b5660db4" role="row">
               <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#" title="Edit"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">A2WnkgqPxTS1cE7SxjOxzrSME8XJdmxAAw0rgkAXBKSg0xNK09xE7HcCGiNtEHWISgI+FBG1f5td7qHKvfm1JQ==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">3f19359a-1ed7-4463-b7e2-9fc6324b71c5</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -497,7 +497,7 @@
             </tr>
             <tr data-uid="2d585afb-6344-401e-a129-2871b1ea1fd4" role="row">
               <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#" title="Edit"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">COCUWfmo+ct+VkM9NOAx37Eq2EpfBO/j37AwqCoU1CIjO73F2MOYiCWNdUhdo4ljIv+2nY/qiN3QalvUL0OLpg==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">e72808c2-83b9-4297-aa14-d3ee147c9e34</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -525,7 +525,7 @@
             </tr>
             <tr class="k-alt" data-uid="b603aa29-2298-495e-9a7e-2e1b79d2607b" role="row">
               <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#" title="Edit"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">C6HV/FYEuvWwapv6YuixsfrA3UkhaoDh1ePiohhR7/r6o/KEnMxjh1YLKmNvkdLIxaFBthq/DjKZNXhHLUBXvg==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">274128bf-3f58-4bf9-b974-37148d38587e</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -553,7 +553,7 @@
             </tr>
             <tr data-uid="578a79af-597a-4cc3-9acb-403552e41bf6" role="row">
               <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">Eu//t5hphDApCdP+fdVRNo+ALA0oG9/VweGpFRr9KRxTZL4z1/411IVkjm6u2BEUU51KcCRozRAcPtY/ZQh3ug==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">3f19359a-1ed7-4463-b7e2-9fc6324b71c5</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -581,7 +581,7 @@
             </tr>
             <tr class="k-alt" data-uid="b44b40a9-9449-4440-ab7f-22be261ddcb4" role="row">
               <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">Ez+n1VOYzXF1MQlsey6gRj0UNfWiJtUtI00Vvh9KWV1ta6ayC+2ocOKk+hNWoye2wlRfI66uQ0XHEkWEhbeyvg==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">8d505e18-5472-4992-9808-95b010ed29ae</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -609,7 +609,7 @@
             </tr>
             <tr data-uid="bc581f2f-7ef2-4f5c-acee-ebe9995acbc8" role="row">
               <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">FW/CGtkK6SaGZYTw1k+iimKkiHBMnL3t4Nhg/TDXr2bCnq/++Bdf/syB4UiVDcJIr3yOOnyFyXMabIP+11Wklg==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">45ae4d50-1143-4e18-b7a0-834c51530c4d</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -637,7 +637,7 @@
             </tr>
             <tr class="k-alt" data-uid="adcb582f-8149-4768-96fe-aed1b33166ae" role="row">
               <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">GfTFpUN/5u4lD4L3unHE445CxmGDEl7dnQaF+9THgaXGTmIhG/lEyuWg1l9QtiLFUEASA1Nk4g/KAhfbbgg1eg==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">c3275193-46de-4266-aef1-067001174d75</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -665,7 +665,7 @@
             </tr>
             <tr data-uid="ea925d5e-3b6d-4dd3-a95a-c0d0364d59ce" role="row">
               <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">Gg+1Dz0sdX2ltjrOv7vJFZMjPSyeM3n7/MkHUuLphhlUljqRS7JG+0Vze/N2/T8qYCNJVLuJiFeSi+fNtm/v+w==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">a77353b7-b41d-46b9-9952-716aaa99a4b9</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -693,7 +693,7 @@
             </tr>
             <tr class="k-alt" data-uid="8e0bf2c5-793e-432e-a263-83adae67eb9a" role="row">
               <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
               <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">GjYq/z24W7ZM414674UX2ik5EYwWfkkSY3nQapNTtVTqUvxn3bMIdSarvcHlAy4P0rTdr3zrOJnsDEO31sHRAw==</td>
               <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">2d0fd34d-a1eb-4ff1-9347-28526ff10a78</td>
               <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
@@ -751,7 +751,7 @@
       </div>
     </div>
     <script>
-      kendo.syncReady(function () {
+      if (typeof kendo == "object") kendo.syncReady(function () {
         jQuery("#MediaReconciliationGridList").kendoGrid({
           "columnResizeHandleWidth": 8,
           "navigatable": true,

@@ -323,7 +323,7 @@
           data-value-primitive="true" id="MediaProvider" name="MediaProvider" style="width: 340px; display: none;" type="text"
           value="" data-role="combobox" aria-disabled="false"></span>
       <script>
-        kendo.syncReady(function () {
+        if (typeof kendo == "object") kendo.syncReady(function () {
           jQuery("#MediaProvider").kendoComboBox({
             "change": media_investment_media_partner_agreement.onChangeSelectMediaProvider,
             "dataTextField": "Name",
@@ -1135,7 +1135,7 @@
       </div>
     </div>
     <script>
-      kendo.syncReady(function () {
+      if (typeof kendo == "object") kendo.syncReady(function () {
         jQuery("#MediaPartnerAgreementGridList").kendoGrid({
           "autoBind": true,
           "columnResizeHandleWidth": 8,
