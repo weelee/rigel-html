@@ -161,7 +161,7 @@
           </li>
 
           <li>
-            <a href="reports.html">
+            <a href="report.html">
               <div class="item-icon text-center d-inline-block">
                 <i class="glyphicon glyphicon-list-alt gi-2x"></i>
               </div>
@@ -288,9 +288,9 @@
         <div class="fieldEditor">
           <div id="LegalLanguageGridList" name="LegalLanguageGridList" style="width: auto;" data-role="grid" class="k-grid k-widget k-display-block k-editable">
             <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-AddNewRecord"
-                onclick="legalLanguage.showLegalLanguageSubmissionWindow()" href="#">Add New Record</a><a role="button"
+                onclick="legalLanguage.showLegalLanguageSubmissionWindow()" href="#"><span class="glyhicon glyphicon-plus"></span>&nbsp;Add New Record</a><a role="button"
                 class="k-button k-button-icontext k-grid-Export k-button" onclick="client_strategy.exportOpenAuthorizedAtbs('/Atb/ExportOpenAuthorizedAtbs/')"
-                href="#">Export</a></div>
+                href="#"><span class="glyphicon glyphicon-export"></span>&nbsp;Export</a></div>
             <div class="k-grid-header" style="padding-right: 15px;">
               <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
                 <table role="grid" tabindex="-1">
@@ -617,7 +617,7 @@
   <div class="k-window-titlebar k-header" style="margin-top: -33px;"><span class="k-window-title" id="legal_language_submission_window_wnd_title">Manage
       Legal Language</span>
     <div class="k-window-actions"><a role="button" href="#" class="k-button k-bare k-button-icon k-window-action"
-        aria-label="Close"><span class="k-icon k-i-close"></span></a></div>
+        aria-label="Close" onclick="jQuery('.k-overlay, .k-widget.k-window').css({ 'display':'none', });"><span class="k-icon k-i-close"></span></a></div>
   </div>
   <div id="legal_language_submission_window" data-role="window" class="k-window-content k-content" style="overflow: hidden;"
     tabindex="0" role="dialog" aria-labelledby="legal_language_submission_window_wnd_title">
@@ -731,7 +731,7 @@
       <div class="form-group">
         <div style="text-align: center">
           <button class="k-primary k-button k-button-icontext" id="btnCreate" name="btnCreate" type="button"
-            data-role="button" role="button" aria-disabled="false" tabindex="0"><span class="k-icon k-i-pencil"></span>OK</button>
+            data-role="button" role="button" aria-disabled="false" tabindex="0" onclick="jQuery('.k-overlay, .k-widget.k-window').css({ 'display':'none', });"><span class="k-icon k-i-pencil"></span>OK</button>
           <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#btnCreate").kendoButton({"click":legalLanguage.onCreateLegalLanguageSubmission,"icon":"pencil","spriteCssClass":"k-font-icon k-i-pencil"});});</script>
 
           <button id="btnCancel" name="btnCancel" type="button" data-role="button" class="k-button k-button-icontext"

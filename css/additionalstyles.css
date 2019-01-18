@@ -1031,6 +1031,7 @@ input.k-input:hover,
   box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
 }
 
+.k-dropdown-wrap .k-input:hover,
 .k-picker-wrap .k-input:hover {
   box-shadow: none;
   background-color: transparent;
@@ -1151,6 +1152,10 @@ input.k-input:hover,
 
 .k-grid .k-grid-content .k-button .glyphicon {
   line-height: 2rem;
+}
+
+.k-grid .k-pager-wrap .k-pager-refresh {
+  border-radius: 4px;
 }
 
 .k-grid .k-pager-wrap {
