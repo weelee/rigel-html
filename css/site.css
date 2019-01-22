@@ -1295,3 +1295,419 @@ input.k-textbox:read-only {
 .submit-report-window-footer-offset {
   margin-left: 42.333333%;
 }
+
+
+/* ===============================================================================================
+START: Kendo UI overrides 
+=============================================================================================== */
+
+.fieldEditor .label {
+    color: #000;
+    font-size: 1em;
+    padding-left: 0;
+  }
+  
+  .fieldEditor .field {
+    margin-bottom: 1rem;
+  }
+  
+  .field .k-widget,
+  .field .k-widget .k-input {
+    background-color: transparent;
+  }
+  
+  .k-button {
+    border-radius: 4px;
+    font-weight: bold;
+    border-style: none;
+    background-color: #51A7F9;
+    background-image: linear-gradient(#51A7F9, #4197E9);
+    color: #fff;
+    transition: all 0.5s;
+  }
+  
+  .k-button:hover,
+  .k-button:focus {
+    background-color: #4197E9;
+    background-image: linear-gradient(#4197E9, #3187D9);
+    color: #fff;
+    box-shadow: 0 0 8px 0 rgba(0,0,0,0.5);
+  }
+  
+  .k-button:active {
+    background-image: linear-gradient(#3187D9, #4197E9);
+  }
+  
+  .k-button.k-grid-add,
+  .k-button.k-grid-update,
+  .k-button[class*="-Create"] {
+    background-color: #70BF41;
+    background-image: linear-gradient(#70BF41, #60AF31);
+  }
+  
+  .k-button.k-grid-add:hover,
+  .k-button.k-grid-add:focus,
+  .k-button.k-grid-update:hover,
+  .k-button.k-grid-update:focus,
+  .k-button[class*="-Create"]:hover,
+  .k-button[class*="-Create"]:focus {
+    background-color: #60AF31;
+    background-image: linear-gradient(#60AF31, #509F21);
+  }
+  
+  .k-button.k-grid-add:active,
+  .k-button.k-grid-update:active,
+  .k-button[class*="-Create"]:active {
+    background-color: #60AF31;
+    background-image: linear-gradient(#509F21, #60AF31);
+  }
+  
+  .k-button[class*="-Export"],
+  .k-button.k-grid-excel {
+    background-color: #B36AE2;
+    background-image: linear-gradient(#B36AE2, #a35Ad2);
+  }
+  
+  .k-button[class*="-Export"]:hover,
+  .k-button[class*="-Export"]:focus,
+  .k-button.k-grid-excel:hover,
+  .k-button.k-grid-excel:focus {
+    background-color: #a35Ad2;
+    background-image: linear-gradient(#a35Ad2, #934Ac2);
+  }
+  
+  .k-button[class*="-Export"]:active,
+  .k-button.k-grid-excel:active {
+    background-image: linear-gradient(#934Ac2, #a35Ad2);
+  }
+  
+  .k-button[class*="-Copy"] {
+    background-color: #F39019;
+    background-image: linear-gradient(#F39019, #e38009);
+  }
+  
+  .k-button[class*="-Copy"]:hover,
+  .k-button[class*="-Copy"]:focus {
+    background-color: #e38009;
+    background-image: linear-gradient(#e38009, #d37007);
+  }
+  
+  .k-button[class*="-Copy"]:active {
+    background-color: #d37007;
+    background-image: linear-gradient(#d37007, #e38009);
+  }
+  
+  .k-button[class*="-Delete"] {
+    background-color: #EC5D57;
+    background-image: linear-gradient(#EC5D57, #DC4D47);
+  }
+  
+  .k-button[class*="-Delete"]:hover,
+  .k-button[class*="-Delete"]:focus {
+    background-color: #DC4D47;
+    background-image: linear-gradient(#DC4D47, #CC3D37);
+  }
+  
+  .k-button[class*="-Delete"]:active {
+    background-color: #CC3D37;
+    background-image: linear-gradient(#CC3D37, #DC4D47);
+  }
+  
+  .k-button.k-grid-edit,
+  .k-button.k-grid-Edit {
+    background-color: #F39019;
+    background-image: linear-gradient(#F39019, #e38009);
+  }
+  
+  .k-button.k-grid-edit:hover,
+  .k-button.k-grid-edit:focus,
+  .k-button.k-grid-Edit:hover,
+  .k-button.k-grid-Edit:focus
+   {
+    background-color: #e38009;
+    background-image: linear-gradient(#e38009, #d37007);
+  }
+  
+  .k-button.k-grid-edit:active,
+  .k-button.k-grid-Edit:active {
+    background-color: #d37007;
+    background-image: linear-gradient(#d37007, #e38009);
+  }
+  
+  .k-button.k-grid-cancel {
+    background-color: #969FAB;
+    background-image: linear-gradient(#969FAB, #868F9B);
+  }
+  
+  .k-button.k-grid-cancel:hover,
+  .k-button.k-grid-cancel:focus {
+    background-color: #868F9B;
+    background-image: linear-gradient(#868F9B, #767F8B);
+  }
+  
+  .k-button.k-grid-cancel:active {
+    background-color: #767F8B;
+    background-image: linear-gradient(#767F8B, #868F9B);
+  }
+  
+  .k-button + .k-button,
+  .k-button + script + .k-button {
+    margin-left: 0.5rem;
+  }
+  
+  input[readonly] {
+    border-color: transparent;
+  }
+  
+  input[readonly]:hover {
+    border-color: transparent;
+    box-shadow: none;
+  }
+  
+  .k-picker-wrap input {
+    background-color: transparent;
+  }
+  
+  .k-editor {
+    background-color: rgba(81,167,249,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .k-grid input[type="text"] {
+    border-color: #969FAB;
+    border-radius: 4px;
+    transition: all 0.5s;
+    border-width: 1px;
+    padding-top: .53214286em;
+    padding-bottom: .53214286em;
+    text-indent: .8em;
+    border-style: solid;
+  }
+  
+  .k-grid input[type="text"]:focus {
+    outline: none;
+  }
+  
+  .k-input,
+  .k-textbox,
+  .k-dropdown-wrap,
+  .k-picker-wrap,
+  .k-textbox > input {
+    border-color: #969FAB;
+    border-radius: 4px;
+    transition: all 0.5s;
+  }
+  
+  .k-grid input[type="text"]:hover,
+  input.k-input:hover,
+  .k-textbox:hover,
+  .k-dropdown-wrap:hover,
+  .k-picker-wrap:hover,
+  .field .k-state-hover {
+    border-color: #51A7F9;
+    background-color: rgba(81,167,249,0.05);
+    box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
+  }
+  
+  .k-dropdown-wrap .k-input:hover,
+  .k-picker-wrap .k-input:hover {
+    box-shadow: none;
+    background-color: transparent;
+  }
+  
+  .k-grid {
+    border-style: none;
+  }
+  
+  .k-grid .k-icon {
+    opacity: 0.7;
+  }
+  
+  .k-grid .k-grid-toolbar {
+    border-bottom-color: #7399C6;
+  }
+  
+  .k-grid .k-header {
+    background-color: transparent;  
+  }
+  
+  .k-grid .k-header .k-header-column-menu,
+  .k-grid .k-header .k-grid-filter {
+    color: #557293;
+  }
+  
+  .k-grid .k-resize-handle:after {
+    content: "";
+    display: block;
+    border-right-style: double;
+    border-right-width: 4px;
+    border-right-color: rgba(85,114,147,0.45);
+    height: 2rem;
+    position: absolute;
+    left: 50%;
+    top: calc(50%);
+    transform: translateY(-50%);
+  }
+  
+  .k-grid .k-resize-handle:hover:after {
+    border-right-color: rgba(85,114,147,0.9);
+  }
+  
+  .k-grid .k-header .k-upload {
+    border-radius: 4px;
+    margin-top: -.714em;
+    margin-right: -.714em;
+    margin-left: -.714em;
+  }
+  
+  .k-grid tr th,
+  .k-grid tr td,
+  .k-grid .k-grid-footer-wrap {
+    border-right-color: transparent;
+  }
+  
+  .k-grid .k-grid-footer {
+    border-top-style: none;
+    border-bottom-color: rgba(150,159,171,0.333);
+    border-bottom-width: 3px;
+    margin-bottom: 1rem;
+  }
+  
+  .k-grid .k-grid-footer-wrap {
+    border-top-color: transparent;
+  }
+  
+  .k-grid .k-grid-footer-wrap table tr td {
+    border-style: none;
+  }
+  
+  .k-grid .k-grid-header {
+    background-color: rgba(115,153,198,0.15);
+    border-bottom-color: rgba(115,153,198,0.7);
+  }
+  
+  .k-grid .k-grid-header .k-grid-header-wrap {
+    border-color: transparent;
+  }
+  
+  .k-grid .k-grid-header table thead tr,
+  .k-grid .k-grid-header table thead tr:hover {
+    background-color: transparent;
+  }
+  
+  .k-grid .k-grid-header table thead .k-header {
+    font-weight: bold;
+  }
+  
+  .k-grid .k-grid-content {
+    border-bottom-style: solid;
+    border-bottom-width: 2px;
+    border-bottom-color: rgba(150,159,171,0.333);
+  }
+  
+  .k-grid .k-grid-content table tbody tr:nth-child(odd),
+  .k-grid .k-grid-content table tbody tr:nth-child(odd):hover {
+    background-color: rgba(150,159,171,0.1);
+  }
+  
+  .k-grid .k-grid-content table tbody tr:nth-child(even),
+  .k-grid .k-grid-content table tbody tr:nth-child(even):hover {
+    background-color: transparent;
+  }
+  
+  .k-grid .k-grid-content table tr td {
+    border-top-color: rgba(150,159,171,0.2);
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .k-grid .k-header .k-upload .k-upload-button,
+  .k-grid .k-grid-content .k-button {
+    min-width: 0;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+  
+  .k-grid .k-grid-content .k-button .glyphicon {
+    line-height: 2rem;
+  }
+  
+  .k-grid .k-pager-wrap .k-pager-refresh {
+    border-radius: 4px;
+  }
+  
+  .k-grid .k-pager-wrap {
+    border-top-color: transparent;
+    background-color: transparent;
+  }
+  
+  .k-grid .k-pager-wrap .k-link,
+  .k-grid .k-pager-wrap .k-pager-numbers .k-link,
+  .k-grid .k-pager-wrap .k-pager-numbers .k-state-selected {
+    margin-top: 1rem;
+    border-width: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  
+  .k-dropdown-wrap {
+    border-radius: 4px;
+  }
+  
+  .k-grid .k-pager-wrap .k-pager-numbers .k-state-selected {
+    border-radius: 4px;
+    background-color: #51A7F9;
+    color: #fff;
+  }
+  
+  .k-grid .k-pager-wrap .k-pager-last + .k-pager-sizes {
+    margin-left: 1.5rem;
+  }
+  
+  .k-grid .k-pager-wrap .k-pager-sizes .k-dropdown-wrap .k-input {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .k-grid .k-pager-wrap .k-pager-sizes .k-dropdown-wrap .k-select {
+    line-height: 3rem;
+  }
+  
+  .k-grid .k-pager-wrap .k-pager-info {
+    color: #969FAB;
+    font-weight: bold;
+    font-size: 0.95em;
+  }
+  
+  .k-panelbar .k-tabstrip > .k-content, 
+  .k-tabstrip > .k-content {
+    padding-right: 0;
+    padding-left: 0;
+    /* overflow: visible; */
+  }
+  
+  .k-window {
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .k-window .k-window-titlebar {
+    background-color: #51A7F9;
+    background-image: linear-gradient(to right, #51A7F9 0%, #4197E9 100%);
+    color: #fff;
+  }
+  
+  .k-window .k-window-titlebar .k-window-title {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+  
+  .k-window .k-window-content {
+    padding-top: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+  }
+  
+  /* END: Kendo UI overrides */
