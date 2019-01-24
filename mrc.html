@@ -211,19 +211,197 @@
 <!-- start: MRC -->
 
 <div class="k-content" style="width: auto;">
-  <div id="pageSubTitle" class="rigel_page_subsection_title">
-    Media Reconciliation
-  </div>
-  <br>
-  <br>
-  <div id="divMediaReconciliationGrid">
-    <div id="MediaReconciliationGridList" name="MediaReconciliationGridList" style="width: auto;" data-role="grid"
-      class="k-grid k-widget k-display-block k-editable">
-      <div class="k-header k-grid-toolbar"><a role="button" class="k-button k-button-icontext k-grid-Export k-button"
-          onclick="media_reconciliation.exportData('/MediaReconciliation/ExportData/')" href="#"><span class="glyphicon glyphicon-export"></span>&nbsp;Export</a></div>
-      <div class="k-grid-header" style="padding-right: 15px;">
-        <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
-          <table role="grid" tabindex="-1">
+    <div id="pageSubTitle" class="rigel_page_subsection_title">
+      Media Reconciliation
+    </div>
+    <br>
+    <br>
+    <div id="divMediaReconciliationGrid">
+      <div id="MediaReconciliationGridList" name="MediaReconciliationGridList" style="width: auto;" data-role="grid"
+        class="k-grid k-widget k-display-block k-editable">
+        <div class="k-header k-grid-toolbar">
+          <div>
+            <button id="btnExport" name="btnExport" type="button" data-role="button" class="k-button k-button-icontext" role="button" aria-disabled="false" tabindex="0" onclick="media_reconciliation.exportData('/MediaReconciliation/ExportData/')">
+              <span class="k-icon k-i-excel"></span>Export
+            </button>
+
+            <form id="uploader" style="display: inline-block" enctype="multipart/form-data" encoding="multipart/form-data">
+              <div class="k-widget k-upload k-header k-upload-sync">
+                <div class="k-button k-upload-button" aria-label="Import Data"><input type="file" name="upload" data-role="upload"
+                    autocomplete="off" tabindex="-1" style="display: none;"><input type="file" id="dataFile" name="upload"
+                    data-role="upload" autocomplete="off"><span>Import Data</span></div>
+                <ul class="k-upload-files k-reset">
+                  <li class="k-file" data-uid="2150963d-f887-4929-b06d-184078547eae"><span class="k-progress" style="width: 100%;"></span><span
+                      class="k-file-extension-wrapper"><span class="k-file-extension">jpg</span><span class="k-file-state"></span></span><span
+                      class="k-file-name-size-wrapper"><span class="k-file-name" title="saturinggit.jpg">saturinggit.jpg</span><span
+                        class="k-file-size">411.10 KB</span></span><strong class="k-upload-status"><button type="button" class="k-button k-upload-action"
+                        aria-label="Remove"><span class="k-icon k-i-close k-i-x" title="Remove"></span></button></strong></li>
+                  <li class="k-file" data-uid="2150963d-f887-4929-b06d-184078547eae"><span class="k-progress" style="width: 100%;"></span><span
+                      class="k-file-extension-wrapper"><span class="k-file-extension">jpg</span><span class="k-file-state"></span></span><span
+                      class="k-file-name-size-wrapper"><span class="k-file-name" title="saturinggit.jpg">saturinggit.jpg</span><span
+                        class="k-file-size">411.10 KB</span></span><strong class="k-upload-status"><button type="button" class="k-button k-upload-action"
+                        aria-label="Remove"><span class="k-icon k-i-close k-i-x" title="Remove"></span></button></strong></li>
+                </ul>
+              </div>
+            </form>
+
+          </div>
+        </div>
+        <div class="k-grid-header" style="padding-right: 15px;">
+          <div class="k-grid-header-wrap k-auto-scrollable" data-role="resizable">
+            <table role="grid" tabindex="-1">
+              <colgroup>
+                <col style="width:250px">
+                <col style="width:120px">
+                <col style="width:100px">
+                <col style="width:100px">
+                <col style="width:220px">
+                <col style="width:150px">
+                <col style="width:180px">
+                <col style="width:180px">
+                <col style="width:180px">
+                <col style="width:150px">
+                <col style="width:100px">
+                <col style="width:120px">
+                <col style="width:120px">
+                <col style="width:220px">
+                <col style="width:110px">
+                <col style="width:120px">
+                <col style="width:120px">
+                <col style="width:100px">
+                <col style="width:200px">
+                <col style="width:200px">
+                <col style="width:160px">
+                <col style="width:250px">
+                <col style="width:150px">
+              </colgroup>
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th scope="col" id="ffe45a4c-998c-49c3-a8af-26b16133bc33" rowspan="1" data-index="0" class="k-header"></th>
+                  <th scope="col" role="columnheader" data-field="Id" aria-haspopup="true" rowspan="1" data-title="Id"
+                    data-index="1" id="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" style="display:none" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Id</a></th>
+                  <th scope="col" role="columnheader" data-field="MediaProviderId" aria-haspopup="true" rowspan="1"
+                    data-title="Media Provider Id" data-index="2" id="d7c2712a-2308-4f7e-901d-c8428b7191b0" style="display:none"
+                    class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#"
+                      title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a
+                      class="k-link" href="#" tabindex="-1">Media Provider Id</a></th>
+                  <th scope="col" role="columnheader" data-field="MediaType" aria-haspopup="true" rowspan="1"
+                    data-title="Media Type" data-index="3" id="627728d9-d877-4625-aaae-550e2b2a1882" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
+                      Type</a></th>
+                  <th scope="col" role="columnheader" data-field="Quarter" aria-haspopup="true" rowspan="1" data-title="Quarter"
+                    data-index="4" id="ca61c307-07f5-48ea-9f36-6df54ffa25a8" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Quarter</a></th>
+                  <th scope="col" role="columnheader" data-field="MOS" aria-haspopup="true" rowspan="1" data-title="MOS"
+                    data-index="5" id="03bae722-8978-4a96-92eb-9f0b129d1c12" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">MOS</a></th>
+                  <th scope="col" role="columnheader" data-field="AdvertiserName" aria-haspopup="true" rowspan="1"
+                    data-title="Advertiser Name" data-index="6" id="218e026e-6ec4-4279-a9e7-8fe940c81664" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Advertiser
+                      Name</a></th>
+                  <th scope="col" role="columnheader" data-field="AdvertiserCode" aria-haspopup="true" rowspan="1"
+                    data-title="Advertiser Code" data-index="7" id="8b91c917-38c7-44de-b329-a716c021f826" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Advertiser
+                      Code</a></th>
+                  <th scope="col" role="columnheader" data-field="BuyingMediaAgency" aria-haspopup="true" rowspan="1"
+                    data-title="Buying Media Agency" data-index="8" id="c6e0f532-e2c1-4a9c-8c36-3500296564c3" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Buying
+                      Media Agency</a></th>
+                  <th scope="col" role="columnheader" data-field="MediaProviderName" aria-haspopup="true" rowspan="1"
+                    data-title="Media Provider Name" data-index="9" id="242d5460-eea3-42ee-b905-c9a5358dcd03" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
+                      Provider Name</a></th>
+                  <th scope="col" role="columnheader" data-field="MediaProviderCode" aria-haspopup="true" rowspan="1"
+                    data-title="Media Provider Code" data-index="10" id="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
+                      Provider Code</a></th>
+                  <th scope="col" role="columnheader" data-field="MarketName" aria-haspopup="true" rowspan="1"
+                    data-title="Market Name" data-index="11" id="e5b4c346-a734-4b26-8caf-55bddb921545" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Market
+                      Name</a></th>
+                  <th scope="col" role="columnheader" data-field="Space" aria-haspopup="true" rowspan="1" data-title="Space"
+                    data-index="12" id="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Space</a></th>
+                  <th scope="col" role="columnheader" data-field="ProductCode" aria-haspopup="true" rowspan="1"
+                    data-title="Product Code" data-index="13" id="337267b5-3b8b-43b5-bfbf-c156b7c0815f" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Product
+                      Code</a></th>
+                  <th scope="col" role="columnheader" data-field="EstimateNumber" aria-haspopup="true" rowspan="1"
+                    data-title="Estimate#" data-index="14" id="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Estimate#</a></th>
+                  <th scope="col" role="columnheader" data-field="EstimateName" aria-haspopup="true" rowspan="1"
+                    data-title="Estimate Name" data-index="15" id="9ce53038-cc3c-4aba-b544-d9fc72dae088" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Estimate
+                      Name</a></th>
+                  <th scope="col" role="columnheader" data-field="IONumber" aria-haspopup="true" rowspan="1" data-title="IO Number"
+                    data-index="16" id="73ca48af-c442-4fdd-baa7-e01a1ad08602" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">IO
+                      Number</a></th>
+                  <th scope="col" role="columnheader" data-field="RepCode" aria-haspopup="true" rowspan="1" data-title="Rep Code"
+                    data-index="17" id="46c474aa-338d-4578-b3dd-ea12ae2f8749" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Rep
+                      Code</a></th>
+                  <th scope="col" role="columnheader" data-field="Ordered" aria-haspopup="true" rowspan="1" data-title="Ordered ($)"
+                    data-index="18" id="b3d46e06-585b-4a27-a62a-97cc9823f0b4" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Ordered
+                      ($)</a></th>
+                  <th scope="col" role="columnheader" data-field="Clear" aria-haspopup="true" rowspan="1" data-title="Clear ($)"
+                    data-index="19" id="783ae4e1-4d20-4f71-88df-32a33f9caf0e" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Clear
+                      ($)</a></th>
+                  <th scope="col" role="columnheader" data-field="MediaProviderContractId" aria-haspopup="true" rowspan="1"
+                    data-title="Opportunity Name" data-index="20" id="1b37f083-759f-43b2-8171-38aeb02026ad" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Opportunity
+                      Name</a></th>
+                  <th scope="col" role="columnheader" data-field="MediaBankId" aria-haspopup="true" rowspan="1"
+                    data-title="Media Bank Name" data-index="21" id="43864b26-f166-4dec-8666-1768ea72dc4c" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
+                      Bank Name</a></th>
+                  <th scope="col" role="columnheader" data-field="BuyType" aria-haspopup="true" rowspan="1" data-title="Cash or Trade"
+                    data-index="22" id="aee86b0b-a08f-4c11-872a-c8527265babe" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Cash
+                      or Trade</a></th>
+                  <th scope="col" role="columnheader" data-field="Notes" aria-haspopup="true" rowspan="1" data-title="Notes"
+                    data-index="23" id="af12848e-08b0-48db-a744-e211583050b7" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Notes</a></th>
+                  <th scope="col" role="columnheader" data-field="LastUpdated" aria-haspopup="true" rowspan="1"
+                    data-title="Last Updated" data-index="24" id="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" class="k-header k-with-icon k-filterable"
+                    data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
+                      tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Last
+                      Updated</a></th>
+                </tr>
+              </thead>
+            </table>
+            <div class="k-resize-handle" style="top: 0px; left: 362px; height: 36.8722px; width: 24px;">
+              <div class="k-resize-handle-inner"></div>
+            </div>
+          </div>
+        </div>
+        <div class="k-grid-content k-auto-scrollable" style="height: 400px;">
+          <table role="grid" tabindex="0">
             <colgroup>
               <col style="width:250px">
               <col style="width:120px">
@@ -249,1198 +427,329 @@
               <col style="width:250px">
               <col style="width:150px">
             </colgroup>
-            <thead role="rowgroup">
-              <tr role="row">
-                <th scope="col" id="18de985e-a3de-4b04-a438-9cd339095a8a" rowspan="1" data-index="0" class="k-header"></th>
-                <th scope="col" role="columnheader" data-field="Id" aria-haspopup="true" rowspan="1" data-title="Id"
-                  data-index="1" id="430cccb8-f60f-4778-8b6a-8df3acac8cbe" style="display:none" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Id</a></th>
-                <th scope="col" role="columnheader" data-field="MediaProviderId" aria-haspopup="true" rowspan="1"
-                  data-title="Media Provider Id" data-index="2" id="3864433f-2ddf-4a9c-827f-a4c434696343" style="display:none"
-                  class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#"
-                    title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a
-                    class="k-link" href="#" tabindex="-1">Media Provider Id</a></th>
-                <th scope="col" role="columnheader" data-field="MediaType" aria-haspopup="true" rowspan="1" data-title="Media Type"
-                  data-index="3" id="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
-                    Type</a></th>
-                <th scope="col" role="columnheader" data-field="Quarter" aria-haspopup="true" rowspan="1" data-title="Quarter"
-                  data-index="4" id="5f619e54-956e-4b2e-8374-e2a563af941c" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Quarter</a></th>
-                <th scope="col" role="columnheader" data-field="MOS" aria-haspopup="true" rowspan="1" data-title="MOS"
-                  data-index="5" id="401ae806-a0b6-411f-8cd6-41d15205ad29" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">MOS</a></th>
-                <th scope="col" role="columnheader" data-field="AdvertiserName" aria-haspopup="true" rowspan="1"
-                  data-title="Advertiser Name" data-index="6" id="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Advertiser
-                    Name</a></th>
-                <th scope="col" role="columnheader" data-field="AdvertiserCode" aria-haspopup="true" rowspan="1"
-                  data-title="Advertiser Code" data-index="7" id="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Advertiser
-                    Code</a></th>
-                <th scope="col" role="columnheader" data-field="BuyingMediaAgency" aria-haspopup="true" rowspan="1"
-                  data-title="Buying Media Agency" data-index="8" id="0d99b92c-1452-42f6-a750-7237642d2fa8" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Buying
-                    Media Agency</a></th>
-                <th scope="col" role="columnheader" data-field="MediaProviderName" aria-haspopup="true" rowspan="1"
-                  data-title="Media Provider Name" data-index="9" id="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
-                    Provider Name</a></th>
-                <th scope="col" role="columnheader" data-field="MediaProviderCode" aria-haspopup="true" rowspan="1"
-                  data-title="Media Provider Code" data-index="10" id="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
-                    Provider Code</a></th>
-                <th scope="col" role="columnheader" data-field="MarketName" aria-haspopup="true" rowspan="1" data-title="Market Name"
-                  data-index="11" id="db3c5c00-388f-40da-b0e6-16986b6cad0f" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Market
-                    Name</a></th>
-                <th scope="col" role="columnheader" data-field="Space" aria-haspopup="true" rowspan="1" data-title="Space"
-                  data-index="12" id="53654922-855f-4e79-90e2-c6e95326c693" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Space</a></th>
-                <th scope="col" role="columnheader" data-field="ProductCode" aria-haspopup="true" rowspan="1"
-                  data-title="Product Code" data-index="13" id="3848de0a-926e-48b8-8650-1a398e2e8476" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Product
-                    Code</a></th>
-                <th scope="col" role="columnheader" data-field="EstimateNumber" aria-haspopup="true" rowspan="1"
-                  data-title="Estimate#" data-index="14" id="7b5c4b59-4901-4b04-8ea9-84d070968301" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Estimate#</a></th>
-                <th scope="col" role="columnheader" data-field="EstimateName" aria-haspopup="true" rowspan="1"
-                  data-title="Estimate Name" data-index="15" id="90d84fcf-7db0-4069-8401-46ef5737a658" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Estimate
-                    Name</a></th>
-                <th scope="col" role="columnheader" data-field="IONumber" aria-haspopup="true" rowspan="1" data-title="IO Number"
-                  data-index="16" id="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">IO
-                    Number</a></th>
-                <th scope="col" role="columnheader" data-field="RepCode" aria-haspopup="true" rowspan="1" data-title="Rep Code"
-                  data-index="17" id="5a9cc7fd-8654-45d1-a156-9103615d4dea" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Rep
-                    Code</a></th>
-                <th scope="col" role="columnheader" data-field="Ordered" aria-haspopup="true" rowspan="1" data-title="Ordered ($)"
-                  data-index="18" id="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Ordered
-                    ($)</a></th>
-                <th scope="col" role="columnheader" data-field="Clear" aria-haspopup="true" rowspan="1" data-title="Clear ($)"
-                  data-index="19" id="e81821ec-c46e-45b3-8693-faf7dc2369d8" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Clear
-                    ($)</a></th>
-                <th scope="col" role="columnheader" data-field="MediaProviderContractId" aria-haspopup="true" rowspan="1"
-                  data-title="Opportunity Name" data-index="20" id="fc62332e-cba9-4a26-a9c7-475b7cd64859" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Opportunity
-                    Name</a></th>
-                <th scope="col" role="columnheader" data-field="MediaBankId" aria-haspopup="true" rowspan="1"
-                  data-title="Media Bank Name" data-index="21" id="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Media
-                    Bank Name</a></th>
-                <th scope="col" role="columnheader" data-field="BuyType" aria-haspopup="true" rowspan="1" data-title="Cash or Trade"
-                  data-index="22" id="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Cash
-                    or Trade</a></th>
-                <th scope="col" role="columnheader" data-field="Notes" aria-haspopup="true" rowspan="1" data-title="Notes"
-                  data-index="23" id="dc8f528e-e458-4ca0-8a5d-019316123baf" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Notes</a></th>
-                <th scope="col" role="columnheader" data-field="LastUpdated" aria-haspopup="true" rowspan="1"
-                  data-title="Last Updated" data-index="24" id="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" class="k-header k-with-icon k-filterable"
-                  data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter"
-                    tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#" tabindex="-1">Last
-                    Updated</a></th>
+            <tbody role="rowgroup">
+              <tr data-uid="3b4cb8df-f1d4-4a6e-bfc9-0051a5d4d8fc" role="row">
+                <td class="k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">ADj5T9d/Ib+NCYFnGSHZ6mrGDe4PQW91BX/N+LWMoUBsEqDa89uW9B/cA1swFMK60rAw63jCWtTaoQmVtZHj2A==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">75346ec7-e47a-4d1d-ad5a-395c38e50db6</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Aug</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">0986CA</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">0986CA</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$2,300.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$0.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
               </tr>
-            </thead>
+              <tr class="k-alt" data-uid="fd042693-4c06-47aa-a151-7c0ad8344d99" role="row">
+                <td class="k-command-cell k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">A2WnkgqPxTS1cE7SxjOxzrSME8XJdmxAAw0rgkAXBKSg0xNK09xE7HcCGiNtEHWISgI+FBG1f5td7qHKvfm1JQ==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">3f19359a-1ed7-4463-b7e2-9fc6324b71c5</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Sep</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">ENBC</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">ENBC</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$2,016.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$0.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell">Sangita Opps</td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell">Test Media Bank A</td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr data-uid="fa9f1e20-5ed1-499a-bf84-d47f1bded936" role="row">
+                <td class="k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">COCUWfmo+ct+VkM9NOAx37Eq2EpfBO/j37AwqCoU1CIjO73F2MOYiCWNdUhdo4ljIv+2nY/qiN3QalvUL0OLpg==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">e72808c2-83b9-4297-aa14-d3ee147c9e34</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Jul</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">1000CA</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">1000CA</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$31,315.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$31,315.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell">Sangita Opps</td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr class="k-alt" data-uid="5100eed2-7f3a-4170-aa35-6a77eb1a9cfc" role="row">
+                <td class="k-command-cell k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">C6HV/FYEuvWwapv6YuixsfrA3UkhaoDh1ePiohhR7/r6o/KEnMxjh1YLKmNvkdLIxaFBthq/DjKZNXhHLUBXvg==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">274128bf-3f58-4bf9-b974-37148d38587e</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Jul</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">WWOR</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">WWOR</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$9,630.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$9,630.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr data-uid="32be72ea-a7de-41f3-b1cb-3e5669b45ad6" role="row">
+                <td class="k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">Eu//t5hphDApCdP+fdVRNo+ALA0oG9/VweGpFRr9KRxTZL4z1/411IVkjm6u2BEUU51KcCRozRAcPtY/ZQh3ug==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">3f19359a-1ed7-4463-b7e2-9fc6324b71c5</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Jul</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">ENBC</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">ENBC</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$12,245.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$12,245.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr class="k-alt" data-uid="5068da94-65ee-47ec-a608-ff3c9da0df29" role="row">
+                <td class="k-command-cell k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">Ez+n1VOYzXF1MQlsey6gRj0UNfWiJtUtI00Vvh9KWV1ta6ayC+2ocOKk+hNWoye2wlRfI66uQ0XHEkWEhbeyvg==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">8d505e18-5472-4992-9808-95b010ed29ae</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Aug</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">WNBC</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">WNBC</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$10,458.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$0.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr data-uid="a4605f62-2f9e-4019-91e2-81661a35d893" role="row">
+                <td class="k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">FW/CGtkK6SaGZYTw1k+iimKkiHBMnL3t4Nhg/TDXr2bCnq/++Bdf/syB4UiVDcJIr3yOOnyFyXMabIP+11Wklg==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">45ae4d50-1143-4e18-b7a0-834c51530c4d</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Aug</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">WPHL</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">WPHL</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">PHILADELPHIA, PA</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell">0803</td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$1,532.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$1,532.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr class="k-alt" data-uid="0fdb30c7-3494-44db-82ef-c700a4f29aba" role="row">
+                <td class="k-command-cell k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">GfTFpUN/5u4lD4L3unHE445CxmGDEl7dnQaF+9THgaXGTmIhG/lEyuWg1l9QtiLFUEASA1Nk4g/KAhfbbgg1eg==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">c3275193-46de-4266-aef1-067001174d75</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Aug</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">WJLP</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">WJLP</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">NEW YORK, NY</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$3,988.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$0.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr data-uid="05177b6c-75c7-49ab-acba-eb348602ba91" role="row">
+                <td class="k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">Gg+1Dz0sdX2ltjrOv7vJFZMjPSyeM3n7/MkHUuLphhlUljqRS7JG+0Vze/N2/T8qYCNJVLuJiFeSi+fNtm/v+w==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">a77353b7-b41d-46b9-9952-716aaa99a4b9</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Jul</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">BILL</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">BILL</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">ESTIMATE BILL</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$0.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$0.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell">Test Media Ops</td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell">Test Media Bank ABC</td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell">Trade</td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+              <tr class="k-alt" data-uid="47cae3eb-327f-46bf-92dc-fd8635801724" role="row">
+                <td class="k-command-cell k-command-cell" aria-describedby="ffe45a4c-998c-49c3-a8af-26b16133bc33" role="gridcell"><a
+                    role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="k-icon k-i-edit"></span>Edit</a></td>
+                <td style="display:none" aria-describedby="d4e92657-3c9e-4b54-90a4-62df4a6e05d0" role="gridcell">GjYq/z24W7ZM414674UX2ik5EYwWfkkSY3nQapNTtVTqUvxn3bMIdSarvcHlAy4P0rTdr3zrOJnsDEO31sHRAw==</td>
+                <td style="display:none" aria-describedby="d7c2712a-2308-4f7e-901d-c8428b7191b0" role="gridcell">2d0fd34d-a1eb-4ff1-9347-28526ff10a78</td>
+                <td aria-describedby="627728d9-d877-4625-aaae-550e2b2a1882" role="gridcell"></td>
+                <td aria-describedby="ca61c307-07f5-48ea-9f36-6df54ffa25a8" role="gridcell">Q3</td>
+                <td aria-describedby="03bae722-8978-4a96-92eb-9f0b129d1c12" role="gridcell">Jul</td>
+                <td aria-describedby="218e026e-6ec4-4279-a9e7-8fe940c81664" role="gridcell">SEAWORLD ENTERTAINMENT</td>
+                <td aria-describedby="8b91c917-38c7-44de-b329-a716c021f826" role="gridcell">XSEW</td>
+                <td aria-describedby="c6e0f532-e2c1-4a9c-8c36-3500296564c3" role="gridcell">Test Buying Agency</td>
+                <td aria-describedby="242d5460-eea3-42ee-b905-c9a5358dcd03" role="gridcell">KJWP</td>
+                <td aria-describedby="630ea9f6-b619-49d3-b1b1-70feeeb9d9db" role="gridcell">KJWP</td>
+                <td aria-describedby="e5b4c346-a734-4b26-8caf-55bddb921545" role="gridcell">PHILADELPHIA, PA</td>
+                <td aria-describedby="f7d3e13a-2cbe-4c44-bf88-e12895a0358f" role="gridcell"> S86SPOT3</td>
+                <td aria-describedby="337267b5-3b8b-43b5-bfbf-c156b7c0815f" role="gridcell">SPPO</td>
+                <td aria-describedby="aaeec343-3e70-40f8-a6ac-3ebae022b7e2" role="gridcell">0049</td>
+                <td aria-describedby="9ce53038-cc3c-4aba-b544-d9fc72dae088" role="gridcell">SESAME PLACE 3Q'18</td>
+                <td aria-describedby="73ca48af-c442-4fdd-baa7-e01a1ad08602" role="gridcell"></td>
+                <td aria-describedby="46c474aa-338d-4578-b3dd-ea12ae2f8749" role="gridcell"></td>
+                <td aria-describedby="b3d46e06-585b-4a27-a62a-97cc9823f0b4" role="gridcell">$5,544.00</td>
+                <td aria-describedby="783ae4e1-4d20-4f71-88df-32a33f9caf0e" role="gridcell">$5,544.00</td>
+                <td aria-describedby="1b37f083-759f-43b2-8171-38aeb02026ad" role="gridcell"></td>
+                <td aria-describedby="43864b26-f166-4dec-8666-1768ea72dc4c" role="gridcell"></td>
+                <td aria-describedby="aee86b0b-a08f-4c11-872a-c8527265babe" role="gridcell"></td>
+                <td aria-describedby="af12848e-08b0-48db-a744-e211583050b7" role="gridcell"></td>
+                <td aria-describedby="bf731f9d-3fb4-4d9b-b6e5-bb681139ecdd" role="gridcell">01/16/2019</td>
+              </tr>
+            </tbody>
           </table>
-          <div class="k-resize-handle" style="top: 0px; left: 242px; height: 46.0031px; width: 24px;">
-            <div class="k-resize-handle-inner"></div>
-          </div>
+        </div>
+        <div class="k-pager-wrap k-grid-pager k-widget k-floatwrap" data-role="pager"><a href="#" aria-label="Go to the first page"
+            title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1"
+            tabindex="-1"><span class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page"
+            title="Go to the previous page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span
+              class="k-icon k-i-arrow-60-left"></span></a>
+          <ul class="k-pager-numbers k-reset">
+            <li class="k-current-page"><span class="k-link k-pager-nav">1</span></li>
+            <li><span class="k-state-selected">1</span></li>
+            <li><a tabindex="-1" href="#" class="k-link" data-page="2">2</a></li>
+            <li><a tabindex="-1" href="#" class="k-link" data-page="3">3</a></li>
+            <li><a tabindex="-1" href="#" class="k-link" data-page="4">4</a></li>
+            <li><a tabindex="-1" href="#" class="k-link" data-page="5">5</a></li>
+            <li><a tabindex="-1" href="#" class="k-link" data-page="6" title="More pages">...</a></li>
+          </ul><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav"
+            data-page="2" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page"
+            title="Go to the last page" class="k-link k-pager-nav k-pager-last" data-page="9" tabindex="-1"><span class="k-icon k-i-arrow-end-right"></span></a><span
+            class="k-pager-sizes k-label"><span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox"
+              aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns="" aria-live="polite" aria-disabled="false"
+              aria-busy="false" aria-activedescendant="f8622952-429d-456f-a27b-6ddad8ff9e4a" style=""><span
+                unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span
+                  unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select
+                data-role="dropdownlist" aria-label="10" style="display: none;">
+                <option value="3">3</option>
+                <option value="5">5</option>
+                <option value="10" selected="selected">10</option>
+                <option value="100">100</option>
+              </select></span>items per page</span><span class="k-pager-info k-label">1 - 10 of 81 items</span>
         </div>
       </div>
-      <div class="k-grid-content k-auto-scrollable" style="height: 400px;">
-        <table role="grid" tabindex="0" aria-activedescendant="MediaReconciliationGridList_active_cell">
-          <colgroup>
-            <col style="width:250px">
-            <col style="width:120px">
-            <col style="width:100px">
-            <col style="width:100px">
-            <col style="width:220px">
-            <col style="width:150px">
-            <col style="width:180px">
-            <col style="width:180px">
-            <col style="width:180px">
-            <col style="width:150px">
-            <col style="width:100px">
-            <col style="width:120px">
-            <col style="width:120px">
-            <col style="width:220px">
-            <col style="width:110px">
-            <col style="width:120px">
-            <col style="width:120px">
-            <col style="width:100px">
-            <col style="width:200px">
-            <col style="width:200px">
-            <col style="width:160px">
-            <col style="width:250px">
-            <col style="width:150px">
-          </colgroup>
-          <tbody role="rowgroup">
-            <tr data-uid="5c56950c-582c-480c-8eee-5b6c6080baa6" role="row" class="k-grid-edit-row" data-role="editable">
-              <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-primary k-grid-update" href="#"><span class="glyphicon glyphicon-ok-sign"></span>&nbsp;Update</a><a
-                  role="button" class="k-button k-button-icontext k-grid-cancel" href="#"><span class="glyphicon glyphicon-remove-sign"></span>&nbsp;Cancel</a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell"
-                data-container-for="Id"><span class="field-validation-valid" data-valmsg-for="Id" data-valmsg-replace="true"></span></td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell"
-                data-container-for="MediaProviderId"><input class="text-box single-line" id="MediaProviderId" name="MediaProviderId"
-                  type="text" value="" data-bind="value:MediaProviderId"><span class="field-validation-valid"
-                  data-valmsg-for="MediaProviderId" data-valmsg-replace="true"></span></td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell" class="">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell" class="">Aug</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell" class="k-state-focused" id="MediaReconciliationGridList_active_cell">SEAWORLD
-                ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">0986CA</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">0986CA</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$2,300.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$0.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell" data-container-for="MediaProviderContractId"><span
-                  title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
-                  aria-expanded="false" tabindex="0" aria-owns="MediaProviderContractId_listbox" aria-live="polite"
-                  aria-disabled="false" style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span
-                      unselectable="on" class="k-input">Select opportunity name...</span><span unselectable="on" class="k-select"
-                      aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input id="MediaProviderContractId"
-                    name="MediaProviderContractId" type="text" value="" data-role="dropdownlist" data-bind="value:MediaProviderContractId"
-                    style="display: none;"></span>
-                <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#MediaProviderContractId").kendoDropDownList({"autoBind":false,"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select opportunity name...","valuePrimitive":true,"dataSource":{"transport":{"read":{"url":"/MediaReconciliation/ListMediaProviderContracts","data":kendo_custom.getMediaProviderId},"prefix":""},"schema":{"errors":"Errors"}}});});</script>
-                <span class="field-validation-valid" data-valmsg-for="MediaProviderContractId" data-valmsg-replace="true"></span>
-              </td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell" data-container-for="MediaBankId"><span
-                  title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
-                  aria-expanded="false" aria-owns="MediaBankId_listbox" aria-live="polite" aria-disabled="true" style=""><span
-                    unselectable="on" class="k-dropdown-wrap k-state-disabled"><span unselectable="on" class="k-input">Select
-                      media bank...</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
-                    disabled="disabled" id="MediaBankId" name="MediaBankId" type="text" value="" data-role="dropdownlist"
-                    data-bind="value:MediaBankId" style="display: none;"></span>
-                <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#MediaBankId").kendoDropDownList({"autoBind":false,"cascadeFrom":"MediaProviderContractId","dataTextField":"Name","dataValueField":"Id","enable":false,"optionLabel":"Select media bank...","valuePrimitive":true,"dataSource":{"transport":{"read":{"url":"/MediaReconciliation/ListMediaBanks","data":kendo_custom.getMediaProviderContractId},"prefix":""},"serverFiltering":true,"filter":[],"schema":{"errors":"Errors"}}});});</script>
-                <span class="field-validation-valid" data-valmsg-for="MediaBankId" data-valmsg-replace="true"></span>
-              </td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell" data-container-for="BuyType"><span
-                  title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true"
-                  aria-expanded="false" tabindex="0" aria-owns="BuyType_listbox" aria-live="polite" aria-disabled="false"
-                  aria-busy="false" aria-activedescendant="b681c84c-848a-49b3-a290-981808229daf" style=""><span
-                    unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">Select
-                      buy type...</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><input
-                    id="BuyType" name="BuyType" type="text" value="" data-role="dropdownlist" data-bind="value:BuyType"
-                    style="display: none;"></span>
-                <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#BuyType").kendoDropDownList({"dataTextField":"Name","dataValueField":"Id","optionLabel":"Select buy type...","valuePrimitive":true,"dataSource":[{"Id":"Cash","Name":"Cash"},{"Id":"Trade","Name":"Trade"}]});});</script><span
-                  class="field-validation-valid" data-valmsg-for="BuyType" data-valmsg-replace="true"></span>
-              </td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell" data-container-for="Notes"><input
-                  class="text-box single-line" id="Notes" name="Notes" type="text" value="" data-bind="value:Notes"><span
-                  class="field-validation-valid" data-valmsg-for="Notes" data-valmsg-replace="true"></span></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr class="k-alt" data-uid="4a152227-aa2e-488c-bf09-d264b5660db4" role="row">
-              <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#" title="Edit"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">A2WnkgqPxTS1cE7SxjOxzrSME8XJdmxAAw0rgkAXBKSg0xNK09xE7HcCGiNtEHWISgI+FBG1f5td7qHKvfm1JQ==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">3f19359a-1ed7-4463-b7e2-9fc6324b71c5</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Sep</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">ENBC</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">ENBC</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$2,016.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$0.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr data-uid="2d585afb-6344-401e-a129-2871b1ea1fd4" role="row">
-              <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#" title="Edit"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">COCUWfmo+ct+VkM9NOAx37Eq2EpfBO/j37AwqCoU1CIjO73F2MOYiCWNdUhdo4ljIv+2nY/qiN3QalvUL0OLpg==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">e72808c2-83b9-4297-aa14-d3ee147c9e34</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Jul</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">1000CA</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">1000CA</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$31,315.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$31,315.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr class="k-alt" data-uid="b603aa29-2298-495e-9a7e-2e1b79d2607b" role="row">
-              <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#" title="Edit"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">C6HV/FYEuvWwapv6YuixsfrA3UkhaoDh1ePiohhR7/r6o/KEnMxjh1YLKmNvkdLIxaFBthq/DjKZNXhHLUBXvg==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">274128bf-3f58-4bf9-b974-37148d38587e</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Jul</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">WWOR</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">WWOR</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$9,630.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$9,630.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr data-uid="578a79af-597a-4cc3-9acb-403552e41bf6" role="row">
-              <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">Eu//t5hphDApCdP+fdVRNo+ALA0oG9/VweGpFRr9KRxTZL4z1/411IVkjm6u2BEUU51KcCRozRAcPtY/ZQh3ug==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">3f19359a-1ed7-4463-b7e2-9fc6324b71c5</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Jul</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">ENBC</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">ENBC</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$12,245.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$12,245.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr class="k-alt" data-uid="b44b40a9-9449-4440-ab7f-22be261ddcb4" role="row">
-              <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">Ez+n1VOYzXF1MQlsey6gRj0UNfWiJtUtI00Vvh9KWV1ta6ayC+2ocOKk+hNWoye2wlRfI66uQ0XHEkWEhbeyvg==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">8d505e18-5472-4992-9808-95b010ed29ae</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Aug</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">WNBC</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">WNBC</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$10,458.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$0.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr data-uid="bc581f2f-7ef2-4f5c-acee-ebe9995acbc8" role="row">
-              <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">FW/CGtkK6SaGZYTw1k+iimKkiHBMnL3t4Nhg/TDXr2bCnq/++Bdf/syB4UiVDcJIr3yOOnyFyXMabIP+11Wklg==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">45ae4d50-1143-4e18-b7a0-834c51530c4d</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Aug</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">WPHL</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">WPHL</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">PHILADELPHIA, PA</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell">0803</td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$1,532.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$1,532.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr class="k-alt" data-uid="adcb582f-8149-4768-96fe-aed1b33166ae" role="row">
-              <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">GfTFpUN/5u4lD4L3unHE445CxmGDEl7dnQaF+9THgaXGTmIhG/lEyuWg1l9QtiLFUEASA1Nk4g/KAhfbbgg1eg==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">c3275193-46de-4266-aef1-067001174d75</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Aug</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">WJLP</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">WJLP</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">NEW YORK, NY</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$3,988.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$0.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr data-uid="ea925d5e-3b6d-4dd3-a95a-c0d0364d59ce" role="row">
-              <td class="k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">Gg+1Dz0sdX2ltjrOv7vJFZMjPSyeM3n7/MkHUuLphhlUljqRS7JG+0Vze/N2/T8qYCNJVLuJiFeSi+fNtm/v+w==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">a77353b7-b41d-46b9-9952-716aaa99a4b9</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Jul</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">BILL</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">BILL</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">ESTIMATE BILL</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$0.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$0.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-            <tr class="k-alt" data-uid="8e0bf2c5-793e-432e-a263-83adae67eb9a" role="row">
-              <td class="k-command-cell k-command-cell" aria-describedby="18de985e-a3de-4b04-a438-9cd339095a8a" role="gridcell"><a
-                  role="button" class="k-button k-button-icontext k-grid-edit" href="#"><span class="glyphicon glyphicon-pencil"></span></a></td>
-              <td style="display:none" aria-describedby="430cccb8-f60f-4778-8b6a-8df3acac8cbe" role="gridcell">GjYq/z24W7ZM414674UX2ik5EYwWfkkSY3nQapNTtVTqUvxn3bMIdSarvcHlAy4P0rTdr3zrOJnsDEO31sHRAw==</td>
-              <td style="display:none" aria-describedby="3864433f-2ddf-4a9c-827f-a4c434696343" role="gridcell">2d0fd34d-a1eb-4ff1-9347-28526ff10a78</td>
-              <td aria-describedby="6e59acff-d0bb-41ab-ba06-8abe6b79f77c" role="gridcell"></td>
-              <td aria-describedby="5f619e54-956e-4b2e-8374-e2a563af941c" role="gridcell">Q3</td>
-              <td aria-describedby="401ae806-a0b6-411f-8cd6-41d15205ad29" role="gridcell">Jul</td>
-              <td aria-describedby="490e1f8c-9eed-45a3-9b2b-b5f5afec4c45" role="gridcell">SEAWORLD ENTERTAINMENT</td>
-              <td aria-describedby="cf28b2b2-1e43-4fc8-88f8-8bd674d2f955" role="gridcell">XSEW</td>
-              <td aria-describedby="0d99b92c-1452-42f6-a750-7237642d2fa8" role="gridcell">Test Buying Agency</td>
-              <td aria-describedby="1ee4e1d0-f6f7-4578-a8d2-e34ab1c19474" role="gridcell">KJWP</td>
-              <td aria-describedby="6109fc4b-5bf8-4a7a-89aa-06b04f6e805e" role="gridcell">KJWP</td>
-              <td aria-describedby="db3c5c00-388f-40da-b0e6-16986b6cad0f" role="gridcell">PHILADELPHIA, PA</td>
-              <td aria-describedby="53654922-855f-4e79-90e2-c6e95326c693" role="gridcell"> S86SPOT3</td>
-              <td aria-describedby="3848de0a-926e-48b8-8650-1a398e2e8476" role="gridcell">SPPO</td>
-              <td aria-describedby="7b5c4b59-4901-4b04-8ea9-84d070968301" role="gridcell">0049</td>
-              <td aria-describedby="90d84fcf-7db0-4069-8401-46ef5737a658" role="gridcell">SESAME PLACE 3Q'18</td>
-              <td aria-describedby="6cb3c8bc-86f4-47bc-b2f8-a902a8d98b55" role="gridcell"></td>
-              <td aria-describedby="5a9cc7fd-8654-45d1-a156-9103615d4dea" role="gridcell"></td>
-              <td aria-describedby="f3e9daec-d0ce-4cf8-a008-e8fa179b05ab" role="gridcell">$5,544.00</td>
-              <td aria-describedby="e81821ec-c46e-45b3-8693-faf7dc2369d8" role="gridcell">$5,544.00</td>
-              <td aria-describedby="fc62332e-cba9-4a26-a9c7-475b7cd64859" role="gridcell"></td>
-              <td aria-describedby="1cb8eccd-f25d-4ccb-994f-a56def3f4f6b" role="gridcell"></td>
-              <td aria-describedby="cc4ba9cc-042f-4bd1-b745-6a3c31652ffd" role="gridcell"></td>
-              <td aria-describedby="dc8f528e-e458-4ca0-8a5d-019316123baf" role="gridcell"></td>
-              <td aria-describedby="551b4a9b-7e4c-4ac3-a3bf-34a18ab3d71c" role="gridcell">01/08/2019</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="k-pager-wrap k-grid-pager k-widget k-floatwrap" data-role="pager"><a href="#" aria-label="Go to the first page"
-          title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1" tabindex="-1"><span
-            class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page" title="Go to the previous page"
-          class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-left"></span></a>
-        <ul class="k-pager-numbers k-reset">
-          <li class="k-current-page"><span class="k-link k-pager-nav">1</span></li>
-          <li><span class="k-state-selected">1</span></li>
-          <li><a tabindex="-1" href="#" class="k-link" data-page="2">2</a></li>
-          <li><a tabindex="-1" href="#" class="k-link" data-page="3">3</a></li>
-          <li><a tabindex="-1" href="#" class="k-link" data-page="4">4</a></li>
-          <li><a tabindex="-1" href="#" class="k-link" data-page="5">5</a></li>
-          <li><a tabindex="-1" href="#" class="k-link" data-page="6" title="More pages">...</a></li>
-        </ul><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav"
-          data-page="2" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page"
-          title="Go to the last page" class="k-link k-pager-nav k-pager-last" data-page="9" tabindex="-1"><span class="k-icon k-i-arrow-end-right"></span></a><span
-          class="k-pager-sizes k-label"><span title="" class="k-widget k-dropdown k-header" unselectable="on" role="listbox"
-            aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns="" aria-live="polite" aria-disabled="false"
-            aria-busy="false" aria-activedescendant="c88ecc07-e91f-4c5b-97d0-8a0a428f0207" style=""><span unselectable="on"
-              class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span
-                unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select
-              data-role="dropdownlist" aria-label="10" style="display: none;">
-              <option value="3">3</option>
-              <option value="5">5</option>
-              <option value="10" selected="selected">10</option>
-              <option value="100">100</option>
-            </select></span>items per page</span><span class="k-pager-info k-label">1 - 10 of 81 items</span>
-      </div>
+      <script>if (typeof kendo == "object") kendo.syncReady(function(){jQuery("#MediaReconciliationGridList").kendoGrid({"columnResizeHandleWidth":8,"navigatable":true,"noRecords":{"template":"\u003ctr\u003e\u003ctd\u003e\u003cbr /\u003e\u003cbr /\u003eNo Records\u003cbr /\u003e\u003cbr /\u003e\u003c/td\u003e\u003c/tr\u003e"},"sortable":true,"columns":[{"width":"250px","command":[{"text":"Edit","name":"edit"}]},{"title":"Id","hidden":true,"field":"Id","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"Id\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"title":"Media Provider Id","hidden":true,"field":"MediaProviderId","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput class=\"text-box single-line\" id=\"MediaProviderId\" name=\"MediaProviderId\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"MediaProviderId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"title":"Media Type","width":"120px","field":"MediaType","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Quarter","width":"100px","field":"Quarter","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"MOS","width":"100px","field":"MOS","format":"{0:MMM yyyy}","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"ui":kendo_custom.gridDateFilterMonthYear,"checkAll":false},"encoded":true},{"title":"Advertiser Name","width":"220px","field":"AdvertiserName","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Advertiser Code","width":"150px","field":"AdvertiserCode","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Buying Media Agency","width":"180px","field":"BuyingMediaAgency","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Media Provider Name","width":"180px","field":"MediaProviderName","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Media Provider Code","width":"180px","field":"MediaProviderCode","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Market Name","width":"150px","field":"MarketName","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Space","width":"100px","field":"Space","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Product Code","width":"120px","field":"ProductCode","format":"{0:C}","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Estimate#","width":"120px","field":"EstimateNumber","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Estimate Name","width":"220px","field":"EstimateName","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"IO Number","width":"110px","field":"IONumber","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Rep Code","width":"120px","field":"RepCode","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Ordered ($)","width":"120px","field":"Ordered","format":"{0:C}","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Clear ($)","width":"100px","field":"Clear","format":"{0:C}","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true},{"title":"Opportunity Name","width":"200px","field":"MediaProviderContractId","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput id=\"MediaProviderContractId\" name=\"MediaProviderContractId\" type=\"text\" value=\"\" /\u003e\u003cscript\u003ekendo.syncReady(function(){jQuery(\"#MediaProviderContractId\").kendoDropDownList({\"autoBind\":false,\"dataTextField\":\"Name\",\"dataValueField\":\"Id\",\"optionLabel\":\"Select opportunity name...\",\"valuePrimitive\":true,\"dataSource\":{\"transport\":{\"read\":{\"url\":\"/MediaReconciliation/ListMediaProviderContracts\",\"data\":kendo_custom.getMediaProviderId},\"prefix\":\"\"},\"schema\":{\"errors\":\"Errors\"}}});});\u003c/script\u003e\r\n\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"MediaProviderContractId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e","values":[{"text":"Sangita Opps A","value":"800f0000000LBwEAAA"},{"text":"Sangita Opps","value":"800f0000000LBwEAAW"},{"text":"AOL - Investment 1","value":"800f0000000LBwEABC"},{"text":"Sangita Opps B","value":"800f0000000LBwEBBB"},{"text":"Sangita Opps C","value":"800f0000000LBwECCC"},{"text":"Sangita Opps D","value":"800f0000000LBwEDDD"},{"text":"Sangita Opps E","value":"800f0000000LBwEEEE"},{"text":"Sangita Opps F","value":"800f0000000LBwEFFF"},{"text":"Sangita Opps G","value":"800f0000000LBwEGGG"},{"text":"Sangita Opps H","value":"800f0000000LBwEHHH"},{"text":"Sangita Opps I","value":"800f0000000LBwEIII"},{"text":"Sangita Opps J","value":"800f0000000LBwEJJJ"},{"text":"Sangita Opps K","value":"800f0000000LBwEKKK"},{"text":"Burkhart OOH Test","value":"800f0000000LEaBAAW"},{"text":"Marwan Opportunity","value":"800f0000000LEPmAAO"},{"text":"Capital Opportunity","value":"800f0000000LFB2AAO"},{"text":"SkyWalker","value":"800f0000000LFCUAA4"},{"text":"JohnnyTestOpportunity","value":"800f0000000OrIaAAK"},{"text":"Afraz Opportunity","value":"800f0000000R42MAAS"},{"text":"Test Opps A","value":"800f0000000UUmNAAW"},{"text":"Test Vic Ops","value":"800f0000000UUmSAAW"},{"text":"Test Media Ops","value":"800f0000000UUosAAG"},{"text":"Barter Test","value":"800f0000000XrQSAA0"},{"text":"WABC - INI - 2015/16 TEST Forecasted","value":"800f0000000XrrdAAC"}]},{"title":"Media Bank Name","width":"200px","field":"MediaBankId","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput disabled=\"disabled\" id=\"MediaBankId\" name=\"MediaBankId\" type=\"text\" value=\"\" /\u003e\u003cscript\u003ekendo.syncReady(function(){jQuery(\"#MediaBankId\").kendoDropDownList({\"autoBind\":false,\"cascadeFrom\":\"MediaProviderContractId\",\"dataTextField\":\"Name\",\"dataValueField\":\"Id\",\"enable\":false,\"optionLabel\":\"Select media bank...\",\"valuePrimitive\":true,\"dataSource\":{\"transport\":{\"read\":{\"url\":\"/MediaReconciliation/ListMediaBanks\",\"data\":kendo_custom.getMediaProviderContractId},\"prefix\":\"\"},\"serverFiltering\":true,\"filter\":[],\"schema\":{\"errors\":\"Errors\"}}});});\u003c/script\u003e\r\n\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"MediaBankId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e","values":[{"text":"Media Bank Test 8","value":"58a13315-ff3a-4326-ab3e-0bb7196cb17f"},{"text":"Media Bank Test 5","value":"6527820e-d660-4513-a105-1a0439c40d1a"},{"text":"Media Bank Test 10","value":"7635aaa2-98e2-40aa-b235-2d2b905b32a8"},{"text":"Media Bank Test 3","value":"96721a8d-b52f-4757-8fd3-4744615bcaa7"},{"text":"Media Bank Test 11","value":"f0769c5d-54f8-4ec7-934b-6cd6d92937e0"},{"text":"Media Bank Test 6","value":"973d3786-df6c-41e9-990f-77cba2f814a0"},{"text":"Turner Deal 122","value":"a278159c-779c-46a7-8ae8-82f83f49d7b5"},{"text":"Media Bank Test 9","value":"29f9354a-3386-4dee-93ee-88ab32871d36"},{"text":"Media Bank Test 4","value":"dd676c54-99c2-4ed8-a592-8b155a2a532c"},{"text":"Media Bank Test 7","value":"10abe319-1aea-40df-98a3-8b80bb68667d"},{"text":"Johnny Test 3","value":"28041460-6e81-4955-936e-a95ee1495103"},{"text":"Test 12","value":"27a9ce87-a59d-4758-a67a-a99d002f681a"},{"text":"Test 1","value":"66bf2009-0465-4c33-87f9-a99d00727f93"},{"text":"Media Bank Test 4","value":"3815d725-ba02-4b29-9c96-a99e00c9c61b"},{"text":"Media Bank Test 3","value":"12db13f5-c58b-4e64-b98e-a99e00c9e728"},{"text":"Media Bank Test 5","value":"54128a5b-37c8-4d85-bf6e-a99e00ca2883"},{"text":"Johnny Test 2","value":"7b92376f-03be-4001-b813-a99f00c46971"},{"text":"Johnny Test 1","value":"329a60d8-0c57-4b92-a2a5-a9a000199395"},{"text":"Johnny Test 4","value":"e1bacdf0-409b-4ba7-8e3f-a9a0009a900e"},{"text":"Test 123","value":"44ce87d8-a646-449f-bb8a-a9a000dc9bd3"},{"text":"Media Bank 2","value":"9bad4ac9-eb93-4f8a-93da-a9a000dcaa96"},{"text":"Media Bank 3","value":"192a2ed5-c258-4597-8a82-a9a000dcb6e8"},{"text":"Media Bank 4","value":"d04348c1-67a6-41e8-9726-a9a000dcc6b0"},{"text":"Test","value":"d5af2dbb-babd-4e86-9c17-a9a000dec932"},{"text":"hhh","value":"5a64ed87-eba1-4ad1-a6c1-a9a80089ef85"},{"text":"kkk","value":"80f96b1e-d886-4015-8efd-a9a900c39d97"},{"text":"fsdfsd","value":"2a5342d3-f302-4cf6-b280-a9a900d8de11"},{"text":"aaaaaa","value":"a1820044-1063-428f-9e0e-a9aa0039b1ec"},{"text":"yyyy","value":"f63f5808-fa17-4493-b733-a9aa00492fb2"},{"text":"iii","value":"5dc71d96-5203-4a78-a3c5-a9ae004bb240"},{"text":"jhjh","value":"ab36b4e2-8a15-4f95-b09f-a9ae004bccc4"},{"text":"MediaBankTest1","value":"07c16166-e1ae-4733-9dcf-a9ae00671266"},{"text":"Test Media","value":"d84b762b-16b6-488c-8c23-a9ae008e82a5"},{"text":"Media Bank 1","value":"5880aea0-c183-4286-af40-a9ae00b9a718"},{"text":"Media Bank 20","value":"e9298603-4c2e-4cd0-a1ad-a9ae00b9f585"},{"text":"Test Media Bank 1","value":"3edf5ed7-b589-4842-8162-a9b100d8bc4c"},{"text":"Media Bank fsdsdfsdfs","value":"144b6d94-7817-41b9-a644-a9b20070566e"},{"text":"dfsdsdfsd","value":"f7693ed8-5f31-4954-b7ff-a9b20070df22"},{"text":"Test Media Bank 2","value":"c691effb-124a-43b2-86b4-a9b200713c34"},{"text":"Mwdddd","value":"ba32e81f-4991-48f6-8809-a9b300d05768"},{"text":"FDSDSD","value":"8d16b507-4dbd-46d2-abaa-a9b4006f49fc"},{"text":"MediaBank1","value":"b85dec4c-9294-41fa-ac5a-a9b5000cbce2"},{"text":"Test Media Bank A","value":"10bca802-752b-4dca-8c26-a9b50051eb26"},{"text":"Media Bank ABC","value":"731a4785-df8e-4b9c-858b-a9b50088b8d5"},{"text":"Apco","value":"5974cfe7-174b-4578-bd8d-a9b70015eb32"},{"text":"QWQWQW","value":"7380a49e-9f12-4413-b644-a9c40083e873"},{"text":"J1","value":"a710b31b-8bd8-4c33-be52-a9cb00889eba"},{"text":"Test MediaBank 1","value":"7185e8d2-1843-4ac0-881d-a9cf00819e81"},{"text":"Test Victoria Bank 1","value":"a372d6f8-6d8e-4fd4-bf2c-a9d1008a2943"},{"text":"Test Media Bank ABC","value":"8218950f-2088-4459-ade5-a9d200516948"},{"text":"Test IT 1","value":"1b4dfd5d-4d9b-426e-bd58-a9d50062ed07"},{"text":"WABC Media Bank Test","value":"179c5918-108e-42c7-8abc-a9d501460093"},{"text":"Test Ops MB","value":"f829c802-4965-45e8-9078-a9d50154b8ac"},{"text":"Media Bank Test 1","value":"6c4ab230-3026-40e0-be2d-ae071f5e9733"},{"text":"Turner Deal 2","value":"8a3eede6-fbee-457f-b78e-f94683cf6bca"}]},{"title":"Cash or Trade","width":"160px","field":"BuyType","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput id=\"BuyType\" name=\"BuyType\" type=\"text\" value=\"\" /\u003e\u003cscript\u003ekendo.syncReady(function(){jQuery(\"#BuyType\").kendoDropDownList({\"dataTextField\":\"Name\",\"dataValueField\":\"Id\",\"optionLabel\":\"Select buy type...\",\"valuePrimitive\":true,\"dataSource\":[{\"Id\":\"Cash\",\"Name\":\"Cash\"},{\"Id\":\"Trade\",\"Name\":\"Trade\"}]});});\u003c/script\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"BuyType\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"title":"Notes","width":"250px","field":"Notes","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"checkAll":false},"encoded":true,"editor":"\u003cinput class=\"text-box single-line\" id=\"Notes\" name=\"Notes\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"Notes\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"},{"title":"Last Updated","width":"150px","template":"#= kendo.toString(kendo.parseDate(LastUpdated), \u0027MM/dd/yyyy\u0027) #","field":"LastUpdated","format":"{0:MM/dd/yyyy}","filterable":{"messages":{"selectedItemsFormat":"{0} selected items"},"ui":kendo_custom.gridDateFilter,"checkAll":false},"encoded":true}],"pageable":{"pageSizes":[3,5,10,100],"buttonCount":5},"filterable":{"extra":false,"messages":{"selectedItemsFormat":"{0} selected items"}},"resizable":true,"scrollable":{"height":"400px"},"editable":{"confirmation":false,"confirmDelete":"Delete","cancelDelete":"Cancel","mode":"inline","create":true,"update":true,"destroy":true},"toolbar":kendo.template(jQuery('#MediaReconciliationGridToolbarTemplate').html()),"dataSource":{"type":(function(){if(kendo.data.transports['aspnetmvc-ajax']){return 'aspnetmvc-ajax';} else{throw new Error('The kendo.aspnetmvc.min.js script is not included.');}})(),"transport":{"read":{"url":"/MediaReconciliation/List"},"prefix":"","update":{"url":"/MediaReconciliation/Edit"}},"pageSize":10,"page":1,"total":0,"schema":{"data":"Data","total":"Total","errors":"Errors","model":{"id":"Id","fields":{"Id":{"type":"object"},"MediaType":{"editable":false,"type":"string"},"Quarter":{"editable":false,"type":"string"},"MOS":{"editable":false,"type":"string"},"AdvertiserName":{"editable":false,"type":"string"},"AdvertiserCode":{"editable":false,"type":"string"},"BuyingMediaAgency":{"editable":false,"type":"string"},"MediaProviderId":{"type":"string","defaultValue":null},"MediaProviderName":{"editable":false,"type":"string"},"MediaProviderCode":{"editable":false,"type":"string"},"MarketName":{"editable":false,"type":"string"},"Space":{"editable":false,"type":"string"},"ProductCode":{"editable":false,"type":"string"},"EstimateNumber":{"editable":false,"type":"string"},"EstimateName":{"editable":false,"type":"string"},"IONumber":{"editable":false,"type":"string"},"RepCode":{"editable":false,"type":"string"},"Ordered":{"editable":false,"type":"number","defaultValue":null},"Clear":{"editable":false,"type":"number","defaultValue":null},"MediaProviderContractId":{"type":"string"},"MediaProviderContractName":{"type":"string"},"MediaProviderContract":{"type":"object"},"MediaBankId":{"type":"string","defaultValue":null},"MediaBankName":{"type":"string"},"MediaBank":{"type":"object"},"BuyType":{"type":"string"},"Notes":{"type":"string"},"LastUpdated":{"editable":false,"type":"date"}}}}}});});</script>
     </div>
-    <script>
-      if (typeof kendo == "object") kendo.syncReady(function () {
-        jQuery("#MediaReconciliationGridList").kendoGrid({
-          "columnResizeHandleWidth": 8,
-          "navigatable": true,
-          "noRecords": {
-            "template": "\u003ctr\u003e\u003ctd\u003e\u003cbr /\u003e\u003cbr /\u003eNo Records\u003cbr /\u003e\u003cbr /\u003e\u003c/td\u003e\u003c/tr\u003e"
-          },
-          "sortable": true,
-          "columns": [{
-            "width": "250px",
-            "command": [{
-              "text": "Edit",
-              "name": "edit"
-            }]
-          }, {
-            "title": "Id",
-            "hidden": true,
-            "field": "Id",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true,
-            "editor": "\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"Id\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
-          }, {
-            "title": "Media Provider Id",
-            "hidden": true,
-            "field": "MediaProviderId",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true,
-            "editor": "\u003cinput class=\"text-box single-line\" id=\"MediaProviderId\" name=\"MediaProviderId\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"MediaProviderId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
-          }, {
-            "title": "Media Type",
-            "width": "120px",
-            "field": "MediaType",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Quarter",
-            "width": "100px",
-            "field": "Quarter",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "MOS",
-            "width": "100px",
-            "field": "MOS",
-            "format": "{0:MMM yyyy}",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "ui": kendo_custom.gridDateFilterMonthYear,
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Advertiser Name",
-            "width": "220px",
-            "field": "AdvertiserName",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Advertiser Code",
-            "width": "150px",
-            "field": "AdvertiserCode",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Buying Media Agency",
-            "width": "180px",
-            "field": "BuyingMediaAgency",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Media Provider Name",
-            "width": "180px",
-            "field": "MediaProviderName",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Media Provider Code",
-            "width": "180px",
-            "field": "MediaProviderCode",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Market Name",
-            "width": "150px",
-            "field": "MarketName",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Space",
-            "width": "100px",
-            "field": "Space",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Product Code",
-            "width": "120px",
-            "field": "ProductCode",
-            "format": "{0:C}",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Estimate#",
-            "width": "120px",
-            "field": "EstimateNumber",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Estimate Name",
-            "width": "220px",
-            "field": "EstimateName",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "IO Number",
-            "width": "110px",
-            "field": "IONumber",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Rep Code",
-            "width": "120px",
-            "field": "RepCode",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Ordered ($)",
-            "width": "120px",
-            "field": "Ordered",
-            "format": "{0:C}",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Clear ($)",
-            "width": "100px",
-            "field": "Clear",
-            "format": "{0:C}",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true
-          }, {
-            "title": "Opportunity Name",
-            "width": "200px",
-            "field": "MediaProviderContractId",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true,
-            "editor": "\u003cinput id=\"MediaProviderContractId\" name=\"MediaProviderContractId\" type=\"text\" value=\"\" /\u003e\u003cscript\u003ekendo.syncReady(function(){jQuery(\"#MediaProviderContractId\").kendoDropDownList({\"autoBind\":false,\"dataTextField\":\"Name\",\"dataValueField\":\"Id\",\"optionLabel\":\"Select opportunity name...\",\"valuePrimitive\":true,\"dataSource\":{\"transport\":{\"read\":{\"url\":\"/MediaReconciliation/ListMediaProviderContracts\",\"data\":kendo_custom.getMediaProviderId},\"prefix\":\"\"},\"schema\":{\"errors\":\"Errors\"}}});});\u003c/script\u003e\r\n\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"MediaProviderContractId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e",
-            "values": [{
-              "text": "Sangita Opps A",
-              "value": "800f0000000LBwEAAA"
-            }, {
-              "text": "Sangita Opps",
-              "value": "800f0000000LBwEAAW"
-            }, {
-              "text": "AOL - Investment 1",
-              "value": "800f0000000LBwEABC"
-            }, {
-              "text": "Sangita Opps B",
-              "value": "800f0000000LBwEBBB"
-            }, {
-              "text": "Sangita Opps C",
-              "value": "800f0000000LBwECCC"
-            }, {
-              "text": "Sangita Opps D",
-              "value": "800f0000000LBwEDDD"
-            }, {
-              "text": "Sangita Opps E",
-              "value": "800f0000000LBwEEEE"
-            }, {
-              "text": "Sangita Opps F",
-              "value": "800f0000000LBwEFFF"
-            }, {
-              "text": "Sangita Opps G",
-              "value": "800f0000000LBwEGGG"
-            }, {
-              "text": "Sangita Opps H",
-              "value": "800f0000000LBwEHHH"
-            }, {
-              "text": "Sangita Opps I",
-              "value": "800f0000000LBwEIII"
-            }, {
-              "text": "Sangita Opps J",
-              "value": "800f0000000LBwEJJJ"
-            }, {
-              "text": "Sangita Opps K",
-              "value": "800f0000000LBwEKKK"
-            }, {
-              "text": "Burkhart OOH Test",
-              "value": "800f0000000LEaBAAW"
-            }, {
-              "text": "Marwan Opportunity",
-              "value": "800f0000000LEPmAAO"
-            }, {
-              "text": "Capital Opportunity",
-              "value": "800f0000000LFB2AAO"
-            }, {
-              "text": "SkyWalker",
-              "value": "800f0000000LFCUAA4"
-            }, {
-              "text": "Afraz Opportunity",
-              "value": "800f0000000R42MAAS"
-            }, {
-              "text": "Test Opps A",
-              "value": "800f0000000UUmNAAW"
-            }, {
-              "text": "Test Vic Ops",
-              "value": "800f0000000UUmSAAW"
-            }, {
-              "text": "Test Media Ops",
-              "value": "800f0000000UUosAAG"
-            }, {
-              "text": "Barter Test",
-              "value": "800f0000000XrQSAA0"
-            }, {
-              "text": "WABC - INI - 2015/16 TEST Forecasted",
-              "value": "800f0000000XrrdAAC"
-            }]
-          }, {
-            "title": "Media Bank Name",
-            "width": "200px",
-            "field": "MediaBankId",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true,
-            "editor": "\u003cinput disabled=\"disabled\" id=\"MediaBankId\" name=\"MediaBankId\" type=\"text\" value=\"\" /\u003e\u003cscript\u003ekendo.syncReady(function(){jQuery(\"#MediaBankId\").kendoDropDownList({\"autoBind\":false,\"cascadeFrom\":\"MediaProviderContractId\",\"dataTextField\":\"Name\",\"dataValueField\":\"Id\",\"enable\":false,\"optionLabel\":\"Select media bank...\",\"valuePrimitive\":true,\"dataSource\":{\"transport\":{\"read\":{\"url\":\"/MediaReconciliation/ListMediaBanks\",\"data\":kendo_custom.getMediaProviderContractId},\"prefix\":\"\"},\"serverFiltering\":true,\"filter\":[],\"schema\":{\"errors\":\"Errors\"}}});});\u003c/script\u003e\r\n\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"MediaBankId\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e",
-            "values": [{
-              "text": "Media Bank Test 8",
-              "value": "58a13315-ff3a-4326-ab3e-0bb7196cb17f"
-            }, {
-              "text": "Media Bank Test 5",
-              "value": "6527820e-d660-4513-a105-1a0439c40d1a"
-            }, {
-              "text": "Media Bank Test 10",
-              "value": "7635aaa2-98e2-40aa-b235-2d2b905b32a8"
-            }, {
-              "text": "Media Bank Test 3",
-              "value": "96721a8d-b52f-4757-8fd3-4744615bcaa7"
-            }, {
-              "text": "Media Bank Test 11",
-              "value": "f0769c5d-54f8-4ec7-934b-6cd6d92937e0"
-            }, {
-              "text": "Media Bank Test 6",
-              "value": "973d3786-df6c-41e9-990f-77cba2f814a0"
-            }, {
-              "text": "Turner Deal 122",
-              "value": "a278159c-779c-46a7-8ae8-82f83f49d7b5"
-            }, {
-              "text": "Media Bank Test 9",
-              "value": "29f9354a-3386-4dee-93ee-88ab32871d36"
-            }, {
-              "text": "Media Bank Test 4",
-              "value": "dd676c54-99c2-4ed8-a592-8b155a2a532c"
-            }, {
-              "text": "Media Bank Test 7",
-              "value": "10abe319-1aea-40df-98a3-8b80bb68667d"
-            }, {
-              "text": "Johnny Test 3",
-              "value": "28041460-6e81-4955-936e-a95ee1495103"
-            }, {
-              "text": "Test 12",
-              "value": "27a9ce87-a59d-4758-a67a-a99d002f681a"
-            }, {
-              "text": "Test 1",
-              "value": "66bf2009-0465-4c33-87f9-a99d00727f93"
-            }, {
-              "text": "Media Bank Test 4",
-              "value": "3815d725-ba02-4b29-9c96-a99e00c9c61b"
-            }, {
-              "text": "Media Bank Test 3",
-              "value": "12db13f5-c58b-4e64-b98e-a99e00c9e728"
-            }, {
-              "text": "Media Bank Test 5",
-              "value": "54128a5b-37c8-4d85-bf6e-a99e00ca2883"
-            }, {
-              "text": "Johnny Test 2",
-              "value": "7b92376f-03be-4001-b813-a99f00c46971"
-            }, {
-              "text": "Johnny Test 1",
-              "value": "329a60d8-0c57-4b92-a2a5-a9a000199395"
-            }, {
-              "text": "Johnny Test 4",
-              "value": "e1bacdf0-409b-4ba7-8e3f-a9a0009a900e"
-            }, {
-              "text": "Test 123",
-              "value": "44ce87d8-a646-449f-bb8a-a9a000dc9bd3"
-            }, {
-              "text": "Media Bank 2",
-              "value": "9bad4ac9-eb93-4f8a-93da-a9a000dcaa96"
-            }, {
-              "text": "Media Bank 3",
-              "value": "192a2ed5-c258-4597-8a82-a9a000dcb6e8"
-            }, {
-              "text": "Media Bank 4",
-              "value": "d04348c1-67a6-41e8-9726-a9a000dcc6b0"
-            }, {
-              "text": "Test",
-              "value": "d5af2dbb-babd-4e86-9c17-a9a000dec932"
-            }, {
-              "text": "hhh",
-              "value": "5a64ed87-eba1-4ad1-a6c1-a9a80089ef85"
-            }, {
-              "text": "kkk",
-              "value": "80f96b1e-d886-4015-8efd-a9a900c39d97"
-            }, {
-              "text": "fsdfsd",
-              "value": "2a5342d3-f302-4cf6-b280-a9a900d8de11"
-            }, {
-              "text": "aaaaaa",
-              "value": "a1820044-1063-428f-9e0e-a9aa0039b1ec"
-            }, {
-              "text": "yyyy",
-              "value": "f63f5808-fa17-4493-b733-a9aa00492fb2"
-            }, {
-              "text": "iii",
-              "value": "5dc71d96-5203-4a78-a3c5-a9ae004bb240"
-            }, {
-              "text": "jhjh",
-              "value": "ab36b4e2-8a15-4f95-b09f-a9ae004bccc4"
-            }, {
-              "text": "MediaBankTest1",
-              "value": "07c16166-e1ae-4733-9dcf-a9ae00671266"
-            }, {
-              "text": "Test Media",
-              "value": "d84b762b-16b6-488c-8c23-a9ae008e82a5"
-            }, {
-              "text": "Media Bank 1",
-              "value": "5880aea0-c183-4286-af40-a9ae00b9a718"
-            }, {
-              "text": "Media Bank 20",
-              "value": "e9298603-4c2e-4cd0-a1ad-a9ae00b9f585"
-            }, {
-              "text": "Test Media Bank 1",
-              "value": "3edf5ed7-b589-4842-8162-a9b100d8bc4c"
-            }, {
-              "text": "Media Bank fsdsdfsdfs",
-              "value": "144b6d94-7817-41b9-a644-a9b20070566e"
-            }, {
-              "text": "dfsdsdfsd",
-              "value": "f7693ed8-5f31-4954-b7ff-a9b20070df22"
-            }, {
-              "text": "Test Media Bank 2",
-              "value": "c691effb-124a-43b2-86b4-a9b200713c34"
-            }, {
-              "text": "Mwdddd",
-              "value": "ba32e81f-4991-48f6-8809-a9b300d05768"
-            }, {
-              "text": "FDSDSD",
-              "value": "8d16b507-4dbd-46d2-abaa-a9b4006f49fc"
-            }, {
-              "text": "MediaBank1",
-              "value": "b85dec4c-9294-41fa-ac5a-a9b5000cbce2"
-            }, {
-              "text": "Test Media Bank A",
-              "value": "10bca802-752b-4dca-8c26-a9b50051eb26"
-            }, {
-              "text": "Media Bank ABC",
-              "value": "731a4785-df8e-4b9c-858b-a9b50088b8d5"
-            }, {
-              "text": "Apco",
-              "value": "5974cfe7-174b-4578-bd8d-a9b70015eb32"
-            }, {
-              "text": "QWQWQW",
-              "value": "7380a49e-9f12-4413-b644-a9c40083e873"
-            }, {
-              "text": "J1",
-              "value": "a710b31b-8bd8-4c33-be52-a9cb00889eba"
-            }, {
-              "text": "Test MediaBank 1",
-              "value": "7185e8d2-1843-4ac0-881d-a9cf00819e81"
-            }, {
-              "text": "Test Victoria Bank 1",
-              "value": "a372d6f8-6d8e-4fd4-bf2c-a9d1008a2943"
-            }, {
-              "text": "Test Media Bank ABC",
-              "value": "8218950f-2088-4459-ade5-a9d200516948"
-            }, {
-              "text": "Media Bank Test 1",
-              "value": "6c4ab230-3026-40e0-be2d-ae071f5e9733"
-            }, {
-              "text": "Turner Deal 2",
-              "value": "8a3eede6-fbee-457f-b78e-f94683cf6bca"
-            }]
-          }, {
-            "title": "Cash or Trade",
-            "width": "160px",
-            "field": "BuyType",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true,
-            "editor": "\u003cinput id=\"BuyType\" name=\"BuyType\" type=\"text\" value=\"\" /\u003e\u003cscript\u003ekendo.syncReady(function(){jQuery(\"#BuyType\").kendoDropDownList({\"dataTextField\":\"Name\",\"dataValueField\":\"Id\",\"optionLabel\":\"Select buy type...\",\"valuePrimitive\":true,\"dataSource\":[{\"Id\":\"Cash\",\"Name\":\"Cash\"},{\"Id\":\"Trade\",\"Name\":\"Trade\"}]});});\u003c/script\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"BuyType\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
-          }, {
-            "title": "Notes",
-            "width": "250px",
-            "field": "Notes",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "checkAll": false
-            },
-            "encoded": true,
-            "editor": "\u003cinput class=\"text-box single-line\" id=\"Notes\" name=\"Notes\" type=\"text\" value=\"\" /\u003e\u003cspan class=\"field-validation-valid\" data-valmsg-for=\"Notes\" data-valmsg-replace=\"true\"\u003e\u003c/span\u003e"
-          }, {
-            "title": "Last Updated",
-            "width": "150px",
-            "template": "#= kendo.toString(kendo.parseDate(LastUpdated), \u0027MM/dd/yyyy\u0027) #",
-            "field": "LastUpdated",
-            "format": "{0:MM/dd/yyyy}",
-            "filterable": {
-              "messages": {
-                "selectedItemsFormat": "{0} selected items"
-              },
-              "ui": kendo_custom.gridDateFilter,
-              "checkAll": false
-            },
-            "encoded": true
-          }],
-          "pageable": {
-            "pageSizes": [3, 5, 10, 100],
-            "buttonCount": 5
-          },
-          "filterable": {
-            "extra": false,
-            "messages": {
-              "selectedItemsFormat": "{0} selected items"
-            }
-          },
-          "resizable": true,
-          "scrollable": {
-            "height": "400px"
-          },
-          "editable": {
-            "confirmation": false,
-            "confirmDelete": "Delete",
-            "cancelDelete": "Cancel",
-            "mode": "inline",
-            "create": true,
-            "update": true,
-            "destroy": true
-          },
-          "toolbar": [{
-            "attr": " class=\"k-button\" onclick=\"media_reconciliation.exportData(\u0026#x27;/MediaReconciliation/ExportData/\u0026#x27;)\"",
-            "text": "Export",
-            "name": "Export"
-          }],
-          "dataSource": {
-            "type": (function () {
-              if (kendo.data.transports['aspnetmvc-ajax']) {
-                return 'aspnetmvc-ajax';
-              } else {
-                throw new Error('The kendo.aspnetmvc.min.js script is not included.');
-              }
-            })(),
-            "transport": {
-              "read": {
-                "url": "/MediaReconciliation/List"
-              },
-              "prefix": "",
-              "update": {
-                "url": "/MediaReconciliation/Edit"
-              }
-            },
-            "pageSize": 10,
-            "page": 1,
-            "total": 0,
-            "schema": {
-              "data": "Data",
-              "total": "Total",
-              "errors": "Errors",
-              "model": {
-                "id": "Id",
-                "fields": {
-                  "Id": {
-                    "type": "object"
-                  },
-                  "MediaType": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "Quarter": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "MOS": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "AdvertiserName": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "AdvertiserCode": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "BuyingMediaAgency": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "MediaProviderId": {
-                    "type": "string",
-                    "defaultValue": null
-                  },
-                  "MediaProviderName": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "MediaProviderCode": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "MarketName": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "Space": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "ProductCode": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "EstimateNumber": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "EstimateName": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "IONumber": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "RepCode": {
-                    "editable": false,
-                    "type": "string"
-                  },
-                  "Ordered": {
-                    "editable": false,
-                    "type": "number",
-                    "defaultValue": null
-                  },
-                  "Clear": {
-                    "editable": false,
-                    "type": "number",
-                    "defaultValue": null
-                  },
-                  "MediaProviderContractId": {
-                    "type": "string"
-                  },
-                  "MediaProviderContractName": {
-                    "type": "string"
-                  },
-                  "MediaProviderContract": {
-                    "type": "object"
-                  },
-                  "MediaBankId": {
-                    "type": "string",
-                    "defaultValue": null
-                  },
-                  "MediaBankName": {
-                    "type": "string"
-                  },
-                  "MediaBank": {
-                    "type": "object"
-                  },
-                  "BuyType": {
-                    "type": "string"
-                  },
-                  "Notes": {
-                    "type": "string"
-                  },
-                  "LastUpdated": {
-                    "editable": false,
-                    "type": "date"
-                  }
-                }
-              }
-            }
-          }
-        });
-      });
-    </script>
   </div>
-</div>
+
+  <script id="MediaReconciliationGridToolbarTemplate" type="text/x-kendo-template">
+    <div>
+        <button id="btnExport" name="btnExport" type="button" data-role="button" class="k-button k-button-icontext" role="button" aria-disabled="false" tabindex="0" onclick="media_reconciliation.exportData('/MediaReconciliation/ExportData/')"><span class="k-icon k-i-excel"></span>Export</button>
+        <form id="uploader" style="display: inline-block"><input type="file" id="dataFile" name="upload" /></form>
+    </div>
+  </script>
 
 <!-- end: MRC -->
 

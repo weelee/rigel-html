@@ -977,7 +977,7 @@ ul.logout li.dropdown {
 }
 
 input[readonly] {
-  border-color: transparent;
+  border-color: rgba(150,159,171,0.5);
 }
 
 input[readonly]:hover {
@@ -985,7 +985,8 @@ input[readonly]:hover {
   box-shadow: none;
 }
 
-.k-picker-wrap input {
+.k-picker-wrap input,
+.k-picker-wrap input[readonly] {
   background-color: transparent;
 }
 
@@ -1031,10 +1032,25 @@ input.k-input:hover,
   box-shadow: 0 0 8px 0 rgba(0,0,0,0.333);
 }
 
+.k-dropdown-wrap .k-input,
+.k-picker-wrap .k-input,
 .k-dropdown-wrap .k-input:hover,
 .k-picker-wrap .k-input:hover {
   box-shadow: none;
   background-color: transparent;
+}
+
+.input-validation-error,
+input.input-validation-error {
+  border-color: #EC5D57;
+  background-color: rgba(236, 93, 87, 0.075);
+}
+
+.field-validation-error {
+  display: block;
+  margin-top: 0.3rem;
+  margin-left: 0.5rem;
+  font-size: 0.9em;
 }
 
 .k-grid {
@@ -1058,28 +1074,25 @@ input.k-input:hover,
   color: #557293;
 }
 
-.k-grid .k-resize-handle:after {
-  content: "";
-  display: block;
-  border-right-style: double;
-  border-right-width: 4px;
-  border-right-color: rgba(85,114,147,0.45);
-  height: 2rem;
-  position: absolute;
-  left: 50%;
-  top: calc(50%);
-  transform: translateY(-50%);
-}
-
-.k-grid .k-resize-handle:hover:after {
-  border-right-color: rgba(85,114,147,0.9);
-}
-
 .k-grid .k-header .k-upload {
+  border-style: none;
   border-radius: 4px;
-  margin-top: -.714em;
-  margin-right: -.714em;
-  margin-left: -.714em;
+  background-color: rgba(150,159,171,0.2);
+  padding: 0;
+}
+
+.k-grid .k-header .k-upload .k-upload-files {
+  display: inline-block;
+  border-style: none;
+  margin-right: 1rem;
+}
+
+.k-grid .k-header .k-upload .k-upload-files .k-file {
+  display: inline-block;
+  border-style: none;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  border-radius: 4px;
 }
 
 .k-grid tr th,
@@ -1110,6 +1123,26 @@ input.k-input:hover,
 
 .k-grid .k-grid-header .k-grid-header-wrap {
   border-color: transparent;
+}
+
+.k-grid .k-grid-header .k-grid-header-wrap[data-role="resizable"] table th {
+  position: relative;
+}
+
+.k-grid .k-grid-header .k-grid-header-wrap[data-role="resizable"] table th:hover:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 1rem;
+  bottom: 1rem;
+  right: 0;
+  width: 4px;
+  border-right-style: solid;
+  border-right-width: 1px;
+  border-right-color: #969FAB;
+  border-left-style: solid;
+  border-left-width: 1px;
+  border-left-color: #969FAB;
 }
 
 .k-grid .k-grid-header table thead tr,
@@ -1146,6 +1179,7 @@ input.k-input:hover,
 .k-grid .k-header .k-upload .k-upload-button,
 .k-grid .k-grid-content .k-button {
   min-width: 0;
+  max-width: 192px;
   padding-top: 0.35rem;
   padding-bottom: 0.35rem;
 }
@@ -1229,6 +1263,44 @@ input.k-input:hover,
   padding-right: 15px;
   padding-bottom: 15px;
   padding-left: 15px;
+}
+
+.k-popup {
+  border-radius: 4px;
+}
+
+.k-popup .k-widget,
+.k-popup .k-widget .k-content,
+.k-popup .k-widget .k-footer {
+  background-color: transparent;
+}
+
+.k-popup .k-widget .k-header {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  background-color: rgba(115,153,198,0.15);
+  font-weight: bold;
+}
+
+.k-popup .k-calendar .k-footer .k-link {
+  background-color: transparent;
+  text-transform: none;
+}
+
+.k-popup .k-calendar .k-month th {
+  color: #7399C6;
+}
+
+.k-popup .k-calendar .k-state-focused {
+  box-shadow: inset 0 0 0 1px #51A7F9;
+}
+
+.k-popup .k-calendar .k-today {
+  background-color: #51A7F9;
+}
+
+.k-popup .k-calendar .k-other-month .k-link {
+  color: #969FAB;
 }
 
 /* END: Kendo UI overrides */
