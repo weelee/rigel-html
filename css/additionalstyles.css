@@ -1074,6 +1074,19 @@ input.input-validation-error {
   color: #557293;
 }
 
+.k-grid .k-header .k-grid-filter .k-icon {
+  opacity: 0.5;
+}
+
+.k-grid .k-header .k-grid-filter.k-state-active {
+  background-color: transparent;
+  color: #51A7F9;
+}
+
+.k-grid .k-header .k-grid-filter.k-state-active .k-icon {
+  opacity: 1;
+}
+
 .k-grid .k-header .k-upload {
   border-style: none;
   border-radius: 4px;
