@@ -1570,11 +1570,6 @@ input[readonly]:hover {
   box-shadow: none;
 }
 
-.k-picker-wrap input,
-.k-picker-wrap input[readonly] {
-  background-color: transparent;
-}
-
 .k-editor {
   background-color: rgba(81,167,249,0.1);
   border-radius: 4px;
@@ -1592,8 +1587,15 @@ input[readonly]:hover {
   border-style: solid;
 }
 
-.k-grid input[type="text"]:focus {
+.k-grid .k-input[type="text"]:focus {
   outline: none;
+}
+
+.k-numeric-wrap .k-input,
+.k-picker-wrap .k-input,
+.k-picker-wrap .k-input[readonly] {
+  background-color: transparent;
+  border-style: none;
 }
 
 .k-input,
@@ -1800,6 +1802,10 @@ input.input-validation-error {
 
 .k-grid .k-grid-content .k-button .glyphicon {
   line-height: 2rem;
+}
+
+.k-grid .k-grid-content .k-tooltip-validation {
+  min-width: 120px;
 }
 
 .k-grid .k-pager-wrap .k-pager-refresh {
