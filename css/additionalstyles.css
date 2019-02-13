@@ -978,10 +978,12 @@ ul.logout li.dropdown {
 
 input[readonly] {
   border-color: rgba(150,159,171,0.5);
+  background-color: rgba(150,159,171,0.125);
 }
 
 input[readonly]:hover {
-  border-color: transparent;
+  border-color: rgba(150,159,171,0.5);
+  background-color: rgba(150,159,171,0.125);
   box-shadow: none;
 }
 
@@ -1002,11 +1004,18 @@ input[readonly]:hover {
   border-style: solid;
 }
 
+.k-numeric-wrap,
+.k-dropdown-wrap,
+.k-picker-wrap {
+  border-radius: 4px;
+}
+
 .k-numeric-wrap .k-input,
 .k-picker-wrap .k-input,
+.k-picker-wrap .k-select,
 .k-picker-wrap .k-input[readonly] {
   background-color: transparent;
-  border-style: none;
+  border-style: none !important;
 }
 
 .k-grid input[type="text"]:focus {
@@ -1016,7 +1025,9 @@ input[readonly]:hover {
 .k-input,
 .k-textbox,
 .k-dropdown-wrap,
+.k-dropdown-wrap.k-state-default,
 .k-picker-wrap,
+.k-picker-wrap.k-state-default,
 .k-textbox > input {
   border-color: #969FAB;
   border-radius: 4px;
