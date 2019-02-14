@@ -1801,6 +1801,7 @@ input.k-input:hover,
   border-top-color: rgba(150,159,171,0.2);
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
+  position: relative;
 }
 
 .k-grid .k-header .k-upload .k-upload-button,
@@ -1878,15 +1879,13 @@ input.k-input:hover,
   overflow: hidden;
 }
 
+.k-dialog.k-alert .k-dialog-titlebar, 
+.k-dialog.k-confirm .k-dialog-titlebar, 
+.k-dialog.k-prompt .k-dialog-titlebar,
 .k-window .k-window-titlebar {
   background-color: #51A7F9;
   background-image: linear-gradient(to right, #51A7F9 0%, #4197E9 100%);
   color: #fff;
-}
-
-.k-window .k-window-titlebar .k-window-title {
-  padding-right: 15px;
-  padding-left: 15px;
 }
 
 .k-window .k-window-content {
