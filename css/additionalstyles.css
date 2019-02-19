@@ -14,7 +14,6 @@ Therefore,
 Rigel uses Bootstrap 3, while this CSS file contains some Bootstrap 4 polyfills which follows the Bootstrap 4 breakpoint names.
 */
 
-
 /* START: Bootstrap 4 polyfills: */
 .overflow-ellipsis {
   text-overflow: ellipsis;
@@ -405,6 +404,10 @@ body {
   font-family: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans','Tahoma',sans-serif; 
 }
 
+.text-whitespace-normal {
+  white-space: normal;
+}
+
 .px-7 {
   padding-right: 5rem;
   padding-left: 5rem;
@@ -498,7 +501,6 @@ body {
 .border-neutral5 {
   border-color: #557293;
 }
-
 
 .text-dynamic1 {
   color: #51A7F9;
@@ -828,6 +830,23 @@ ul.logout li.dropdown {
   font-weight: bold;
 }
 
+.divAjaxLoaderHide {  
+  display: none;  
+}
+
+.divAjaxLoaderShow {
+  display: block;
+  position: absolute;
+  height: 30%;
+  width: 10%;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+}
+
 /* START: Kendo UI overrides */
 
 .fieldEditor .label {
@@ -1061,13 +1080,14 @@ input.k-input:hover,
   background-color: transparent;
 }
 
+/* 
 .k-invalid,
 .input-validation-error {
   border-color: #EC5D57 !important;
   background-color: rgba(236, 93, 87, 0.05);
 }
 
-.field-validation-error {
+ .field-validation-error {
   display: block;
   margin-top: 0.3rem;
   margin-left: 0.5rem;
@@ -1086,6 +1106,7 @@ input.k-input:hover,
   background-color: #EC5D57;
   color: #fff;
 }
+ */
 
 .k-grid {
   border-style: none;
@@ -1237,7 +1258,6 @@ input.k-input:hover,
   border-top-color: rgba(150,159,171,0.2);
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
-  position: relative;
 }
 
 .k-grid .k-header .k-upload .k-upload-button,
@@ -1256,6 +1276,7 @@ input.k-input:hover,
   min-width: 120px;
 }
 
+/*
 .k-grid .k-grid-content .k-tooltip-validation.k-invalid-msg {
   position: absolute;
   top: -2px;
@@ -1272,6 +1293,7 @@ input.k-input:hover,
 .k-grid .k-grid-content .k-tooltip-validation.k-invalid-msg .k-icon {
   display: none;
 }
+*/
 
 .k-grid .k-pager-wrap .k-pager-refresh {
   border-radius: 4px;
