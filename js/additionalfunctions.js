@@ -45,13 +45,13 @@
       $(item).on ("click.checkIfGotClass", function (clickevent) {
 
         if (!$(settings.target).hasClass (settings.class)) {
-          clickevent.stopPropagation ();
+          clickevent.preventDefault ();
           triggerOnClick ();
         }
-        else if (!$(item).hasClass ("dropdown-toggle")) {
+        /* else if (!$(item).hasClass ("dropdown-toggle")) {
           clickevent.stopPropagation ();
           triggerOnClick ();
-        }
+        } */
 
       });
     });
